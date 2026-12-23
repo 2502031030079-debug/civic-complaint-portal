@@ -1,0 +1,3803 @@
+{
+  "central_routing": {
+    "municipality": "cpheed-moud@nic.in",
+    "police": "controlroom-mha@nic.in",
+    "health": "ministryofhealth-central@nic.in",
+    "education": "dept-se-edu@nic.in",
+    "forest": "moefcc-central@nic.in",
+    "electricity": "power-grievance@nic.in",
+    "water_resources": "jalshakti-central@nic.in",
+    "transport": "morth-grievance@nic.in",
+    "food_civil_supplies": "consumer-affairs@nic.in",
+    "women_child": "mwcd-grievance@nic.in",
+    "revenue": "revenue-hq@nic.in"
+  },
+  "state_routing": {
+    "municipality": {
+      "Andhra Pradesh": "municipality-state@ap.gov.in",
+      "Arunachal Pradesh": "municipality-state@arunachal.gov.in",
+      "Assam": "municipality-state@assam.gov.in",
+      "Bihar": "municipality-state@bihar.gov.in",
+      "Chhattisgarh": "municipality-state@cg.gov.in",
+      "Goa": "municipality-state@goa.gov.in",
+      "Gujarat": "municipality-state@gujarat.gov.in",
+      "Haryana": "municipality-state@haryana.gov.in",
+      "Himachal Pradesh": "municipality-state@hp.gov.in",
+      "Jharkhand": "municipality-state@jharkhand.gov.in",
+      "Karnataka": "municipality-state@karnataka.gov.in",
+      "Kerala": "municipality-state@kerala.gov.in",
+      "Madhya Pradesh": "municipality-state@mp.gov.in",
+      "Maharashtra": "municipality-state@maharashtra.gov.in",
+      "Manipur": "municipality-state@manipur.gov.in",
+      "Meghalaya": "municipality-state@meghalaya.gov.in",
+      "Mizoram": "municipality-state@mizoram.gov.in",
+      "Nagaland": "municipality-state@nagaland.gov.in",
+      "Odisha": "municipality-state@odisha.gov.in",
+      "Punjab": "municipality-state@punjab.gov.in",
+      "Rajasthan": "municipality-state@rajasthan.gov.in",
+      "Sikkim": "municipality-state@sikkim.gov.in",
+      "Tamil Nadu": "municipality-state@tn.gov.in",
+      "Telangana": "municipality-state@telangana.gov.in",
+      "Tripura": "municipality-state@tripura.gov.in",
+      "Uttar Pradesh": "municipality-state@up.gov.in",
+      "Uttarakhand": "municipality-state@uk.gov.in",
+      "West Bengal": "municipality-state@wb.gov.in",
+      "Andaman and Nicobar": "municipality-state@andaman.gov.in",
+      "Chandigarh": "municipality-state@chandigarh.gov.in",
+      "Dadra and Nagar Haveli and Daman and Diu": "municipality-state@daman.gov.in",
+      "Delhi": "municipality-state@delhi.gov.in",
+      "Jammu and Kashmir": "municipality-state@jk.gov.in",
+      "Ladakh": "municipality-state@ladakh.gov.in",
+      "Lakshadweep": "municipality-state@lakshadweep.gov.in",
+      "Puducherry": "municipality-state@puducherry.gov.in"
+    },
+    "police": {
+      "Andhra Pradesh": "dgp-ap@appolice.gov.in",
+      "Arunachal Pradesh": "dgp@arunachalpradeshpolice.gov.in",
+      "Assam": "dgp@assampolice.gov.in",
+      "Bihar": "adgp-hq@biharpolice.gov.in",
+      "Chhattisgarh": "dgp@cgpolice.gov.in",
+      "Goa": "dgp@goapolice.gov.in",
+      "Gujarat": "dgp@gujaratpolice.gov.in",
+      "Haryana": "dgp@haryanapolice.gov.in",
+      "Himachal Pradesh": "dgp@hppolice.gov.in",
+      "Jharkhand": "dgp@jhpolice.gov.in",
+      "Karnataka": "dgp@ksp.gov.in",
+      "Kerala": "dgp@keralapolice.gov.in",
+      "Madhya Pradesh": "dgp@mppolice.gov.in",
+      "Maharashtra": "dgp@maharashtrapolice.gov.in",
+      "Manipur": "dgp@manipurpolice.gov.in",
+      "Meghalaya": "dgp@meghalayapolice.gov.in",
+      "Mizoram": "dgp@mizorampolice.gov.in",
+      "Nagaland": "dgp@nagalandpolice.gov.in",
+      "Odisha": "dgp@odishapolice.gov.in",
+      "Punjab": "dgp@punjabpolice.gov.in",
+      "Rajasthan": "dgp@rajasthanpolice.gov.in",
+      "Sikkim": "dgp@sikkimpolice.gov.in",
+      "Tamil Nadu": "dgp@tnpolice.gov.in",
+      "Telangana": "dgp@tspolice.gov.in",
+      "Tripura": "dgp@tripurapolice.gov.in",
+      "Uttar Pradesh": "dgp@uppolice.gov.in",
+      "Uttarakhand": "dgp@uttarakhandpolice.gov.in",
+      "West Bengal": "dgp@westbengalpolice.gov.in",
+      "Andaman and Nicobar": "dgp@andamanpolice.gov.in",
+      "Chandigarh": "dgp@chandigarhpolice.gov.in",
+      "Dadra and Nagar Haveli and Daman and Diu": "dgp@damanpolice.gov.in",
+      "Delhi": "cp-delhi@delhipolice.gov.in",
+      "Jammu and Kashmir": "dgp@jkpolice.gov.in",
+      "Ladakh": "dgp@ladakhpolice.gov.in",
+      "Lakshadweep": "dgp@lakshadweeppolice.gov.in",
+      "Puducherry": "dgp@puducherrypolice.gov.in"
+    },
+    "health": {
+      "Andhra Pradesh": "health-state@ap.gov.in",
+      "Arunachal Pradesh": "health-state@arunachal.gov.in",
+      "Assam": "health-state@assam.gov.in",
+      "Bihar": "health-state@bihar.gov.in",
+      "Chhattisgarh": "health-state@cg.gov.in",
+      "Goa": "health-state@goa.gov.in",
+      "Gujarat": "health-state@gujarat.gov.in",
+      "Haryana": "health-state@haryana.gov.in",
+      "Himachal Pradesh": "health-state@hp.gov.in",
+      "Jharkhand": "health-state@jharkhand.gov.in",
+      "Karnataka": "health-state@karnataka.gov.in",
+      "Kerala": "health-state@kerala.gov.in",
+      "Madhya Pradesh": "health-state@mp.gov.in",
+      "Maharashtra": "health-state@maharashtra.gov.in",
+      "Manipur": "health-state@manipur.gov.in",
+      "Meghalaya": "health-state@meghalaya.gov.in",
+      "Mizoram": "health-state@mizoram.gov.in",
+      "Nagaland": "health-state@nagaland.gov.in",
+      "Odisha": "health-state@odisha.gov.in",
+      "Punjab": "health-state@punjab.gov.in",
+      "Rajasthan": "health-state@rajasthan.gov.in",
+      "Sikkim": "health-state@sikkim.gov.in",
+      "Tamil Nadu": "health-state@tn.gov.in",
+      "Telangana": "health-state@telangana.gov.in",
+      "Tripura": "health-state@tripura.gov.in",
+      "Uttar Pradesh": "health-state@up.gov.in",
+      "Uttarakhand": "health-state@uk.gov.in",
+      "West Bengal": "health-state@wb.gov.in",
+      "Andaman and Nicobar": "health-state@andaman.gov.in",
+      "Chandigarh": "health-state@chandigarh.gov.in",
+      "Dadra and Nagar Haveli and Daman and Diu": "health-state@daman.gov.in",
+      "Delhi": "health-state@delhi.gov.in",
+      "Jammu and Kashmir": "health-state@jk.gov.in",
+      "Ladakh": "health-state@ladakh.gov.in",
+      "Lakshadweep": "health-state@lakshadweep.gov.in",
+      "Puducherry": "health-state@puducherry.gov.in"
+    },
+    "education": {
+      "Andhra Pradesh": "edu-director@andhrapradesh.gov.in",
+      "Arunachal Pradesh": "edu-director@arunachalpradesh.gov.in",
+      "Assam": "edu-director@assam.gov.in",
+      "Bihar": "edu-director@bihar.gov.in",
+      "Chhattisgarh": "edu-director@chhattisgarh.gov.in",
+      "Goa": "edu-director@goa.gov.in",
+      "Gujarat": "edu-director@gujarat.gov.in",
+      "Haryana": "edu-director@haryana.gov.in",
+      "Himachal Pradesh": "edu-director@himachalpradesh.gov.in",
+      "Jharkhand": "edu-director@jharkhand.gov.in",
+      "Karnataka": "edu-director@karnataka.gov.in",
+      "Kerala": "edu-director@kerala.gov.in",
+      "Madhya Pradesh": "edu-director@madhyapradesh.gov.in",
+      "Maharashtra": "edu-director@maharashtra.gov.in",
+      "Manipur": "edu-director@manipur.gov.in",
+      "Meghalaya": "edu-director@meghalaya.gov.in",
+      "Mizoram": "edu-director@mizoram.gov.in",
+      "Nagaland": "edu-director@nagaland.gov.in",
+      "Odisha": "edu-director@odisha.gov.in",
+      "Punjab": "edu-director@punjab.gov.in",
+      "Rajasthan": "edu-director@rajasthan.gov.in",
+      "Sikkim": "edu-director@sikkim.gov.in",
+      "Tamil Nadu": "edu-director@tamilnadu.gov.in",
+      "Telangana": "edu-director@telangana.gov.in",
+      "Tripura": "edu-director@tripura.gov.in",
+      "Uttar Pradesh": "edu-director@uttarpradesh.gov.in",
+      "Uttarakhand": "edu-director@uttarakhand.gov.in",
+      "West Bengal": "edu-director@westbengal.gov.in",
+      "Andaman and Nicobar": "edu-director@andamanandnicobar.gov.in",
+      "Chandigarh": "edu-director@chandigarh.gov.in",
+      "Dadra and Nagar Haveli and Daman and Diu": "edu-director@dadraandnagarhavelianddamananddiu.gov.in",
+      "Delhi": "edu-director@delhi.gov.in",
+      "Jammu and Kashmir": "edu-director@jammuandkashmir.gov.in",
+      "Ladakh": "edu-director@ladakh.gov.in",
+      "Lakshadweep": "edu-director@lakshadweep.gov.in",
+      "Puducherry": "edu-director@puducherry.gov.in"
+    },
+    "forest": {
+      "Andhra Pradesh": "pccf-forest@andhrapradesh.gov.in",
+      "Arunachal Pradesh": "pccf-forest@arunachalpradesh.gov.in",
+      "Assam": "pccf-forest@assam.gov.in",
+      "Bihar": "pccf-forest@bihar.gov.in",
+      "Chhattisgarh": "pccf-forest@chhattisgarh.gov.in",
+      "Goa": "pccf-forest@goa.gov.in",
+      "Gujarat": "pccf-forest@gujarat.gov.in",
+      "Haryana": "pccf-forest@haryana.gov.in",
+      "Himachal Pradesh": "pccf-forest@himachalpradesh.gov.in",
+      "Jharkhand": "pccf-forest@jharkhand.gov.in",
+      "Karnataka": "pccf-forest@karnataka.gov.in",
+      "Kerala": "pccf-forest@kerala.gov.in",
+      "Madhya Pradesh": "pccf-forest@madhyapradesh.gov.in",
+      "Maharashtra": "pccf-forest@maharashtra.gov.in",
+      "Manipur": "pccf-forest@manipur.gov.in",
+      "Meghalaya": "pccf-forest@meghalaya.gov.in",
+      "Mizoram": "pccf-forest@mizoram.gov.in",
+      "Nagaland": "pccf-forest@nagaland.gov.in",
+      "Odisha": "pccf-forest@odisha.gov.in",
+      "Punjab": "pccf-forest@punjab.gov.in",
+      "Rajasthan": "pccf-forest@rajasthan.gov.in",
+      "Sikkim": "pccf-forest@sikkim.gov.in",
+      "Tamil Nadu": "pccf-forest@tamilnadu.gov.in",
+      "Telangana": "pccf-forest@telangana.gov.in",
+      "Tripura": "pccf-forest@tripura.gov.in",
+      "Uttar Pradesh": "pccf-forest@uttarpradesh.gov.in",
+      "Uttarakhand": "pccf-forest@uttarakhand.gov.in",
+      "West Bengal": "pccf-forest@westbengal.gov.in",
+      "Andaman and Nicobar": "pccf-forest@andamanandnicobar.gov.in",
+      "Chandigarh": "pccf-forest@chandigarh.gov.in",
+      "Dadra and Nagar Haveli and Daman and Diu": "pccf-forest@dadraandnagarhavelianddamananddiu.gov.in",
+      "Delhi": "pccf-forest@delhi.gov.in",
+      "Jammu and Kashmir": "pccf-forest@jammuandkashmir.gov.in",
+      "Ladakh": "pccf-forest@ladakh.gov.in",
+      "Lakshadweep": "pccf-forest@lakshadweep.gov.in",
+      "Puducherry": "pccf-forest@puducherry.gov.in"
+    },
+    "electricity": {
+      "Andhra Pradesh": "energy-secy@andhrapradesh.gov.in",
+      "Arunachal Pradesh": "energy-secy@arunachalpradesh.gov.in",
+      "Assam": "energy-secy@assam.gov.in",
+      "Bihar": "energy-secy@bihar.gov.in",
+      "Chhattisgarh": "energy-secy@chhattisgarh.gov.in",
+      "Goa": "energy-secy@goa.gov.in",
+      "Gujarat": "energy-secy@gujarat.gov.in",
+      "Haryana": "energy-secy@haryana.gov.in",
+      "Himachal Pradesh": "energy-secy@himachalpradesh.gov.in",
+      "Jharkhand": "energy-secy@jharkhand.gov.in",
+      "Karnataka": "energy-secy@karnataka.gov.in",
+      "Kerala": "energy-secy@kerala.gov.in",
+      "Madhya Pradesh": "energy-secy@madhyapradesh.gov.in",
+      "Maharashtra": "energy-secy@maharashtra.gov.in",
+      "Manipur": "energy-secy@manipur.gov.in",
+      "Meghalaya": "energy-secy@meghalaya.gov.in",
+      "Mizoram": "energy-secy@mizoram.gov.in",
+      "Nagaland": "energy-secy@nagaland.gov.in",
+      "Odisha": "energy-secy@odisha.gov.in",
+      "Punjab": "energy-secy@punjab.gov.in",
+      "Rajasthan": "energy-secy@rajasthan.gov.in",
+      "Sikkim": "energy-secy@sikkim.gov.in",
+      "Tamil Nadu": "energy-secy@tamilnadu.gov.in",
+      "Telangana": "energy-secy@telangana.gov.in",
+      "Tripura": "energy-secy@tripura.gov.in",
+      "Uttar Pradesh": "energy-secy@uttarpradesh.gov.in",
+      "Uttarakhand": "energy-secy@uttarakhand.gov.in",
+      "West Bengal": "energy-secy@westbengal.gov.in",
+      "Andaman and Nicobar": "energy-secy@andamanandnicobar.gov.in",
+      "Chandigarh": "energy-secy@chandigarh.gov.in",
+      "Dadra and Nagar Haveli and Daman and Diu": "energy-secy@dadraandnagarhavelianddamananddiu.gov.in",
+      "Delhi": "energy-secy@delhi.gov.in",
+      "Jammu and Kashmir": "energy-secy@jammuandkashmir.gov.in",
+      "Ladakh": "energy-secy@ladakh.gov.in",
+      "Lakshadweep": "energy-secy@lakshadweep.gov.in",
+      "Puducherry": "energy-secy@puducherry.gov.in"
+    },
+    "water_resources": {
+      "Andhra Pradesh": "water-dept@andhrapradesh.gov.in",
+      "Arunachal Pradesh": "water-dept@arunachalpradesh.gov.in",
+      "Assam": "water-dept@assam.gov.in",
+      "Bihar": "water-dept@bihar.gov.in",
+      "Chhattisgarh": "water-dept@chhattisgarh.gov.in",
+      "Goa": "water-dept@goa.gov.in",
+      "Gujarat": "water-dept@gujarat.gov.in",
+      "Haryana": "water-dept@haryana.gov.in",
+      "Himachal Pradesh": "water-dept@himachalpradesh.gov.in",
+      "Jharkhand": "water-dept@jharkhand.gov.in",
+      "Karnataka": "water-dept@karnataka.gov.in",
+      "Kerala": "water-dept@kerala.gov.in",
+      "Madhya Pradesh": "water-dept@madhyapradesh.gov.in",
+      "Maharashtra": "water-dept@maharashtra.gov.in",
+      "Manipur": "water-dept@manipur.gov.in",
+      "Meghalaya": "water-dept@meghalaya.gov.in",
+      "Mizoram": "water-dept@mizoram.gov.in",
+      "Nagaland": "water-dept@nagaland.gov.in",
+      "Odisha": "water-dept@odisha.gov.in",
+      "Punjab": "water-dept@punjab.gov.in",
+      "Rajasthan": "water-dept@rajasthan.gov.in",
+      "Sikkim": "water-dept@sikkim.gov.in",
+      "Tamil Nadu": "water-dept@tamilnadu.gov.in",
+      "Telangana": "water-dept@telangana.gov.in",
+      "Tripura": "water-dept@tripura.gov.in",
+      "Uttar Pradesh": "water-dept@uttarpradesh.gov.in",
+      "Uttarakhand": "water-dept@uttarakhand.gov.in",
+      "West Bengal": "water-dept@westbengal.gov.in",
+      "Andaman and Nicobar": "water-dept@andamanandnicobar.gov.in",
+      "Chandigarh": "water-dept@chandigarh.gov.in",
+      "Dadra and Nagar Haveli and Daman and Diu": "water-dept@dadraandnagarhavelianddamananddiu.gov.in",
+      "Delhi": "water-dept@delhi.gov.in",
+      "Jammu and Kashmir": "water-dept@jammuandkashmir.gov.in",
+      "Ladakh": "water-dept@ladakh.gov.in",
+      "Lakshadweep": "water-dept@lakshadweep.gov.in",
+      "Puducherry": "water-dept@puducherry.gov.in"
+    },
+    "transport": {
+      "Andhra Pradesh": "transport-comm@andhrapradesh.gov.in",
+      "Arunachal Pradesh": "transport-comm@arunachalpradesh.gov.in",
+      "Assam": "transport-comm@assam.gov.in",
+      "Bihar": "transport-comm@bihar.gov.in",
+      "Chhattisgarh": "transport-comm@chhattisgarh.gov.in",
+      "Goa": "transport-comm@goa.gov.in",
+      "Gujarat": "transport-comm@gujarat.gov.in",
+      "Haryana": "transport-comm@haryana.gov.in",
+      "Himachal Pradesh": "transport-comm@himachalpradesh.gov.in",
+      "Jharkhand": "transport-comm@jharkhand.gov.in",
+      "Karnataka": "transport-comm@karnataka.gov.in",
+      "Kerala": "transport-comm@kerala.gov.in",
+      "Madhya Pradesh": "transport-comm@madhyapradesh.gov.in",
+      "Maharashtra": "transport-comm@maharashtra.gov.in",
+      "Manipur": "transport-comm@manipur.gov.in",
+      "Meghalaya": "transport-comm@meghalaya.gov.in",
+      "Mizoram": "transport-comm@mizoram.gov.in",
+      "Nagaland": "transport-comm@nagaland.gov.in",
+      "Odisha": "transport-comm@odisha.gov.in",
+      "Punjab": "transport-comm@punjab.gov.in",
+      "Rajasthan": "transport-comm@rajasthan.gov.in",
+      "Sikkim": "transport-comm@sikkim.gov.in",
+      "Tamil Nadu": "transport-comm@tamilnadu.gov.in",
+      "Telangana": "transport-comm@telangana.gov.in",
+      "Tripura": "transport-comm@tripura.gov.in",
+      "Uttar Pradesh": "transport-comm@uttarpradesh.gov.in",
+      "Uttarakhand": "transport-comm@uttarakhand.gov.in",
+      "West Bengal": "transport-comm@westbengal.gov.in",
+      "Andaman and Nicobar": "transport-comm@andamanandnicobar.gov.in",
+      "Chandigarh": "transport-comm@chandigarh.gov.in",
+      "Dadra and Nagar Haveli and Daman and Diu": "transport-comm@dadraandnagarhavelianddamananddiu.gov.in",
+      "Delhi": "transport-comm@delhi.gov.in",
+      "Jammu and Kashmir": "transport-comm@jammuandkashmir.gov.in",
+      "Ladakh": "transport-comm@ladakh.gov.in",
+      "Lakshadweep": "transport-comm@lakshadweep.gov.in",
+      "Puducherry": "transport-comm@puducherry.gov.in"
+    },
+    "food_civil_supplies": {
+      "Andhra Pradesh": "food-director@andhrapradesh.gov.in",
+      "Arunachal Pradesh": "food-director@arunachalpradesh.gov.in",
+      "Assam": "food-director@assam.gov.in",
+      "Bihar": "food-director@bihar.gov.in",
+      "Chhattisgarh": "food-director@chhattisgarh.gov.in",
+      "Goa": "food-director@goa.gov.in",
+      "Gujarat": "food-director@gujarat.gov.in",
+      "Haryana": "food-director@haryana.gov.in",
+      "Himachal Pradesh": "food-director@himachalpradesh.gov.in",
+      "Jharkhand": "food-director@jharkhand.gov.in",
+      "Karnataka": "food-director@karnataka.gov.in",
+      "Kerala": "food-director@kerala.gov.in",
+      "Madhya Pradesh": "food-director@madhyapradesh.gov.in",
+      "Maharashtra": "food-director@maharashtra.gov.in",
+      "Manipur": "food-director@manipur.gov.in",
+      "Meghalaya": "food-director@meghalaya.gov.in",
+      "Mizoram": "food-director@mizoram.gov.in",
+      "Nagaland": "food-director@nagaland.gov.in",
+      "Odisha": "food-director@odisha.gov.in",
+      "Punjab": "food-director@punjab.gov.in",
+      "Rajasthan": "food-director@rajasthan.gov.in",
+      "Sikkim": "food-director@sikkim.gov.in",
+      "Tamil Nadu": "food-director@tamilnadu.gov.in",
+      "Telangana": "food-director@telangana.gov.in",
+      "Tripura": "food-director@tripura.gov.in",
+      "Uttar Pradesh": "food-director@uttarpradesh.gov.in",
+      "Uttarakhand": "food-director@uttarakhand.gov.in",
+      "West Bengal": "food-director@westbengal.gov.in",
+      "Andaman and Nicobar": "food-director@andamanandnicobar.gov.in",
+      "Chandigarh": "food-director@chandigarh.gov.in",
+      "Dadra and Nagar Haveli and Daman and Diu": "food-director@dadraandnagarhavelianddamananddiu.gov.in",
+      "Delhi": "food-director@delhi.gov.in",
+      "Jammu and Kashmir": "food-director@jammuandkashmir.gov.in",
+      "Ladakh": "food-director@ladakh.gov.in",
+      "Lakshadweep": "food-director@lakshadweep.gov.in",
+      "Puducherry": "food-director@puducherry.gov.in"
+    },
+    "women_child": {
+      "Andhra Pradesh": "wcd-director@andhrapradesh.gov.in",
+      "Arunachal Pradesh": "wcd-director@arunachalpradesh.gov.in",
+      "Assam": "wcd-director@assam.gov.in",
+      "Bihar": "wcd-director@bihar.gov.in",
+      "Chhattisgarh": "wcd-director@chhattisgarh.gov.in",
+      "Goa": "wcd-director@goa.gov.in",
+      "Gujarat": "wcd-director@gujarat.gov.in",
+      "Haryana": "wcd-director@haryana.gov.in",
+      "Himachal Pradesh": "wcd-director@himachalpradesh.gov.in",
+      "Jharkhand": "wcd-director@jharkhand.gov.in",
+      "Karnataka": "wcd-director@karnataka.gov.in",
+      "Kerala": "wcd-director@kerala.gov.in",
+      "Madhya Pradesh": "wcd-director@madhyapradesh.gov.in",
+      "Maharashtra": "wcd-director@maharashtra.gov.in",
+      "Manipur": "wcd-director@manipur.gov.in",
+      "Meghalaya": "wcd-director@meghalaya.gov.in",
+      "Mizoram": "wcd-director@mizoram.gov.in",
+      "Nagaland": "wcd-director@nagaland.gov.in",
+      "Odisha": "wcd-director@odisha.gov.in",
+      "Punjab": "wcd-director@punjab.gov.in",
+      "Rajasthan": "wcd-director@rajasthan.gov.in",
+      "Sikkim": "wcd-director@sikkim.gov.in",
+      "Tamil Nadu": "wcd-director@tamilnadu.gov.in",
+      "Telangana": "wcd-director@telangana.gov.in",
+      "Tripura": "wcd-director@tripura.gov.in",
+      "Uttar Pradesh": "wcd-director@uttarpradesh.gov.in",
+      "Uttarakhand": "wcd-director@uttarakhand.gov.in",
+      "West Bengal": "wcd-director@westbengal.gov.in",
+      "Andaman and Nicobar": "wcd-director@andamanandnicobar.gov.in",
+      "Chandigarh": "wcd-director@chandigarh.gov.in",
+      "Dadra and Nagar Haveli and Daman and Diu": "wcd-director@dadraandnagarhavelianddamananddiu.gov.in",
+      "Delhi": "wcd-director@delhi.gov.in",
+      "Jammu and Kashmir": "wcd-director@jammuandkashmir.gov.in",
+      "Ladakh": "wcd-director@ladakh.gov.in",
+      "Lakshadweep": "wcd-director@lakshadweep.gov.in",
+      "Puducherry": "wcd-director@puducherry.gov.in"
+    },
+    "revenue": {
+      "Andhra Pradesh": "revenue-secy@andhrapradesh.gov.in",
+      "Arunachal Pradesh": "revenue-secy@arunachalpradesh.gov.in",
+      "Assam": "revenue-secy@assam.gov.in",
+      "Bihar": "revenue-secy@bihar.gov.in",
+      "Chhattisgarh": "revenue-secy@chhattisgarh.gov.in",
+      "Goa": "revenue-secy@goa.gov.in",
+      "Gujarat": "revenue-secy@gujarat.gov.in",
+      "Haryana": "revenue-secy@haryana.gov.in",
+      "Himachal Pradesh": "revenue-secy@himachalpradesh.gov.in",
+      "Jharkhand": "revenue-secy@jharkhand.gov.in",
+      "Karnataka": "revenue-secy@karnataka.gov.in",
+      "Kerala": "revenue-secy@kerala.gov.in",
+      "Madhya Pradesh": "revenue-secy@madhyapradesh.gov.in",
+      "Maharashtra": "revenue-secy@maharashtra.gov.in",
+      "Manipur": "revenue-secy@manipur.gov.in",
+      "Meghalaya": "revenue-secy@meghalaya.gov.in",
+      "Mizoram": "revenue-secy@mizoram.gov.in",
+      "Nagaland": "revenue-secy@nagaland.gov.in",
+      "Odisha": "revenue-secy@odisha.gov.in",
+      "Punjab": "revenue-secy@punjab.gov.in",
+      "Rajasthan": "revenue-secy@rajasthan.gov.in",
+      "Sikkim": "revenue-secy@sikkim.gov.in",
+      "Tamil Nadu": "revenue-secy@tamilnadu.gov.in",
+      "Telangana": "revenue-secy@telangana.gov.in",
+      "Tripura": "revenue-secy@tripura.gov.in",
+      "Uttar Pradesh": "revenue-secy@uttarpradesh.gov.in",
+      "Uttarakhand": "revenue-secy@uttarakhand.gov.in",
+      "West Bengal": "revenue-secy@westbengal.gov.in",
+      "Andaman and Nicobar": "revenue-secy@andamanandnicobar.gov.in",
+      "Chandigarh": "revenue-secy@chandigarh.gov.in",
+      "Dadra and Nagar Haveli and Daman and Diu": "revenue-secy@dadraandnagarhavelianddamananddiu.gov.in",
+      "Delhi": "revenue-secy@delhi.gov.in",
+      "Jammu and Kashmir": "revenue-secy@jammuandkashmir.gov.in",
+      "Ladakh": "revenue-secy@ladakh.gov.in",
+      "Lakshadweep": "revenue-secy@lakshadweep.gov.in",
+      "Puducherry": "revenue-secy@puducherry.gov.in"
+    }
+  },
+  "local_routing": {
+    "municipality": {
+      "Andhra Pradesh": {
+        "Visakhapatnam": "municipality-visakhapatnam@ap.gov.in",
+        "Vijayawada": "municipality-vijayawada@ap.gov.in",
+        "Guntur": "municipality-guntur@ap.gov.in",
+        "Nellore": "municipality-nellore@ap.gov.in",
+        "Kurnool": "municipality-kurnool@ap.gov.in",
+        "Tirupati": "municipality-tirupati@ap.gov.in",
+        "Rajahmundry": "municipality-rajahmundry@ap.gov.in",
+        "Kakinada": "municipality-kakinada@ap.gov.in",
+        "Anantapur": "municipality-anantapur@ap.gov.in",
+        "Chittoor": "municipality-chittoor@ap.gov.in"
+      },
+      "Arunachal Pradesh": {
+        "Itanagar": "municipality-itanagar@arunachal.gov.in",
+        "Naharlagun": "municipality-naharlagun@arunachal.gov.in",
+        "Pasighat": "municipality-pasighat@arunachal.gov.in",
+        "Tawang": "municipality-tawang@arunachal.gov.in",
+        "Ziro": "municipality-ziro@arunachal.gov.in"
+      },
+      "Assam": {
+        "Guwahati": "municipality-guwahati@assam.gov.in",
+        "Dibrugarh": "municipality-dibrugarh@assam.gov.in",
+        "Jorhat": "municipality-jorhat@assam.gov.in",
+        "Silchar": "municipality-silchar@assam.gov.in",
+        "Tinsukia": "municipality-tinsukia@assam.gov.in",
+        "Nagaon": "municipality-nagaon@assam.gov.in",
+        "Bongaigaon": "municipality-bongaigaon@assam.gov.in"
+      },
+      "Bihar": {
+        "Patna": "municipality-patna@bihar.gov.in",
+        "Gaya": "municipality-gaya@bihar.gov.in",
+        "Muzaffarpur": "municipality-muzaffarpur@bihar.gov.in",
+        "Bhagalpur": "municipality-bhagalpur@bihar.gov.in",
+        "Purnia": "municipality-purnia@bihar.gov.in",
+        "Darbhanga": "municipality-darbhanga@bihar.gov.in",
+        "Ara": "municipality-ara@bihar.gov.in",
+        "Bihar Sharif": "municipality-biharsharif@bihar.gov.in",
+        "Begusarai": "municipality-begusarai@bihar.gov.in"
+      },
+      "Chhattisgarh": {
+        "Raipur": "municipality-raipur@cg.gov.in",
+        "Bhilai": "municipality-bhilai@cg.gov.in",
+        "Bilaspur": "municipality-bilaspur@cg.gov.in",
+        "Korba": "municipality-korba@cg.gov.in",
+        "Raigarh": "municipality-raigarh@cg.gov.in",
+        "Jagdalpur": "municipality-jagdalpur@cg.gov.in"
+      },
+      "Goa": {
+        "Panaji": "municipality-panaji@goa.gov.in",
+        "Margao": "municipality-margao@goa.gov.in",
+        "Vasco da Gama": "municipality-vasco@goa.gov.in",
+        "Mapusa": "municipality-mapusa@goa.gov.in",
+        "Ponda": "municipality-ponda@goa.gov.in"
+      },
+      "Gujarat": {
+        "Ahmedabad": "municipality-ahmedabad@gujarat.gov.in",
+        "Surat": "municipality-surat@gujarat.gov.in",
+        "Vadodara": "municipality-vadodara@gujarat.gov.in",
+        "Rajkot": "municipality-rajkot@gujarat.gov.in",
+        "Gandhinagar": "municipality-gandhinagar@gujarat.gov.in",
+        "Bhavnagar": "municipality-bhavnagar@gujarat.gov.in",
+        "Jamnagar": "municipality-jamnagar@gujarat.gov.in",
+        "Junagadh": "municipality-junagadh@gujarat.gov.in",
+        "Anand": "municipality-anand@gujarat.gov.in",
+        "Mehsana": "municipality-mehsana@gujarat.gov.in",
+        "Nadiad": "municipality-nadiad@gujarat.gov.in",
+        "Morbi": "municipality-morbi@gujarat.gov.in"
+      },
+      "Haryana": {
+        "Faridabad": "municipality-faridabad@haryana.gov.in",
+        "Gurugram": "municipality-gurugram@haryana.gov.in",
+        "Panipat": "municipality-panipat@haryana.gov.in",
+        "Ambala": "municipality-ambala@haryana.gov.in",
+        "Yamunanagar": "municipality-yamunanagar@haryana.gov.in",
+        "Rohtak": "municipality-rohtak@haryana.gov.in",
+        "Hisar": "municipality-hisar@haryana.gov.in",
+        "Karnal": "municipality-karnal@haryana.gov.in",
+        "Sonipat": "municipality-sonipat@haryana.gov.in"
+      },
+      "Himachal Pradesh": {
+        "Shimla": "municipality-shimla@hp.gov.in",
+        "Dharamshala": "municipality-dharamshala@hp.gov.in",
+        "Solan": "municipality-solan@hp.gov.in",
+        "Mandi": "municipality-mandi@hp.gov.in",
+        "Kullu": "municipality-kullu@hp.gov.in",
+        "Baddi": "municipality-baddi@hp.gov.in"
+      },
+      "Jharkhand": {
+        "Ranchi": "municipality-ranchi@jharkhand.gov.in",
+        "Jamshedpur": "municipality-jamshedpur@jharkhand.gov.in",
+        "Dhanbad": "municipality-dhanbad@jharkhand.gov.in",
+        "Bokaro": "municipality-bokaro@jharkhand.gov.in",
+        "Deoghar": "municipality-deoghar@jharkhand.gov.in",
+        "Hazaribagh": "municipality-hazaribagh@jharkhand.gov.in",
+        "Giridih": "municipality-giridih@jharkhand.gov.in"
+      },
+      "Karnataka": {
+        "Bengaluru": "municipality-bengaluru@karnataka.gov.in",
+        "Mysuru": "municipality-mysuru@karnataka.gov.in",
+        "Hubli-Dharwad": "municipality-hublidharwad@karnataka.gov.in",
+        "Mangaluru": "municipality-mangaluru@karnataka.gov.in",
+        "Belagavi": "municipality-belagavi@karnataka.gov.in",
+        "Kalaburagi": "municipality-kalaburagi@karnataka.gov.in",
+        "Ballari": "municipality-ballari@karnataka.gov.in",
+        "Vijayapura": "municipality-vijayapura@karnataka.gov.in",
+        "Shivamogga": "municipality-shivamogga@karnataka.gov.in",
+        "Tumakuru": "municipality-tumakuru@karnataka.gov.in"
+      },
+      "Kerala": {
+        "Thiruvananthapuram": "municipality-tvm@kerala.gov.in",
+        "Kochi": "municipality-kochi@kerala.gov.in",
+        "Kozhikode": "municipality-kozhikode@kerala.gov.in",
+        "Thrissur": "municipality-thrissur@kerala.gov.in",
+        "Kollam": "municipality-kollam@kerala.gov.in",
+        "Palakkad": "municipality-palakkad@kerala.gov.in",
+        "Alappuzha": "municipality-alappuzha@kerala.gov.in",
+        "Kannur": "municipality-kannur@kerala.gov.in",
+        "Kottayam": "municipality-kottayam@kerala.gov.in"
+      },
+      "Madhya Pradesh": {
+        "Indore": "municipality-indore@mp.gov.in",
+        "Bhopal": "municipality-bhopal@mp.gov.in",
+        "Jabalpur": "municipality-jabalpur@mp.gov.in",
+        "Gwalior": "municipality-gwalior@mp.gov.in",
+        "Ujjain": "municipality-ujjain@mp.gov.in",
+        "Sagar": "municipality-sagar@mp.gov.in",
+        "Rewa": "municipality-rewa@mp.gov.in",
+        "Satna": "municipality-satna@mp.gov.in",
+        "Dewas": "municipality-dewas@mp.gov.in"
+      },
+      "Maharashtra": {
+        "Mumbai": "municipality-mumbai@maharashtra.gov.in",
+        "Pune": "municipality-pune@maharashtra.gov.in",
+        "Nagpur": "municipality-nagpur@maharashtra.gov.in",
+        "Nashik": "municipality-nashik@maharashtra.gov.in",
+        "Thane": "municipality-thane@maharashtra.gov.in",
+        "Aurangabad": "municipality-aurangabad@maharashtra.gov.in",
+        "Solapur": "municipality-solapur@maharashtra.gov.in",
+        "Kolhapur": "municipality-kolhapur@maharashtra.gov.in",
+        "Amravati": "municipality-amravati@maharashtra.gov.in",
+        "Navi Mumbai": "municipality-navimumbai@maharashtra.gov.in",
+        "Pimpri-Chinchwad": "municipality-pimpri@maharashtra.gov.in"
+      },
+      "Manipur": {
+        "Imphal": "municipality-imphal@manipur.gov.in",
+        "Churachandpur": "municipality-churachandpur@manipur.gov.in",
+        "Thoubal": "municipality-thoubal@manipur.gov.in",
+        "Bishnupur": "municipality-bishnupur@manipur.gov.in"
+      },
+      "Meghalaya": {
+        "Shillong": "municipality-shillong@meghalaya.gov.in",
+        "Tura": "municipality-tura@meghalaya.gov.in",
+        "Jowai": "municipality-jowai@meghalaya.gov.in"
+      },
+      "Mizoram": {
+        "Aizawl": "municipality-aizawl@mizoram.gov.in",
+        "Lunglei": "municipality-lunglei@mizoram.gov.in",
+        "Saiha": "municipality-saiha@mizoram.gov.in"
+      },
+      "Nagaland": {
+        "Kohima": "municipality-kohima@nagaland.gov.in",
+        "Dimapur": "municipality-dimapur@nagaland.gov.in",
+        "Mokokchung": "municipality-mokokchung@nagaland.gov.in"
+      },
+      "Odisha": {
+        "Bhubaneswar": "municipality-bhubaneswar@odisha.gov.in",
+        "Cuttack": "municipality-cuttack@odisha.gov.in",
+        "Rourkela": "municipality-rourkela@odisha.gov.in",
+        "Berhampur": "municipality-berhampur@odisha.gov.in",
+        "Sambalpur": "municipality-sambalpur@odisha.gov.in",
+        "Puri": "municipality-puri@odisha.gov.in",
+        "Balasore": "municipality-balasore@odisha.gov.in"
+      },
+      "Punjab": {
+        "Ludhiana": "municipality-ludhiana@punjab.gov.in",
+        "Amritsar": "municipality-amritsar@punjab.gov.in",
+        "Jalandhar": "municipality-jalandhar@punjab.gov.in",
+        "Patiala": "municipality-patiala@punjab.gov.in",
+        "Bathinda": "municipality-bathinda@punjab.gov.in",
+        "Mohali": "municipality-mohali@punjab.gov.in",
+        "Pathankot": "municipality-pathankot@punjab.gov.in"
+      },
+      "Rajasthan": {
+        "Jaipur": "municipality-jaipur@rajasthan.gov.in",
+        "Jodhpur": "municipality-jodhpur@rajasthan.gov.in",
+        "Kota": "municipality-kota@rajasthan.gov.in",
+        "Ajmer": "municipality-ajmer@rajasthan.gov.in",
+        "Bikaner": "municipality-bikaner@rajasthan.gov.in",
+        "Udaipur": "municipality-udaipur@rajasthan.gov.in",
+        "Bhilwara": "municipality-bhilwara@rajasthan.gov.in",
+        "Alwar": "municipality-alwar@rajasthan.gov.in",
+        "Sikar": "municipality-sikar@rajasthan.gov.in"
+      },
+      "Sikkim": {
+        "Gangtok": "municipality-gangtok@sikkim.gov.in",
+        "Namchi": "municipality-namchi@sikkim.gov.in",
+        "Mangan": "municipality-mangan@sikkim.gov.in"
+      },
+      "Tamil Nadu": {
+        "Chennai": "municipality-chennai@tn.gov.in",
+        "Coimbatore": "municipality-coimbatore@tn.gov.in",
+        "Madurai": "municipality-madurai@tn.gov.in",
+        "Tiruchirappalli": "municipality-trichy@tn.gov.in",
+        "Salem": "municipality-salem@tn.gov.in",
+        "Tirunelveli": "municipality-tirunelveli@tn.gov.in",
+        "Erode": "municipality-erode@tn.gov.in",
+        "Vellore": "municipality-vellore@tn.gov.in",
+        "Thanjavur": "municipality-thanjavur@tn.gov.in",
+        "Tiruppur": "municipality-tiruppur@tn.gov.in"
+      },
+      "Telangana": {
+        "Hyderabad": "municipality-hyderabad@telangana.gov.in",
+        "Warangal": "municipality-warangal@telangana.gov.in",
+        "Nizamabad": "municipality-nizamabad@telangana.gov.in",
+        "Khammam": "municipality-khammam@telangana.gov.in",
+        "Karimnagar": "municipality-karimnagar@telangana.gov.in",
+        "Ramagundam": "municipality-ramagundam@telangana.gov.in"
+      },
+      "Tripura": {
+        "Agartala": "municipality-agartala@tripura.gov.in",
+        "Dharmanagar": "municipality-dharmanagar@tripura.gov.in",
+        "Udaipur": "municipality-udaipur@tripura.gov.in"
+      },
+      "Uttar Pradesh": {
+        "Lucknow": "municipality-lucknow@up.gov.in",
+        "Kanpur": "municipality-kanpur@up.gov.in",
+        "Ghaziabad": "municipality-ghaziabad@up.gov.in",
+        "Agra": "municipality-agra@up.gov.in",
+        "Meerut": "municipality-meerut@up.gov.in",
+        "Varanasi": "municipality-varanasi@up.gov.in",
+        "Allahabad": "municipality-allahabad@up.gov.in",
+        "Bareilly": "municipality-bareilly@up.gov.in",
+        "Aligarh": "municipality-aligarh@up.gov.in",
+        "Moradabad": "municipality-moradabad@up.gov.in",
+        "Gorakhpur": "municipality-gorakhpur@up.gov.in",
+        "Noida": "municipality-noida@up.gov.in"
+      },
+      "Uttarakhand": {
+        "Dehradun": "municipality-dehradun@uk.gov.in",
+        "Haridwar": "municipality-haridwar@uk.gov.in",
+        "Roorkee": "municipality-roorkee@uk.gov.in",
+        "Haldwani": "municipality-haldwani@uk.gov.in",
+        "Rudrapur": "municipality-rudrapur@uk.gov.in",
+        "Kashipur": "municipality-kashipur@uk.gov.in"
+      },
+      "West Bengal": {
+        "Kolkata": "municipality-kolkata@wb.gov.in",
+        "Howrah": "municipality-howrah@wb.gov.in",
+        "Durgapur": "municipality-durgapur@wb.gov.in",
+        "Asansol": "municipality-asansol@wb.gov.in",
+        "Siliguri": "municipality-siliguri@wb.gov.in",
+        "Bardhaman": "municipality-bardhaman@wb.gov.in",
+        "Malda": "municipality-malda@wb.gov.in",
+        "Barasat": "municipality-barasat@wb.gov.in"
+      },
+      "Andaman and Nicobar": {
+        "Port Blair": "municipality-portblair@andaman.gov.in",
+        "Rangat": "municipality-rangat@andaman.gov.in"
+      },
+      "Chandigarh": {
+        "Chandigarh": "municipality-chandigarh@chandigarh.gov.in",
+        "Manimajra": "municipality-manimajra@chandigarh.gov.in"
+      },
+      "Dadra and Nagar Haveli and Daman and Diu": {
+        "Daman": "municipality-daman@daman.gov.in",
+        "Diu": "municipality-diu@daman.gov.in",
+        "Silvassa": "municipality-silvassa@daman.gov.in"
+      },
+      "Delhi": {
+        "New Delhi": "municipality-newdelhi@delhi.gov.in",
+        "North Delhi": "municipality-northdelhi@delhi.gov.in",
+        "South Delhi": "municipality-southdelhi@delhi.gov.in",
+        "East Delhi": "municipality-eastdelhi@delhi.gov.in",
+        "West Delhi": "municipality-westdelhi@delhi.gov.in",
+        "Central Delhi": "municipality-centraldelhi@delhi.gov.in",
+        "North East Delhi": "municipality-neadelhi@delhi.gov.in",
+        "North West Delhi": "municipality-nwdelhi@delhi.gov.in",
+        "South East Delhi": "municipality-sedelhi@delhi.gov.in",
+        "South West Delhi": "municipality-swdelhi@delhi.gov.in",
+        "Shahdara": "municipality-shahdara@delhi.gov.in",
+        "Dwarka": "municipality-dwarka@delhi.gov.in"
+      },
+      "Jammu and Kashmir": {
+        "Srinagar": "municipality-srinagar@jk.gov.in",
+        "Jammu": "municipality-jammu@jk.gov.in",
+        "Anantnag": "municipality-anantnag@jk.gov.in",
+        "Baramulla": "municipality-baramulla@jk.gov.in",
+        "Sopore": "municipality-sopore@jk.gov.in",
+        "Kathua": "municipality-kathua@jk.gov.in"
+      },
+      "Ladakh": {
+        "Leh": "municipality-leh@ladakh.gov.in",
+        "Kargil": "municipality-kargil@ladakh.gov.in"
+      },
+      "Lakshadweep": {
+        "Kavaratti": "municipality-kavaratti@lakshadweep.gov.in",
+        "Agatti": "municipality-agatti@lakshadweep.gov.in"
+      },
+      "Puducherry": {
+        "Puducherry": "municipality-puducherry@puducherry.gov.in",
+        "Karaikal": "municipality-karaikal@puducherry.gov.in",
+        "Mahe": "municipality-mahe@puducherry.gov.in",
+        "Yanam": "municipality-yanam@puducherry.gov.in"
+      }
+    },
+    "police": {
+      "Andhra Pradesh": {
+        "Visakhapatnam": "cp-visakhapatnam@appolice.gov.in",
+        "Vijayawada": "cp-vijayawada@appolice.gov.in",
+        "Guntur": "sp-guntur@appolice.gov.in",
+        "Nellore": "sp-nellore@appolice.gov.in",
+        "Kurnool": "sp-kurnool@appolice.gov.in",
+        "Tirupati": "sp-tirupati@appolice.gov.in",
+        "Rajahmundry": "sp-rajahmundry@appolice.gov.in",
+        "Kakinada": "sp-kakinada@appolice.gov.in",
+        "Anantapur": "sp-anantapur@appolice.gov.in",
+        "Chittoor": "sp-chittoor@appolice.gov.in"
+      },
+      "Arunachal Pradesh": {
+        "Itanagar": "sp-papumpare@arunachalpradeshpolice.gov.in",
+        "Naharlagun": "sp-naharlagun@arunachalpradeshpolice.gov.in",
+        "Pasighat": "sp-eastsiang@arunachalpradeshpolice.gov.in",
+        "Tawang": "sp-tawang@arunachalpradeshpolice.gov.in",
+        "Ziro": "sp-lowersiang@arunachalpradeshpolice.gov.in"
+      },
+      "Assam": {
+        "Guwahati": "cp-guwahati@assampolice.gov.in",
+        "Dibrugarh": "sp-dibrugarh@assampolice.gov.in",
+        "Jorhat": "sp-jorhat@assampolice.gov.in",
+        "Silchar": "sp-cachar@assampolice.gov.in",
+        "Tinsukia": "sp-tinsukia@assampolice.gov.in",
+        "Nagaon": "sp-nagaon@assampolice.gov.in",
+        "Bongaigaon": "sp-bongaigaon@assampolice.gov.in"
+      },
+      "Bihar": {
+        "Patna": "cp-patna@biharpolice.gov.in",
+        "Gaya": "sp-gaya@biharpolice.gov.in",
+        "Muzaffarpur": "sp-muzaffarpur@biharpolice.gov.in",
+        "Bhagalpur": "sp-bhagalpur@biharpolice.gov.in",
+        "Purnia": "sp-purnia@biharpolice.gov.in",
+        "Darbhanga": "sp-darbhanga@biharpolice.gov.in",
+        "Ara": "sp-ara@biharpolice.gov.in",
+        "Bihar Sharif": "sp-nalanda@biharpolice.gov.in",
+        "Begusarai": "sp-begusarai@biharpolice.gov.in"
+      },
+      "Chhattisgarh": {
+        "Raipur": "sp-raipur@cgpolice.gov.in",
+        "Bhilai": "sp-durg@cgpolice.gov.in",
+        "Bilaspur": "sp-bilaspur@cgpolice.gov.in",
+        "Korba": "sp-korba@cgpolice.gov.in",
+        "Raigarh": "sp-raigarh@cgpolice.gov.in",
+        "Jagdalpur": "sp-jagdalpur@cgpolice.gov.in"
+      },
+      "Goa": {
+        "Panaji": "sp-northgoa@goapolice.gov.in",
+        "Margao": "sp-southgoa@goapolice.gov.in",
+        "Vasco da Gama": "sp-vasco@goapolice.gov.in",
+        "Mapusa": "sp-mapusa@goapolice.gov.in",
+        "Ponda": "sp-ponda@goapolice.gov.in"
+      },
+      "Gujarat": {
+        "Ahmedabad": "ahmedabadpolice@gujarat.gov.in",
+        "Surat": "suratpolice@gujarat.gov.in",
+        "Vadodara": "vadodaropolitan-police@gujarat.gov.in",
+        "Rajkot": "rajkotpolice@gujarat.gov.in",
+        "Gandhinagar": "gandhinagarpolice@gujarat.gov.in",
+        "Bhavnagar": "bhavnagarpolice@gujarat.gov.in",
+        "Jamnagar": "jamnagarpolice@gujarat.gov.in",
+        "Junagadh": "junagadhpolice@gujarat.gov.in",
+        "Anand": "anandpolice@gujarat.gov.in",
+        "Mehsana": "mehsanapolice@gujarat.gov.in",
+        "Nadiad": "nadiadpolice@gujarat.gov.in",
+        "Morbi": "morbipolice@gujarat.gov.in"
+      },
+      "Haryana": {
+        "Faridabad": "cp-faridabad@haryanapolice.gov.in",
+        "Gurugram": "cp-gurugram@haryanapolice.gov.in",
+        "Panipat": "sp-panipat@haryanapolice.gov.in",
+        "Ambala": "sp-ambala@haryanapolice.gov.in",
+        "Yamunanagar": "sp-yamunanagar@haryanapolice.gov.in",
+        "Rohtak": "sp-rohtak@haryanapolice.gov.in",
+        "Hisar": "sp-hisar@haryanapolice.gov.in",
+        "Karnal": "sp-karnal@haryanapolice.gov.in",
+        "Sonipat": "sp-sonipat@haryanapolice.gov.in"
+      },
+      "Himachal Pradesh": {
+        "Shimla": "sp-shimla@hppolice.gov.in",
+        "Dharamshala": "sp-kangra@hppolice.gov.in",
+        "Solan": "sp-solan@hppolice.gov.in",
+        "Mandi": "sp-mandi@hppolice.gov.in",
+        "Kullu": "sp-kullu@hppolice.gov.in",
+        "Baddi": "sp-baddi@hppolice.gov.in"
+      },
+      "Jharkhand": {
+        "Ranchi": "sp-ranchi@jhpolice.gov.in",
+        "Jamshedpur": "sp-jamshedpur@jhpolice.gov.in",
+        "Dhanbad": "sp-dhanbad@jhpolice.gov.in",
+        "Bokaro": "sp-bokaro@jhpolice.gov.in",
+        "Deoghar": "sp-deoghar@jhpolice.gov.in",
+        "Hazaribagh": "sp-hazaribagh@jhpolice.gov.in",
+        "Giridih": "sp-giridih@jhpolice.gov.in"
+      },
+      "Karnataka": {
+        "Bengaluru": "cp-bengaluru@ksp.gov.in",
+        "Mysuru": "cp-mysuru@ksp.gov.in",
+        "Hubli-Dharwad": "cp-hublidharwad@ksp.gov.in",
+        "Mangaluru": "cp-mangaluru@ksp.gov.in",
+        "Belagavi": "cp-belagavi@ksp.gov.in",
+        "Kalaburagi": "sp-kalaburagi@ksp.gov.in",
+        "Ballari": "sp-ballari@ksp.gov.in",
+        "Vijayapura": "sp-vijayapura@ksp.gov.in",
+        "Shivamogga": "sp-shivamogga@ksp.gov.in",
+        "Tumakuru": "sp-tumakuru@ksp.gov.in"
+      },
+      "Kerala": {
+        "Thiruvananthapuram": "cp-tvm@keralapolice.gov.in",
+        "Kochi": "cp-kochi@keralapolice.gov.in",
+        "Kozhikode": "cp-kozhikode@keralapolice.gov.in",
+        "Thrissur": "sp-thrissur@keralapolice.gov.in",
+        "Kollam": "sp-kollam@keralapolice.gov.in",
+        "Palakkad": "sp-palakkad@keralapolice.gov.in",
+        "Alappuzha": "sp-alappuzha@keralapolice.gov.in",
+        "Kannur": "sp-kannur@keralapolice.gov.in",
+        "Kottayam": "sp-kottayam@keralapolice.gov.in"
+      },
+      "Madhya Pradesh": {
+        "Indore": "cp-indore@mppolice.gov.in",
+        "Bhopal": "cp-bhopal@mppolice.gov.in",
+        "Jabalpur": "sp-jabalpur@mppolice.gov.in",
+        "Gwalior": "sp-gwalior@mppolice.gov.in",
+        "Ujjain": "sp-ujjain@mppolice.gov.in",
+        "Sagar": "sp-sagar@mppolice.gov.in",
+        "Rewa": "sp-rewa@mppolice.gov.in",
+        "Satna": "sp-satna@mppolice.gov.in",
+        "Dewas": "sp-dewas@mppolice.gov.in"
+      },
+      "Maharashtra": {
+        "Mumbai": "mumbaipolice-commissionerate@maharashtra.gov.in",
+        "Pune": "punepolice-commissionerate@maharashtra.gov.in",
+        "Nagpur": "nagpurpolice-commissionerate@maharashtra.gov.in",
+        "Nashik": "nashikpolice-sp@maharashtra.gov.in",
+        "Thane": "thanepolice-commissionerate@maharashtra.gov.in",
+        "Aurangabad": "aurangabadpolice-commissionerate@maharashtra.gov.in",
+        "Solapur": "solapurpolice-commissionerate@maharashtra.gov.in",
+        "Kolhapur": "kolhapurpolice-commissionerate@maharashtra.gov.in",
+        "Amravati": "amravatipolice-commissionerate@maharashtra.gov.in",
+        "Navi Mumbai": "navimumbaipolice-commissionerate@maharashtra.gov.in",
+        "Pimpri-Chinchwad": "pimpripolice-commissionerate@maharashtra.gov.in"
+      },
+      "Manipur": {
+        "Imphal": "sp-imphal@manipurpolice.gov.in",
+        "Churachandpur": "sp-churachandpur@manipurpolice.gov.in",
+        "Thoubal": "sp-thoubal@manipurpolice.gov.in",
+        "Bishnupur": "sp-bishnupur@manipurpolice.gov.in"
+      },
+      "Meghalaya": {
+        "Shillong": "sp-shillong@meghalayapolice.gov.in",
+        "Tura": "sp-tura@meghalayapolice.gov.in",
+        "Jowai": "sp-jowai@meghalayapolice.gov.in"
+      },
+      "Mizoram": {
+        "Aizawl": "sp-aizawl@mizorampolice.gov.in",
+        "Lunglei": "sp-lunglei@mizorampolice.gov.in",
+        "Saiha": "sp-saiha@mizorampolice.gov.in"
+      },
+      "Nagaland": {
+        "Kohima": "sp-kohima@nagalandpolice.gov.in",
+        "Dimapur": "sp-dimapur@nagalandpolice.gov.in",
+        "Mokokchung": "sp-mokokchung@nagalandpolice.gov.in"
+      },
+      "Odisha": {
+        "Bhubaneswar": "cp-bhubaneswar@odishapolice.gov.in",
+        "Cuttack": "cp-cuttack@odishapolice.gov.in",
+        "Rourkela": "sp-rourkela@odishapolice.gov.in",
+        "Berhampur": "sp-berhampur@odishapolice.gov.in",
+        "Sambalpur": "sp-sambalpur@odishapolice.gov.in",
+        "Puri": "sp-puri@odishapolice.gov.in",
+        "Balasore": "sp-balasore@odishapolice.gov.in"
+      },
+      "Punjab": {
+        "Ludhiana": "cp-ludhiana@punjabpolice.gov.in",
+        "Amritsar": "cp-amritsar@punjabpolice.gov.in",
+        "Jalandhar": "cp-jalandhar@punjabpolice.gov.in",
+        "Patiala": "sp-patiala@punjabpolice.gov.in",
+        "Bathinda": "sp-bathinda@punjabpolice.gov.in",
+        "Mohali": "sp-mohali@punjabpolice.gov.in",
+        "Pathankot": "sp-pathankot@punjabpolice.gov.in"
+      },
+      "Rajasthan": {
+        "Jaipur": "cp-jaipur@rajasthanpolice.gov.in",
+        "Jodhpur": "cp-jodhpur@rajasthanpolice.gov.in",
+        "Kota": "sp-kota@rajasthanpolice.gov.in",
+        "Ajmer": "sp-ajmer@rajasthanpolice.gov.in",
+        "Bikaner": "sp-bikaner@rajasthanpolice.gov.in",
+        "Udaipur": "sp-udaipur@rajasthanpolice.gov.in",
+        "Bhilwara": "sp-bhilwara@rajasthanpolice.gov.in",
+        "Alwar": "sp-alwar@rajasthanpolice.gov.in",
+        "Sikar": "sp-sikar@rajasthanpolice.gov.in"
+      },
+      "Sikkim": {
+        "Gangtok": "sp-eastdist@sikkimpolice.gov.in",
+        "Namchi": "sp-southdist@sikkimpolice.gov.in",
+        "Mangan": "sp-northdist@sikkimpolice.gov.in"
+      },
+      "Tamil Nadu": {
+        "Chennai": "cp-chennai@tnpolice.gov.in",
+        "Coimbatore": "cp-coimbatore@tnpolice.gov.in",
+        "Madurai": "cp-madurai@tnpolice.gov.in",
+        "Tiruchirappalli": "sp-trichy@tnpolice.gov.in",
+        "Salem": "sp-salem@tnpolice.gov.in",
+        "Tirunelveli": "sp-tirunelveli@tnpolice.gov.in",
+        "Erode": "sp-erode@tnpolice.gov.in",
+        "Vellore": "sp-vellore@tnpolice.gov.in",
+        "Thanjavur": "sp-thanjavur@tnpolice.gov.in",
+        "Tiruppur": "sp-tiruppur@tnpolice.gov.in"
+      },
+      "Telangana": {
+        "Hyderabad": "cp-hyderabad@tspolice.gov.in",
+        "Warangal": "cp-warangal@tspolice.gov.in",
+        "Nizamabad": "sp-nizamabad@tspolice.gov.in",
+        "Khammam": "sp-khammam@tspolice.gov.in",
+        "Karimnagar": "sp-karimnagar@tspolice.gov.in",
+        "Ramagundam": "sp-ramagundam@tspolice.gov.in"
+      },
+      "Tripura": {
+        "Agartala": "sp-westdist@tripurapolice.gov.in",
+        "Dharmanagar": "sp-northdist@tripurapolice.gov.in",
+        "Udaipur": "sp-gomati@tripurapolice.gov.in"
+      },
+      "Uttar Pradesh": {
+        "Lucknow": "cp-lucknow@uppolice.gov.in",
+        "Kanpur": "cp-kanpur@uppolice.gov.in",
+        "Ghaziabad": "sp-ghaziabad@uppolice.gov.in",
+        "Agra": "sp-agra@uppolice.gov.in",
+        "Meerut": "sp-meerut@uppolice.gov.in",
+        "Varanasi": "cp-varanasi@uppolice.gov.in",
+        "Allahabad": "cp-allahabad@uppolice.gov.in",
+        "Bareilly": "sp-bareilly@uppolice.gov.in",
+        "Aligarh": "sp-aligarh@uppolice.gov.in",
+        "Moradabad": "sp-moradabad@uppolice.gov.in",
+        "Gorakhpur": "sp-gorakhpur@uppolice.gov.in",
+        "Noida": "sp-noida@uppolice.gov.in"
+      },
+      "Uttarakhand": {
+        "Dehradun": "sp-dehradun@uttarakhandpolice.gov.in",
+        "Haridwar": "sp-haridwar@uttarakhandpolice.gov.in",
+        "Roorkee": "sp-roorkee@uttarakhandpolice.gov.in",
+        "Haldwani": "sp-haldwani@uttarakhandpolice.gov.in",
+        "Rudrapur": "sp-udhamsingh@uttarakhandpolice.gov.in",
+        "Kashipur": "sp-kashipur@uttarakhandpolice.gov.in"
+      },
+      "West Bengal": {
+        "Kolkata": "cp-kolkata@westbengalpolice.gov.in",
+        "Howrah": "sp-howrah@westbengalpolice.gov.in",
+        "Durgapur": "sp-durgapur@westbengalpolice.gov.in",
+        "Asansol": "sp-asansol@westbengalpolice.gov.in",
+        "Siliguri": "sp-siliguri@westbengalpolice.gov.in",
+        "Bardhaman": "sp-bardhaman@westbengalpolice.gov.in",
+        "Malda": "sp-malda@westbengalpolice.gov.in",
+        "Barasat": "sp-barasat@westbengalpolice.gov.in"
+      },
+      "Andaman and Nicobar": {
+        "Port Blair": "sp-portblair@andamanpolice.gov.in",
+        "Rangat": "sp-middle@andamanpolice.gov.in"
+      },
+      "Chandigarh": {
+        "Chandigarh": "cp-chandigarh@chandigarhpolice.gov.in",
+        "Manimajra": "sp-manimajra@chandigarhpolice.gov.in"
+      },
+      "Dadra and Nagar Haveli and Daman and Diu": {
+        "Daman": "sp-daman@damanpolice.gov.in",
+        "Diu": "sp-diu@damanpolice.gov.in",
+        "Silvassa": "sp-silvassa@damanpolice.gov.in"
+      },
+      "Delhi": {
+        "New Delhi": "newdelhipolice-district@delhi.gov.in",
+        "North Delhi": "northdelhipolice-district@delhi.gov.in",
+        "South Delhi": "southdelhipolice-district@delhi.gov.in",
+        "East Delhi": "eastdelhipolice-district@delhi.gov.in",
+        "West Delhi": "westdelhipolice-district@delhi.gov.in",
+        "Central Delhi": "centraldelhipolice-district@delhi.gov.in",
+        "North East Delhi": "neadelhipolice-district@delhi.gov.in",
+        "North West Delhi": "nwdelhipolice-district@delhi.gov.in",
+        "South East Delhi": "sedelhipolice-district@delhi.gov.in",
+        "South West Delhi": "swdelhipolice-district@delhi.gov.in",
+        "Shahdara": "shahdarapolice-district@delhi.gov.in",
+        "Dwarka": "dwarkadelhipolice-district@delhi.gov.in"
+      },
+      "Jammu and Kashmir": {
+        "Srinagar": "cp-srinagar@jkpolice.gov.in",
+        "Jammu": "cp-jammu@jkpolice.gov.in",
+        "Anantnag": "sp-anantnag@jkpolice.gov.in",
+        "Baramulla": "sp-baramulla@jkpolice.gov.in",
+        "Sopore": "sp-sopore@jkpolice.gov.in",
+        "Kathua": "sp-kathua@jkpolice.gov.in"
+      },
+      "Ladakh": {
+        "Leh": "sp-leh@ladakhpolice.gov.in",
+        "Kargil": "sp-kargil@ladakhpolice.gov.in"
+      },
+      "Lakshadweep": {
+        "Kavaratti": "sp-kavaratti@lakshadweeppolice.gov.in",
+        "Agatti": "sp-agatti@lakshadweeppolice.gov.in"
+      },
+      "Puducherry": {
+        "Puducherry": "sp-puducherry@puducherrypolice.gov.in",
+        "Karaikal": "sp-karaikal@puducherrypolice.gov.in",
+        "Mahe": "sp-mahe@puducherrypolice.gov.in",
+        "Yanam": "sp-yanam@puducherrypolice.gov.in"
+      }
+    },
+    "health": {
+      "Andhra Pradesh": {
+        "Visakhapatnam": "health-visakhapatnam@ap.gov.in",
+        "Vijayawada": "health-vijayawada@ap.gov.in",
+        "Guntur": "health-guntur@ap.gov.in",
+        "Nellore": "health-nellore@ap.gov.in",
+        "Kurnool": "health-kurnool@ap.gov.in",
+        "Tirupati": "health-tirupati@ap.gov.in",
+        "Rajahmundry": "health-rajahmundry@ap.gov.in",
+        "Kakinada": "health-kakinada@ap.gov.in",
+        "Anantapur": "health-anantapur@ap.gov.in",
+        "Chittoor": "health-chittoor@ap.gov.in"
+      },
+      "Arunachal Pradesh": {
+        "Itanagar": "health-itanagar@arunachal.gov.in",
+        "Naharlagun": "health-naharlagun@arunachal.gov.in",
+        "Pasighat": "health-pasighat@arunachal.gov.in",
+        "Tawang": "health-tawang@arunachal.gov.in",
+        "Ziro": "health-ziro@arunachal.gov.in"
+      },
+      "Assam": {
+        "Guwahati": "health-guwahati@assam.gov.in",
+        "Dibrugarh": "health-dibrugarh@assam.gov.in",
+        "Jorhat": "health-jorhat@assam.gov.in",
+        "Silchar": "health-silchar@assam.gov.in",
+        "Tinsukia": "health-tinsukia@assam.gov.in",
+        "Nagaon": "health-nagaon@assam.gov.in",
+        "Bongaigaon": "health-bongaigaon@assam.gov.in"
+      },
+      "Bihar": {
+        "Patna": "health-patna@bihar.gov.in",
+        "Gaya": "health-gaya@bihar.gov.in",
+        "Muzaffarpur": "health-muzaffarpur@bihar.gov.in",
+        "Bhagalpur": "health-bhagalpur@bihar.gov.in",
+        "Purnia": "health-purnia@bihar.gov.in",
+        "Darbhanga": "health-darbhanga@bihar.gov.in",
+        "Ara": "health-ara@bihar.gov.in",
+        "Bihar Sharif": "health-biharsharif@bihar.gov.in",
+        "Begusarai": "health-begusarai@bihar.gov.in"
+      },
+      "Chhattisgarh": {
+        "Raipur": "health-raipur@cg.gov.in",
+        "Bhilai": "health-bhilai@cg.gov.in",
+        "Bilaspur": "health-bilaspur@cg.gov.in",
+        "Korba": "health-korba@cg.gov.in",
+        "Raigarh": "health-raigarh@cg.gov.in",
+        "Jagdalpur": "health-jagdalpur@cg.gov.in"
+      },
+      "Goa": {
+        "Panaji": "health-northgoa@goa.gov.in",
+        "Margao": "health-southgoa@goa.gov.in",
+        "Vasco da Gama": "health-vasco@goa.gov.in",
+        "Mapusa": "health-mapusa@goa.gov.in",
+        "Ponda": "health-ponda@goa.gov.in"
+      },
+      "Gujarat": {
+        "Ahmedabad": "health-ahmedabad@gujarat.gov.in",
+        "Surat": "health-surat@gujarat.gov.in",
+        "Vadodara": "health-vadodara@gujarat.gov.in",
+        "Rajkot": "health-rajkot@gujarat.gov.in",
+        "Gandhinagar": "health-gandhinagar@gujarat.gov.in",
+        "Bhavnagar": "health-bhavnagar@gujarat.gov.in",
+        "Jamnagar": "health-jamnagar@gujarat.gov.in",
+        "Junagadh": "health-junagadh@gujarat.gov.in",
+        "Anand": "health-anand@gujarat.gov.in",
+        "Mehsana": "health-mehsana@gujarat.gov.in",
+        "Nadiad": "health-nadiad@gujarat.gov.in",
+        "Morbi": "health-morbi@gujarat.gov.in"
+      },
+      "Haryana": {
+        "Faridabad": "health-faridabad@haryana.gov.in",
+        "Gurugram": "health-gurugram@haryana.gov.in",
+        "Panipat": "health-panipat@haryana.gov.in",
+        "Ambala": "health-ambala@haryana.gov.in",
+        "Yamunanagar": "health-yamunanagar@haryana.gov.in",
+        "Rohtak": "health-rohtak@haryana.gov.in",
+        "Hisar": "health-hisar@haryana.gov.in",
+        "Karnal": "health-karnal@haryana.gov.in",
+        "Sonipat": "health-sonipat@haryana.gov.in"
+      },
+      "Himachal Pradesh": {
+        "Shimla": "health-shimla@hp.gov.in",
+        "Dharamshala": "health-dharamshala@hp.gov.in",
+        "Solan": "health-solan@hp.gov.in",
+        "Mandi": "health-mandi@hp.gov.in",
+        "Kullu": "health-kullu@hp.gov.in",
+        "Baddi": "health-baddi@hp.gov.in"
+      },
+      "Jharkhand": {
+        "Ranchi": "health-ranchi@jharkhand.gov.in",
+        "Jamshedpur": "health-jamshedpur@jharkhand.gov.in",
+        "Dhanbad": "health-dhanbad@jharkhand.gov.in",
+        "Bokaro": "health-bokaro@jharkhand.gov.in",
+        "Deoghar": "health-deoghar@jharkhand.gov.in",
+        "Hazaribagh": "health-hazaribagh@jharkhand.gov.in",
+        "Giridih": "health-giridih@jharkhand.gov.in"
+      },
+      "Karnataka": {
+        "Bengaluru": "health-bengaluru@karnataka.gov.in",
+        "Mysuru": "health-mysuru@karnataka.gov.in",
+        "Hubli-Dharwad": "health-hublidharwad@karnataka.gov.in",
+        "Mangaluru": "health-mangaluru@karnataka.gov.in",
+        "Belagavi": "health-belagavi@karnataka.gov.in",
+        "Kalaburagi": "health-kalaburagi@karnataka.gov.in",
+        "Ballari": "health-ballari@karnataka.gov.in",
+        "Vijayapura": "health-vijayapura@karnataka.gov.in",
+        "Shivamogga": "health-shivamogga@karnataka.gov.in",
+        "Tumakuru": "health-tumakuru@karnataka.gov.in"
+      },
+      "Kerala": {
+        "Thiruvananthapuram": "health-tvm@kerala.gov.in",
+        "Kochi": "health-kochi@kerala.gov.in",
+        "Kozhikode": "health-kozhikode@kerala.gov.in",
+        "Thrissur": "health-thrissur@kerala.gov.in",
+        "Kollam": "health-kollam@kerala.gov.in",
+        "Palakkad": "health-palakkad@kerala.gov.in",
+        "Alappuzha": "health-alappuzha@kerala.gov.in",
+        "Kannur": "health-kannur@kerala.gov.in",
+        "Kottayam": "health-kottayam@kerala.gov.in"
+      },
+      "Madhya Pradesh": {
+        "Indore": "health-indore@mp.gov.in",
+        "Bhopal": "health-bhopal@mp.gov.in",
+        "Jabalpur": "health-jabalpur@mp.gov.in",
+        "Gwalior": "health-gwalior@mp.gov.in",
+        "Ujjain": "health-ujjain@mp.gov.in",
+        "Sagar": "health-sagar@mp.gov.in",
+        "Rewa": "health-rewa@mp.gov.in",
+        "Satna": "health-satna@mp.gov.in",
+        "Dewas": "health-dewas@mp.gov.in"
+      },
+      "Maharashtra": {
+        "Mumbai": "health-mumbai@maharashtra.gov.in",
+        "Pune": "health-pune@maharashtra.gov.in",
+        "Nagpur": "health-nagpur@maharashtra.gov.in",
+        "Nashik": "health-nashik@maharashtra.gov.in",
+        "Thane": "health-thane@maharashtra.gov.in",
+        "Aurangabad": "health-aurangabad@maharashtra.gov.in",
+        "Solapur": "health-solapur@maharashtra.gov.in",
+        "Kolhapur": "health-kolhapur@maharashtra.gov.in",
+        "Amravati": "health-amravati@maharashtra.gov.in",
+        "Navi Mumbai": "health-navimumbai@maharashtra.gov.in",
+        "Pimpri-Chinchwad": "health-pimpri@maharashtra.gov.in"
+      },
+      "Manipur": {
+        "Imphal": "health-imphal@manipur.gov.in",
+        "Churachandpur": "health-churachandpur@manipur.gov.in",
+        "Thoubal": "health-thoubal@manipur.gov.in",
+        "Bishnupur": "health-bishnupur@manipur.gov.in"
+      },
+      "Meghalaya": {
+        "Shillong": "health-shillong@meghalaya.gov.in",
+        "Tura": "health-tura@meghalaya.gov.in",
+        "Jowai": "health-jowai@meghalaya.gov.in"
+      },
+      "Mizoram": {
+        "Aizawl": "health-aizawl@mizoram.gov.in",
+        "Lunglei": "health-lunglei@mizoram.gov.in",
+        "Saiha": "health-saiha@mizoram.gov.in"
+      },
+      "Nagaland": {
+        "Kohima": "health-kohima@nagaland.gov.in",
+        "Dimapur": "health-dimapur@nagaland.gov.in",
+        "Mokokchung": "health-mokokchung@nagaland.gov.in"
+      },
+      "Odisha": {
+        "Bhubaneswar": "health-bhubaneswar@odisha.gov.in",
+        "Cuttack": "health-cuttack@odisha.gov.in",
+        "Rourkela": "health-rourkela@odisha.gov.in",
+        "Berhampur": "health-berhampur@odisha.gov.in",
+        "Sambalpur": "health-sambalpur@odisha.gov.in",
+        "Puri": "health-puri@odisha.gov.in",
+        "Balasore": "health-balasore@odisha.gov.in"
+      },
+      "Punjab": {
+        "Ludhiana": "health-ludhiana@punjab.gov.in",
+        "Amritsar": "health-amritsar@punjab.gov.in",
+        "Jalandhar": "health-jalandhar@punjab.gov.in",
+        "Patiala": "health-patiala@punjab.gov.in",
+        "Bathinda": "health-bathinda@punjab.gov.in",
+        "Mohali": "health-mohali@punjab.gov.in",
+        "Pathankot": "health-pathankot@punjab.gov.in"
+      },
+      "Rajasthan": {
+        "Jaipur": "health-jaipur@rajasthan.gov.in",
+        "Jodhpur": "health-jodhpur@rajasthan.gov.in",
+        "Kota": "health-kota@rajasthan.gov.in",
+        "Ajmer": "health-ajmer@rajasthan.gov.in",
+        "Bikaner": "health-bikaner@rajasthan.gov.in",
+        "Udaipur": "health-udaipur@rajasthan.gov.in",
+        "Bhilwara": "health-bhilwara@rajasthan.gov.in",
+        "Alwar": "health-alwar@rajasthan.gov.in",
+        "Sikar": "health-sikar@rajasthan.gov.in"
+      },
+      "Sikkim": {
+        "Gangtok": "health-gangtok@sikkim.gov.in",
+        "Namchi": "health-namchi@sikkim.gov.in",
+        "Mangan": "health-mangan@sikkim.gov.in"
+      },
+      "Tamil Nadu": {
+        "Chennai": "health-chennai@tn.gov.in",
+        "Coimbatore": "health-coimbatore@tn.gov.in",
+        "Madurai": "health-madurai@tn.gov.in",
+        "Tiruchirappalli": "health-trichy@tn.gov.in",
+        "Salem": "health-salem@tn.gov.in",
+        "Tirunelveli": "health-tirunelveli@tn.gov.in",
+        "Erode": "health-erode@tn.gov.in",
+        "Vellore": "health-vellore@tn.gov.in",
+        "Thanjavur": "health-thanjavur@tn.gov.in",
+        "Tiruppur": "health-tiruppur@tn.gov.in"
+      },
+      "Telangana": {
+        "Hyderabad": "health-hyderabad@telangana.gov.in",
+        "Warangal": "health-warangal@telangana.gov.in",
+        "Nizamabad": "health-nizamabad@telangana.gov.in",
+        "Khammam": "health-khammam@telangana.gov.in",
+        "Karimnagar": "health-karimnagar@telangana.gov.in",
+        "Ramagundam": "health-ramagundam@telangana.gov.in"
+      },
+      "Tripura": {
+        "Agartala": "health-agartala@tripura.gov.in",
+        "Dharmanagar": "health-dharmanagar@tripura.gov.in",
+        "Udaipur": "health-udaipur@tripura.gov.in"
+      },
+      "Uttar Pradesh": {
+        "Lucknow": "health-lucknow@up.gov.in",
+        "Kanpur": "health-kanpur@up.gov.in",
+        "Ghaziabad": "health-ghaziabad@up.gov.in",
+        "Agra": "health-agra@up.gov.in",
+        "Meerut": "health-meerut@up.gov.in",
+        "Varanasi": "health-varanasi@up.gov.in",
+        "Allahabad": "health-allahabad@up.gov.in",
+        "Bareilly": "health-bareilly@up.gov.in",
+        "Aligarh": "health-aligarh@up.gov.in",
+        "Moradabad": "health-moradabad@up.gov.in",
+        "Gorakhpur": "health-gorakhpur@up.gov.in",
+        "Noida": "health-noida@up.gov.in"
+      },
+      "Uttarakhand": {
+        "Dehradun": "health-dehradun@uk.gov.in",
+        "Haridwar": "health-haridwar@uk.gov.in",
+        "Roorkee": "health-roorkee@uk.gov.in",
+        "Haldwani": "health-haldwani@uk.gov.in",
+        "Rudrapur": "health-rudrapur@uk.gov.in",
+        "Kashipur": "health-kashipur@uk.gov.in"
+      },
+      "West Bengal": {
+        "Kolkata": "health-kolkata@wb.gov.in",
+        "Howrah": "health-howrah@wb.gov.in",
+        "Durgapur": "health-durgapur@wb.gov.in",
+        "Asansol": "health-asansol@wb.gov.in",
+        "Siliguri": "health-siliguri@wb.gov.in",
+        "Bardhaman": "health-bardhaman@wb.gov.in",
+        "Malda": "health-malda@wb.gov.in",
+        "Barasat": "health-barasat@wb.gov.in"
+      },
+      "Andaman and Nicobar": {
+        "Port Blair": "health-portblair@andaman.gov.in",
+        "Rangat": "health-rangat@andaman.gov.in"
+      },
+      "Chandigarh": {
+        "Chandigarh": "health-chandigarh@chandigarh.gov.in",
+        "Manimajra": "health-manimajra@chandigarh.gov.in"
+      },
+      "Dadra and Nagar Haveli and Daman and Diu": {
+        "Daman": "health-daman@daman.gov.in",
+        "Diu": "health-diu@daman.gov.in",
+        "Silvassa": "health-silvassa@daman.gov.in"
+      },
+      "Delhi": {
+        "New Delhi": "health-newdelhi@delhi.gov.in",
+        "North Delhi": "health-northdelhi@delhi.gov.in",
+        "South Delhi": "health-southdelhi@delhi.gov.in",
+        "East Delhi": "health-eastdelhi@delhi.gov.in",
+        "West Delhi": "health-westdelhi@delhi.gov.in",
+        "Central Delhi": "health-centraldelhi@delhi.gov.in",
+        "North East Delhi": "health-neadelhi@delhi.gov.in",
+        "North West Delhi": "health-nwdelhi@delhi.gov.in",
+        "South East Delhi": "health-sedelhi@delhi.gov.in",
+        "South West Delhi": "health-swdelhi@delhi.gov.in",
+        "Shahdara": "health-shahdara@delhi.gov.in",
+        "Dwarka": "health-dwarka@delhi.gov.in"
+      },
+      "Jammu and Kashmir": {
+        "Srinagar": "health-srinagar@jk.gov.in",
+        "Jammu": "health-jammu@jk.gov.in",
+        "Anantnag": "health-anantnag@jk.gov.in",
+        "Baramulla": "health-baramulla@jk.gov.in",
+        "Sopore": "health-sopore@jk.gov.in",
+        "Kathua": "health-kathua@jk.gov.in"
+      },
+      "Ladakh": {
+        "Leh": "health-leh@ladakh.gov.in",
+        "Kargil": "health-kargil@ladakh.gov.in"
+      },
+      "Lakshadweep": {
+        "Kavaratti": "health-kavaratti@lakshadweep.gov.in",
+        "Agatti": "health-agatti@lakshadweep.gov.in"
+      },
+      "Puducherry": {
+        "Puducherry": "health-puducherry@puducherry.gov.in",
+        "Karaikal": "health-karaikal@puducherry.gov.in",
+        "Mahe": "health-mahe@puducherry.gov.in",
+        "Yanam": "health-yanam@puducherry.gov.in"
+      }
+    },
+    "education": {
+      "Andhra Pradesh": {
+        "Visakhapatnam": "deo.visakhapatnam@andhrapradesh.gov.in",
+        "Vijayawada": "deo.vijayawada@andhrapradesh.gov.in",
+        "Guntur": "deo.guntur@andhrapradesh.gov.in",
+        "Nellore": "deo.nellore@andhrapradesh.gov.in",
+        "Kurnool": "deo.kurnool@andhrapradesh.gov.in",
+        "Tirupati": "deo.tirupati@andhrapradesh.gov.in",
+        "Rajahmundry": "deo.rajahmundry@andhrapradesh.gov.in",
+        "Kakinada": "deo.kakinada@andhrapradesh.gov.in",
+        "Anantapur": "deo.anantapur@andhrapradesh.gov.in",
+        "Chittoor": "deo.chittoor@andhrapradesh.gov.in"
+      },
+      "Arunachal Pradesh": {
+        "Itanagar": "deo.itanagar@arunachalpradesh.gov.in",
+        "Naharlagun": "deo.naharlagun@arunachalpradesh.gov.in",
+        "Pasighat": "deo.pasighat@arunachalpradesh.gov.in",
+        "Tawang": "deo.tawang@arunachalpradesh.gov.in",
+        "Ziro": "deo.ziro@arunachalpradesh.gov.in"
+      },
+      "Assam": {
+        "Guwahati": "deo.guwahati@assam.gov.in",
+        "Dibrugarh": "deo.dibrugarh@assam.gov.in",
+        "Jorhat": "deo.jorhat@assam.gov.in",
+        "Silchar": "deo.silchar@assam.gov.in",
+        "Tinsukia": "deo.tinsukia@assam.gov.in",
+        "Nagaon": "deo.nagaon@assam.gov.in",
+        "Bongaigaon": "deo.bongaigaon@assam.gov.in"
+      },
+      "Bihar": {
+        "Patna": "deo.patna@bihar.gov.in",
+        "Gaya": "deo.gaya@bihar.gov.in",
+        "Muzaffarpur": "deo.muzaffarpur@bihar.gov.in",
+        "Bhagalpur": "deo.bhagalpur@bihar.gov.in",
+        "Purnia": "deo.purnia@bihar.gov.in",
+        "Darbhanga": "deo.darbhanga@bihar.gov.in",
+        "Ara": "deo.ara@bihar.gov.in",
+        "Bihar Sharif": "deo.biharsharif@bihar.gov.in",
+        "Begusarai": "deo.begusarai@bihar.gov.in"
+      },
+      "Chhattisgarh": {
+        "Raipur": "deo.raipur@chhattisgarh.gov.in",
+        "Bhilai": "deo.bhilai@chhattisgarh.gov.in",
+        "Bilaspur": "deo.bilaspur@chhattisgarh.gov.in",
+        "Korba": "deo.korba@chhattisgarh.gov.in",
+        "Raigarh": "deo.raigarh@chhattisgarh.gov.in",
+        "Jagdalpur": "deo.jagdalpur@chhattisgarh.gov.in"
+      },
+      "Goa": {
+        "Panaji": "deo.panaji@goa.gov.in",
+        "Margao": "deo.margao@goa.gov.in",
+        "Vasco da Gama": "deo.vascodagama@goa.gov.in",
+        "Mapusa": "deo.mapusa@goa.gov.in",
+        "Ponda": "deo.ponda@goa.gov.in"
+      },
+      "Gujarat": {
+        "Ahmedabad": "deo.ahmedabad@gujarat.gov.in",
+        "Surat": "deo.surat@gujarat.gov.in",
+        "Vadodara": "deo.vadodara@gujarat.gov.in",
+        "Rajkot": "deo.rajkot@gujarat.gov.in",
+        "Gandhinagar": "deo.gandhinagar@gujarat.gov.in",
+        "Bhavnagar": "deo.bhavnagar@gujarat.gov.in",
+        "Jamnagar": "deo.jamnagar@gujarat.gov.in",
+        "Junagadh": "deo.junagadh@gujarat.gov.in",
+        "Anand": "deo.anand@gujarat.gov.in",
+        "Mehsana": "deo.mehsana@gujarat.gov.in",
+        "Nadiad": "deo.nadiad@gujarat.gov.in",
+        "Morbi": "deo.morbi@gujarat.gov.in"
+      },
+      "Haryana": {
+        "Faridabad": "deo.faridabad@haryana.gov.in",
+        "Gurugram": "deo.gurugram@haryana.gov.in",
+        "Panipat": "deo.panipat@haryana.gov.in",
+        "Ambala": "deo.ambala@haryana.gov.in",
+        "Yamunanagar": "deo.yamunanagar@haryana.gov.in",
+        "Rohtak": "deo.rohtak@haryana.gov.in",
+        "Hisar": "deo.hisar@haryana.gov.in",
+        "Karnal": "deo.karnal@haryana.gov.in",
+        "Sonipat": "deo.sonipat@haryana.gov.in"
+      },
+      "Himachal Pradesh": {
+        "Shimla": "deo.shimla@himachalpradesh.gov.in",
+        "Dharamshala": "deo.dharamshala@himachalpradesh.gov.in",
+        "Solan": "deo.solan@himachalpradesh.gov.in",
+        "Mandi": "deo.mandi@himachalpradesh.gov.in",
+        "Kullu": "deo.kullu@himachalpradesh.gov.in",
+        "Baddi": "deo.baddi@himachalpradesh.gov.in"
+      },
+      "Jharkhand": {
+        "Ranchi": "deo.ranchi@jharkhand.gov.in",
+        "Jamshedpur": "deo.jamshedpur@jharkhand.gov.in",
+        "Dhanbad": "deo.dhanbad@jharkhand.gov.in",
+        "Bokaro": "deo.bokaro@jharkhand.gov.in",
+        "Deoghar": "deo.deoghar@jharkhand.gov.in",
+        "Hazaribagh": "deo.hazaribagh@jharkhand.gov.in",
+        "Giridih": "deo.giridih@jharkhand.gov.in"
+      },
+      "Karnataka": {
+        "Bengaluru": "deo.bengaluru@karnataka.gov.in",
+        "Mysuru": "deo.mysuru@karnataka.gov.in",
+        "Hubli-Dharwad": "deo.hublidharwad@karnataka.gov.in",
+        "Mangaluru": "deo.mangaluru@karnataka.gov.in",
+        "Belagavi": "deo.belagavi@karnataka.gov.in",
+        "Kalaburagi": "deo.kalaburagi@karnataka.gov.in",
+        "Ballari": "deo.ballari@karnataka.gov.in",
+        "Vijayapura": "deo.vijayapura@karnataka.gov.in",
+        "Shivamogga": "deo.shivamogga@karnataka.gov.in",
+        "Tumakuru": "deo.tumakuru@karnataka.gov.in"
+      },
+      "Kerala": {
+        "Thiruvananthapuram": "deo.thiruvananthapuram@kerala.gov.in",
+        "Kochi": "deo.kochi@kerala.gov.in",
+        "Kozhikode": "deo.kozhikode@kerala.gov.in",
+        "Thrissur": "deo.thrissur@kerala.gov.in",
+        "Kollam": "deo.kollam@kerala.gov.in",
+        "Palakkad": "deo.palakkad@kerala.gov.in",
+        "Alappuzha": "deo.alappuzha@kerala.gov.in",
+        "Kannur": "deo.kannur@kerala.gov.in",
+        "Kottayam": "deo.kottayam@kerala.gov.in"
+      },
+      "Madhya Pradesh": {
+        "Indore": "deo.indore@madhyapradesh.gov.in",
+        "Bhopal": "deo.bhopal@madhyapradesh.gov.in",
+        "Jabalpur": "deo.jabalpur@madhyapradesh.gov.in",
+        "Gwalior": "deo.gwalior@madhyapradesh.gov.in",
+        "Ujjain": "deo.ujjain@madhyapradesh.gov.in",
+        "Sagar": "deo.sagar@madhyapradesh.gov.in",
+        "Rewa": "deo.rewa@madhyapradesh.gov.in",
+        "Satna": "deo.satna@madhyapradesh.gov.in",
+        "Dewas": "deo.dewas@madhyapradesh.gov.in"
+      },
+      "Maharashtra": {
+        "Mumbai": "deo.mumbai@maharashtra.gov.in",
+        "Pune": "deo.pune@maharashtra.gov.in",
+        "Nagpur": "deo.nagpur@maharashtra.gov.in",
+        "Nashik": "deo.nashik@maharashtra.gov.in",
+        "Thane": "deo.thane@maharashtra.gov.in",
+        "Aurangabad": "deo.aurangabad@maharashtra.gov.in",
+        "Solapur": "deo.solapur@maharashtra.gov.in",
+        "Kolhapur": "deo.kolhapur@maharashtra.gov.in",
+        "Amravati": "deo.amravati@maharashtra.gov.in",
+        "Navi Mumbai": "deo.navimumbai@maharashtra.gov.in",
+        "Pimpri-Chinchwad": "deo.pimprichinchwad@maharashtra.gov.in"
+      },
+      "Manipur": {
+        "Imphal": "deo.imphal@manipur.gov.in",
+        "Churachandpur": "deo.churachandpur@manipur.gov.in",
+        "Thoubal": "deo.thoubal@manipur.gov.in",
+        "Bishnupur": "deo.bishnupur@manipur.gov.in"
+      },
+      "Meghalaya": {
+        "Shillong": "deo.shillong@meghalaya.gov.in",
+        "Tura": "deo.tura@meghalaya.gov.in",
+        "Jowai": "deo.jowai@meghalaya.gov.in"
+      },
+      "Mizoram": {
+        "Aizawl": "deo.aizawl@mizoram.gov.in",
+        "Lunglei": "deo.lunglei@mizoram.gov.in",
+        "Saiha": "deo.saiha@mizoram.gov.in"
+      },
+      "Nagaland": {
+        "Kohima": "deo.kohima@nagaland.gov.in",
+        "Dimapur": "deo.dimapur@nagaland.gov.in",
+        "Mokokchung": "deo.mokokchung@nagaland.gov.in"
+      },
+      "Odisha": {
+        "Bhubaneswar": "deo.bhubaneswar@odisha.gov.in",
+        "Cuttack": "deo.cuttack@odisha.gov.in",
+        "Rourkela": "deo.rourkela@odisha.gov.in",
+        "Berhampur": "deo.berhampur@odisha.gov.in",
+        "Sambalpur": "deo.sambalpur@odisha.gov.in",
+        "Puri": "deo.puri@odisha.gov.in",
+        "Balasore": "deo.balasore@odisha.gov.in"
+      },
+      "Punjab": {
+        "Ludhiana": "deo.ludhiana@punjab.gov.in",
+        "Amritsar": "deo.amritsar@punjab.gov.in",
+        "Jalandhar": "deo.jalandhar@punjab.gov.in",
+        "Patiala": "deo.patiala@punjab.gov.in",
+        "Bathinda": "deo.bathinda@punjab.gov.in",
+        "Mohali": "deo.mohali@punjab.gov.in",
+        "Pathankot": "deo.pathankot@punjab.gov.in"
+      },
+      "Rajasthan": {
+        "Jaipur": "deo.jaipur@rajasthan.gov.in",
+        "Jodhpur": "deo.jodhpur@rajasthan.gov.in",
+        "Kota": "deo.kota@rajasthan.gov.in",
+        "Ajmer": "deo.ajmer@rajasthan.gov.in",
+        "Bikaner": "deo.bikaner@rajasthan.gov.in",
+        "Udaipur": "deo.udaipur@rajasthan.gov.in",
+        "Bhilwara": "deo.bhilwara@rajasthan.gov.in",
+        "Alwar": "deo.alwar@rajasthan.gov.in",
+        "Sikar": "deo.sikar@rajasthan.gov.in"
+      },
+      "Sikkim": {
+        "Gangtok": "deo.gangtok@sikkim.gov.in",
+        "Namchi": "deo.namchi@sikkim.gov.in",
+        "Mangan": "deo.mangan@sikkim.gov.in"
+      },
+      "Tamil Nadu": {
+        "Chennai": "deo.chennai@tamilnadu.gov.in",
+        "Coimbatore": "deo.coimbatore@tamilnadu.gov.in",
+        "Madurai": "deo.madurai@tamilnadu.gov.in",
+        "Tiruchirappalli": "deo.tiruchirappalli@tamilnadu.gov.in",
+        "Salem": "deo.salem@tamilnadu.gov.in",
+        "Tirunelveli": "deo.tirunelveli@tamilnadu.gov.in",
+        "Erode": "deo.erode@tamilnadu.gov.in",
+        "Vellore": "deo.vellore@tamilnadu.gov.in",
+        "Thanjavur": "deo.thanjavur@tamilnadu.gov.in",
+        "Tiruppur": "deo.tiruppur@tamilnadu.gov.in"
+      },
+      "Telangana": {
+        "Hyderabad": "deo.hyderabad@telangana.gov.in",
+        "Warangal": "deo.warangal@telangana.gov.in",
+        "Nizamabad": "deo.nizamabad@telangana.gov.in",
+        "Khammam": "deo.khammam@telangana.gov.in",
+        "Karimnagar": "deo.karimnagar@telangana.gov.in",
+        "Ramagundam": "deo.ramagundam@telangana.gov.in"
+      },
+      "Tripura": {
+        "Agartala": "deo.agartala@tripura.gov.in",
+        "Dharmanagar": "deo.dharmanagar@tripura.gov.in",
+        "Udaipur": "deo.udaipur@tripura.gov.in"
+      },
+      "Uttar Pradesh": {
+        "Lucknow": "deo.lucknow@uttarpradesh.gov.in",
+        "Kanpur": "deo.kanpur@uttarpradesh.gov.in",
+        "Ghaziabad": "deo.ghaziabad@uttarpradesh.gov.in",
+        "Agra": "deo.agra@uttarpradesh.gov.in",
+        "Meerut": "deo.meerut@uttarpradesh.gov.in",
+        "Varanasi": "deo.varanasi@uttarpradesh.gov.in",
+        "Allahabad": "deo.allahabad@uttarpradesh.gov.in",
+        "Bareilly": "deo.bareilly@uttarpradesh.gov.in",
+        "Aligarh": "deo.aligarh@uttarpradesh.gov.in",
+        "Moradabad": "deo.moradabad@uttarpradesh.gov.in",
+        "Gorakhpur": "deo.gorakhpur@uttarpradesh.gov.in",
+        "Noida": "deo.noida@uttarpradesh.gov.in"
+      },
+      "Uttarakhand": {
+        "Dehradun": "deo.dehradun@uttarakhand.gov.in",
+        "Haridwar": "deo.haridwar@uttarakhand.gov.in",
+        "Roorkee": "deo.roorkee@uttarakhand.gov.in",
+        "Haldwani": "deo.haldwani@uttarakhand.gov.in",
+        "Rudrapur": "deo.rudrapur@uttarakhand.gov.in",
+        "Kashipur": "deo.kashipur@uttarakhand.gov.in"
+      },
+      "West Bengal": {
+        "Kolkata": "deo.kolkata@westbengal.gov.in",
+        "Howrah": "deo.howrah@westbengal.gov.in",
+        "Durgapur": "deo.durgapur@westbengal.gov.in",
+        "Asansol": "deo.asansol@westbengal.gov.in",
+        "Siliguri": "deo.siliguri@westbengal.gov.in",
+        "Bardhaman": "deo.bardhaman@westbengal.gov.in",
+        "Malda": "deo.malda@westbengal.gov.in",
+        "Barasat": "deo.barasat@westbengal.gov.in"
+      },
+      "Andaman and Nicobar": {
+        "Port Blair": "deo.portblair@andamanandnicobar.gov.in",
+        "Rangat": "deo.rangat@andamanandnicobar.gov.in"
+      },
+      "Chandigarh": {
+        "Chandigarh": "deo.chandigarh@chandigarh.gov.in",
+        "Manimajra": "deo.manimajra@chandigarh.gov.in"
+      },
+      "Dadra and Nagar Haveli and Daman and Diu": {
+        "Daman": "deo.daman@dadraandnagarhavelianddamananddiu.gov.in",
+        "Diu": "deo.diu@dadraandnagarhavelianddamananddiu.gov.in",
+        "Silvassa": "deo.silvassa@dadraandnagarhavelianddamananddiu.gov.in"
+      },
+      "Delhi": {
+        "New Delhi": "deo.newdelhi@delhi.gov.in",
+        "North Delhi": "deo.northdelhi@delhi.gov.in",
+        "South Delhi": "deo.southdelhi@delhi.gov.in",
+        "East Delhi": "deo.eastdelhi@delhi.gov.in",
+        "West Delhi": "deo.westdelhi@delhi.gov.in",
+        "Central Delhi": "deo.centraldelhi@delhi.gov.in",
+        "North East Delhi": "deo.northeastdelhi@delhi.gov.in",
+        "North West Delhi": "deo.northwestdelhi@delhi.gov.in",
+        "South East Delhi": "deo.southeastdelhi@delhi.gov.in",
+        "South West Delhi": "deo.southwestdelhi@delhi.gov.in",
+        "Shahdara": "deo.shahdara@delhi.gov.in",
+        "Dwarka": "deo.dwarka@delhi.gov.in"
+      },
+      "Jammu and Kashmir": {
+        "Srinagar": "deo.srinagar@jammuandkashmir.gov.in",
+        "Jammu": "deo.jammu@jammuandkashmir.gov.in",
+        "Anantnag": "deo.anantnag@jammuandkashmir.gov.in",
+        "Baramulla": "deo.baramulla@jammuandkashmir.gov.in",
+        "Sopore": "deo.sopore@jammuandkashmir.gov.in",
+        "Kathua": "deo.kathua@jammuandkashmir.gov.in"
+      },
+      "Ladakh": {
+        "Leh": "deo.leh@ladakh.gov.in",
+        "Kargil": "deo.kargil@ladakh.gov.in"
+      },
+      "Lakshadweep": {
+        "Kavaratti": "deo.kavaratti@lakshadweep.gov.in",
+        "Agatti": "deo.agatti@lakshadweep.gov.in"
+      },
+      "Puducherry": {
+        "Puducherry": "deo.puducherry@puducherry.gov.in",
+        "Karaikal": "deo.karaikal@puducherry.gov.in",
+        "Mahe": "deo.mahe@puducherry.gov.in",
+        "Yanam": "deo.yanam@puducherry.gov.in"
+      }
+    },
+    "forest": {
+      "Andhra Pradesh": {
+        "Visakhapatnam": "dfo.visakhapatnam@andhrapradesh.gov.in",
+        "Vijayawada": "dfo.vijayawada@andhrapradesh.gov.in",
+        "Guntur": "dfo.guntur@andhrapradesh.gov.in",
+        "Nellore": "dfo.nellore@andhrapradesh.gov.in",
+        "Kurnool": "dfo.kurnool@andhrapradesh.gov.in",
+        "Tirupati": "dfo.tirupati@andhrapradesh.gov.in",
+        "Rajahmundry": "dfo.rajahmundry@andhrapradesh.gov.in",
+        "Kakinada": "dfo.kakinada@andhrapradesh.gov.in",
+        "Anantapur": "dfo.anantapur@andhrapradesh.gov.in",
+        "Chittoor": "dfo.chittoor@andhrapradesh.gov.in"
+      },
+      "Arunachal Pradesh": {
+        "Itanagar": "dfo.itanagar@arunachalpradesh.gov.in",
+        "Naharlagun": "dfo.naharlagun@arunachalpradesh.gov.in",
+        "Pasighat": "dfo.pasighat@arunachalpradesh.gov.in",
+        "Tawang": "dfo.tawang@arunachalpradesh.gov.in",
+        "Ziro": "dfo.ziro@arunachalpradesh.gov.in"
+      },
+      "Assam": {
+        "Guwahati": "dfo.guwahati@assam.gov.in",
+        "Dibrugarh": "dfo.dibrugarh@assam.gov.in",
+        "Jorhat": "dfo.jorhat@assam.gov.in",
+        "Silchar": "dfo.silchar@assam.gov.in",
+        "Tinsukia": "dfo.tinsukia@assam.gov.in",
+        "Nagaon": "dfo.nagaon@assam.gov.in",
+        "Bongaigaon": "dfo.bongaigaon@assam.gov.in"
+      },
+      "Bihar": {
+        "Patna": "dfo.patna@bihar.gov.in",
+        "Gaya": "dfo.gaya@bihar.gov.in",
+        "Muzaffarpur": "dfo.muzaffarpur@bihar.gov.in",
+        "Bhagalpur": "dfo.bhagalpur@bihar.gov.in",
+        "Purnia": "dfo.purnia@bihar.gov.in",
+        "Darbhanga": "dfo.darbhanga@bihar.gov.in",
+        "Ara": "dfo.ara@bihar.gov.in",
+        "Bihar Sharif": "dfo.biharsharif@bihar.gov.in",
+        "Begusarai": "dfo.begusarai@bihar.gov.in"
+      },
+      "Chhattisgarh": {
+        "Raipur": "dfo.raipur@chhattisgarh.gov.in",
+        "Bhilai": "dfo.bhilai@chhattisgarh.gov.in",
+        "Bilaspur": "dfo.bilaspur@chhattisgarh.gov.in",
+        "Korba": "dfo.korba@chhattisgarh.gov.in",
+        "Raigarh": "dfo.raigarh@chhattisgarh.gov.in",
+        "Jagdalpur": "dfo.jagdalpur@chhattisgarh.gov.in"
+      },
+      "Goa": {
+        "Panaji": "dfo.panaji@goa.gov.in",
+        "Margao": "dfo.margao@goa.gov.in",
+        "Vasco da Gama": "dfo.vascodagama@goa.gov.in",
+        "Mapusa": "dfo.mapusa@goa.gov.in",
+        "Ponda": "dfo.ponda@goa.gov.in"
+      },
+      "Gujarat": {
+        "Ahmedabad": "dfo.ahmedabad@gujarat.gov.in",
+        "Surat": "dfo.surat@gujarat.gov.in",
+        "Vadodara": "dfo.vadodara@gujarat.gov.in",
+        "Rajkot": "dfo.rajkot@gujarat.gov.in",
+        "Gandhinagar": "dfo.gandhinagar@gujarat.gov.in",
+        "Bhavnagar": "dfo.bhavnagar@gujarat.gov.in",
+        "Jamnagar": "dfo.jamnagar@gujarat.gov.in",
+        "Junagadh": "dfo.junagadh@gujarat.gov.in",
+        "Anand": "dfo.anand@gujarat.gov.in",
+        "Mehsana": "dfo.mehsana@gujarat.gov.in",
+        "Nadiad": "dfo.nadiad@gujarat.gov.in",
+        "Morbi": "dfo.morbi@gujarat.gov.in"
+      },
+      "Haryana": {
+        "Faridabad": "dfo.faridabad@haryana.gov.in",
+        "Gurugram": "dfo.gurugram@haryana.gov.in",
+        "Panipat": "dfo.panipat@haryana.gov.in",
+        "Ambala": "dfo.ambala@haryana.gov.in",
+        "Yamunanagar": "dfo.yamunanagar@haryana.gov.in",
+        "Rohtak": "dfo.rohtak@haryana.gov.in",
+        "Hisar": "dfo.hisar@haryana.gov.in",
+        "Karnal": "dfo.karnal@haryana.gov.in",
+        "Sonipat": "dfo.sonipat@haryana.gov.in"
+      },
+      "Himachal Pradesh": {
+        "Shimla": "dfo.shimla@himachalpradesh.gov.in",
+        "Dharamshala": "dfo.dharamshala@himachalpradesh.gov.in",
+        "Solan": "dfo.solan@himachalpradesh.gov.in",
+        "Mandi": "dfo.mandi@himachalpradesh.gov.in",
+        "Kullu": "dfo.kullu@himachalpradesh.gov.in",
+        "Baddi": "dfo.baddi@himachalpradesh.gov.in"
+      },
+      "Jharkhand": {
+        "Ranchi": "dfo.ranchi@jharkhand.gov.in",
+        "Jamshedpur": "dfo.jamshedpur@jharkhand.gov.in",
+        "Dhanbad": "dfo.dhanbad@jharkhand.gov.in",
+        "Bokaro": "dfo.bokaro@jharkhand.gov.in",
+        "Deoghar": "dfo.deoghar@jharkhand.gov.in",
+        "Hazaribagh": "dfo.hazaribagh@jharkhand.gov.in",
+        "Giridih": "dfo.giridih@jharkhand.gov.in"
+      },
+      "Karnataka": {
+        "Bengaluru": "dfo.bengaluru@karnataka.gov.in",
+        "Mysuru": "dfo.mysuru@karnataka.gov.in",
+        "Hubli-Dharwad": "dfo.hublidharwad@karnataka.gov.in",
+        "Mangaluru": "dfo.mangaluru@karnataka.gov.in",
+        "Belagavi": "dfo.belagavi@karnataka.gov.in",
+        "Kalaburagi": "dfo.kalaburagi@karnataka.gov.in",
+        "Ballari": "dfo.ballari@karnataka.gov.in",
+        "Vijayapura": "dfo.vijayapura@karnataka.gov.in",
+        "Shivamogga": "dfo.shivamogga@karnataka.gov.in",
+        "Tumakuru": "dfo.tumakuru@karnataka.gov.in"
+      },
+      "Kerala": {
+        "Thiruvananthapuram": "dfo.thiruvananthapuram@kerala.gov.in",
+        "Kochi": "dfo.kochi@kerala.gov.in",
+        "Kozhikode": "dfo.kozhikode@kerala.gov.in",
+        "Thrissur": "dfo.thrissur@kerala.gov.in",
+        "Kollam": "dfo.kollam@kerala.gov.in",
+        "Palakkad": "dfo.palakkad@kerala.gov.in",
+        "Alappuzha": "dfo.alappuzha@kerala.gov.in",
+        "Kannur": "dfo.kannur@kerala.gov.in",
+        "Kottayam": "dfo.kottayam@kerala.gov.in"
+      },
+      "Madhya Pradesh": {
+        "Indore": "dfo.indore@madhyapradesh.gov.in",
+        "Bhopal": "dfo.bhopal@madhyapradesh.gov.in",
+        "Jabalpur": "dfo.jabalpur@madhyapradesh.gov.in",
+        "Gwalior": "dfo.gwalior@madhyapradesh.gov.in",
+        "Ujjain": "dfo.ujjain@madhyapradesh.gov.in",
+        "Sagar": "dfo.sagar@madhyapradesh.gov.in",
+        "Rewa": "dfo.rewa@madhyapradesh.gov.in",
+        "Satna": "dfo.satna@madhyapradesh.gov.in",
+        "Dewas": "dfo.dewas@madhyapradesh.gov.in"
+      },
+      "Maharashtra": {
+        "Mumbai": "dfo.mumbai@maharashtra.gov.in",
+        "Pune": "dfo.pune@maharashtra.gov.in",
+        "Nagpur": "dfo.nagpur@maharashtra.gov.in",
+        "Nashik": "dfo.nashik@maharashtra.gov.in",
+        "Thane": "dfo.thane@maharashtra.gov.in",
+        "Aurangabad": "dfo.aurangabad@maharashtra.gov.in",
+        "Solapur": "dfo.solapur@maharashtra.gov.in",
+        "Kolhapur": "dfo.kolhapur@maharashtra.gov.in",
+        "Amravati": "dfo.amravati@maharashtra.gov.in",
+        "Navi Mumbai": "dfo.navimumbai@maharashtra.gov.in",
+        "Pimpri-Chinchwad": "dfo.pimprichinchwad@maharashtra.gov.in"
+      },
+      "Manipur": {
+        "Imphal": "dfo.imphal@manipur.gov.in",
+        "Churachandpur": "dfo.churachandpur@manipur.gov.in",
+        "Thoubal": "dfo.thoubal@manipur.gov.in",
+        "Bishnupur": "dfo.bishnupur@manipur.gov.in"
+      },
+      "Meghalaya": {
+        "Shillong": "dfo.shillong@meghalaya.gov.in",
+        "Tura": "dfo.tura@meghalaya.gov.in",
+        "Jowai": "dfo.jowai@meghalaya.gov.in"
+      },
+      "Mizoram": {
+        "Aizawl": "dfo.aizawl@mizoram.gov.in",
+        "Lunglei": "dfo.lunglei@mizoram.gov.in",
+        "Saiha": "dfo.saiha@mizoram.gov.in"
+      },
+      "Nagaland": {
+        "Kohima": "dfo.kohima@nagaland.gov.in",
+        "Dimapur": "dfo.dimapur@nagaland.gov.in",
+        "Mokokchung": "dfo.mokokchung@nagaland.gov.in"
+      },
+      "Odisha": {
+        "Bhubaneswar": "dfo.bhubaneswar@odisha.gov.in",
+        "Cuttack": "dfo.cuttack@odisha.gov.in",
+        "Rourkela": "dfo.rourkela@odisha.gov.in",
+        "Berhampur": "dfo.berhampur@odisha.gov.in",
+        "Sambalpur": "dfo.sambalpur@odisha.gov.in",
+        "Puri": "dfo.puri@odisha.gov.in",
+        "Balasore": "dfo.balasore@odisha.gov.in"
+      },
+      "Punjab": {
+        "Ludhiana": "dfo.ludhiana@punjab.gov.in",
+        "Amritsar": "dfo.amritsar@punjab.gov.in",
+        "Jalandhar": "dfo.jalandhar@punjab.gov.in",
+        "Patiala": "dfo.patiala@punjab.gov.in",
+        "Bathinda": "dfo.bathinda@punjab.gov.in",
+        "Mohali": "dfo.mohali@punjab.gov.in",
+        "Pathankot": "dfo.pathankot@punjab.gov.in"
+      },
+      "Rajasthan": {
+        "Jaipur": "dfo.jaipur@rajasthan.gov.in",
+        "Jodhpur": "dfo.jodhpur@rajasthan.gov.in",
+        "Kota": "dfo.kota@rajasthan.gov.in",
+        "Ajmer": "dfo.ajmer@rajasthan.gov.in",
+        "Bikaner": "dfo.bikaner@rajasthan.gov.in",
+        "Udaipur": "dfo.udaipur@rajasthan.gov.in",
+        "Bhilwara": "dfo.bhilwara@rajasthan.gov.in",
+        "Alwar": "dfo.alwar@rajasthan.gov.in",
+        "Sikar": "dfo.sikar@rajasthan.gov.in"
+      },
+      "Sikkim": {
+        "Gangtok": "dfo.gangtok@sikkim.gov.in",
+        "Namchi": "dfo.namchi@sikkim.gov.in",
+        "Mangan": "dfo.mangan@sikkim.gov.in"
+      },
+      "Tamil Nadu": {
+        "Chennai": "dfo.chennai@tamilnadu.gov.in",
+        "Coimbatore": "dfo.coimbatore@tamilnadu.gov.in",
+        "Madurai": "dfo.madurai@tamilnadu.gov.in",
+        "Tiruchirappalli": "dfo.tiruchirappalli@tamilnadu.gov.in",
+        "Salem": "dfo.salem@tamilnadu.gov.in",
+        "Tirunelveli": "dfo.tirunelveli@tamilnadu.gov.in",
+        "Erode": "dfo.erode@tamilnadu.gov.in",
+        "Vellore": "dfo.vellore@tamilnadu.gov.in",
+        "Thanjavur": "dfo.thanjavur@tamilnadu.gov.in",
+        "Tiruppur": "dfo.tiruppur@tamilnadu.gov.in"
+      },
+      "Telangana": {
+        "Hyderabad": "dfo.hyderabad@telangana.gov.in",
+        "Warangal": "dfo.warangal@telangana.gov.in",
+        "Nizamabad": "dfo.nizamabad@telangana.gov.in",
+        "Khammam": "dfo.khammam@telangana.gov.in",
+        "Karimnagar": "dfo.karimnagar@telangana.gov.in",
+        "Ramagundam": "dfo.ramagundam@telangana.gov.in"
+      },
+      "Tripura": {
+        "Agartala": "dfo.agartala@tripura.gov.in",
+        "Dharmanagar": "dfo.dharmanagar@tripura.gov.in",
+        "Udaipur": "dfo.udaipur@tripura.gov.in"
+      },
+      "Uttar Pradesh": {
+        "Lucknow": "dfo.lucknow@uttarpradesh.gov.in",
+        "Kanpur": "dfo.kanpur@uttarpradesh.gov.in",
+        "Ghaziabad": "dfo.ghaziabad@uttarpradesh.gov.in",
+        "Agra": "dfo.agra@uttarpradesh.gov.in",
+        "Meerut": "dfo.meerut@uttarpradesh.gov.in",
+        "Varanasi": "dfo.varanasi@uttarpradesh.gov.in",
+        "Allahabad": "dfo.allahabad@uttarpradesh.gov.in",
+        "Bareilly": "dfo.bareilly@uttarpradesh.gov.in",
+        "Aligarh": "dfo.aligarh@uttarpradesh.gov.in",
+        "Moradabad": "dfo.moradabad@uttarpradesh.gov.in",
+        "Gorakhpur": "dfo.gorakhpur@uttarpradesh.gov.in",
+        "Noida": "dfo.noida@uttarpradesh.gov.in"
+      },
+      "Uttarakhand": {
+        "Dehradun": "dfo.dehradun@uttarakhand.gov.in",
+        "Haridwar": "dfo.haridwar@uttarakhand.gov.in",
+        "Roorkee": "dfo.roorkee@uttarakhand.gov.in",
+        "Haldwani": "dfo.haldwani@uttarakhand.gov.in",
+        "Rudrapur": "dfo.rudrapur@uttarakhand.gov.in",
+        "Kashipur": "dfo.kashipur@uttarakhand.gov.in"
+      },
+      "West Bengal": {
+        "Kolkata": "dfo.kolkata@westbengal.gov.in",
+        "Howrah": "dfo.howrah@westbengal.gov.in",
+        "Durgapur": "dfo.durgapur@westbengal.gov.in",
+        "Asansol": "dfo.asansol@westbengal.gov.in",
+        "Siliguri": "dfo.siliguri@westbengal.gov.in",
+        "Bardhaman": "dfo.bardhaman@westbengal.gov.in",
+        "Malda": "dfo.malda@westbengal.gov.in",
+        "Barasat": "dfo.barasat@westbengal.gov.in"
+      },
+      "Andaman and Nicobar": {
+        "Port Blair": "dfo.portblair@andamanandnicobar.gov.in",
+        "Rangat": "dfo.rangat@andamanandnicobar.gov.in"
+      },
+      "Chandigarh": {
+        "Chandigarh": "dfo.chandigarh@chandigarh.gov.in",
+        "Manimajra": "dfo.manimajra@chandigarh.gov.in"
+      },
+      "Dadra and Nagar Haveli and Daman and Diu": {
+        "Daman": "dfo.daman@dadraandnagarhavelianddamananddiu.gov.in",
+        "Diu": "dfo.diu@dadraandnagarhavelianddamananddiu.gov.in",
+        "Silvassa": "dfo.silvassa@dadraandnagarhavelianddamananddiu.gov.in"
+      },
+      "Delhi": {
+        "New Delhi": "dfo.newdelhi@delhi.gov.in",
+        "North Delhi": "dfo.northdelhi@delhi.gov.in",
+        "South Delhi": "dfo.southdelhi@delhi.gov.in",
+        "East Delhi": "dfo.eastdelhi@delhi.gov.in",
+        "West Delhi": "dfo.westdelhi@delhi.gov.in",
+        "Central Delhi": "dfo.centraldelhi@delhi.gov.in",
+        "North East Delhi": "dfo.northeastdelhi@delhi.gov.in",
+        "North West Delhi": "dfo.northwestdelhi@delhi.gov.in",
+        "South East Delhi": "dfo.southeastdelhi@delhi.gov.in",
+        "South West Delhi": "dfo.southwestdelhi@delhi.gov.in",
+        "Shahdara": "dfo.shahdara@delhi.gov.in",
+        "Dwarka": "dfo.dwarka@delhi.gov.in"
+      },
+      "Jammu and Kashmir": {
+        "Srinagar": "dfo.srinagar@jammuandkashmir.gov.in",
+        "Jammu": "dfo.jammu@jammuandkashmir.gov.in",
+        "Anantnag": "dfo.anantnag@jammuandkashmir.gov.in",
+        "Baramulla": "dfo.baramulla@jammuandkashmir.gov.in",
+        "Sopore": "dfo.sopore@jammuandkashmir.gov.in",
+        "Kathua": "dfo.kathua@jammuandkashmir.gov.in"
+      },
+      "Ladakh": {
+        "Leh": "dfo.leh@ladakh.gov.in",
+        "Kargil": "dfo.kargil@ladakh.gov.in"
+      },
+      "Lakshadweep": {
+        "Kavaratti": "dfo.kavaratti@lakshadweep.gov.in",
+        "Agatti": "dfo.agatti@lakshadweep.gov.in"
+      },
+      "Puducherry": {
+        "Puducherry": "dfo.puducherry@puducherry.gov.in",
+        "Karaikal": "dfo.karaikal@puducherry.gov.in",
+        "Mahe": "dfo.mahe@puducherry.gov.in",
+        "Yanam": "dfo.yanam@puducherry.gov.in"
+      }
+    },
+    "electricity": {
+      "Andhra Pradesh": {
+        "Visakhapatnam": "ee.discom.visakhapatnam@andhrapradesh.gov.in",
+        "Vijayawada": "ee.discom.vijayawada@andhrapradesh.gov.in",
+        "Guntur": "ee.discom.guntur@andhrapradesh.gov.in",
+        "Nellore": "ee.discom.nellore@andhrapradesh.gov.in",
+        "Kurnool": "ee.discom.kurnool@andhrapradesh.gov.in",
+        "Tirupati": "ee.discom.tirupati@andhrapradesh.gov.in",
+        "Rajahmundry": "ee.discom.rajahmundry@andhrapradesh.gov.in",
+        "Kakinada": "ee.discom.kakinada@andhrapradesh.gov.in",
+        "Anantapur": "ee.discom.anantapur@andhrapradesh.gov.in",
+        "Chittoor": "ee.discom.chittoor@andhrapradesh.gov.in"
+      },
+      "Arunachal Pradesh": {
+        "Itanagar": "ee.discom.itanagar@arunachalpradesh.gov.in",
+        "Naharlagun": "ee.discom.naharlagun@arunachalpradesh.gov.in",
+        "Pasighat": "ee.discom.pasighat@arunachalpradesh.gov.in",
+        "Tawang": "ee.discom.tawang@arunachalpradesh.gov.in",
+        "Ziro": "ee.discom.ziro@arunachalpradesh.gov.in"
+      },
+      "Assam": {
+        "Guwahati": "ee.discom.guwahati@assam.gov.in",
+        "Dibrugarh": "ee.discom.dibrugarh@assam.gov.in",
+        "Jorhat": "ee.discom.jorhat@assam.gov.in",
+        "Silchar": "ee.discom.silchar@assam.gov.in",
+        "Tinsukia": "ee.discom.tinsukia@assam.gov.in",
+        "Nagaon": "ee.discom.nagaon@assam.gov.in",
+        "Bongaigaon": "ee.discom.bongaigaon@assam.gov.in"
+      },
+      "Bihar": {
+        "Patna": "ee.discom.patna@bihar.gov.in",
+        "Gaya": "ee.discom.gaya@bihar.gov.in",
+        "Muzaffarpur": "ee.discom.muzaffarpur@bihar.gov.in",
+        "Bhagalpur": "ee.discom.bhagalpur@bihar.gov.in",
+        "Purnia": "ee.discom.purnia@bihar.gov.in",
+        "Darbhanga": "ee.discom.darbhanga@bihar.gov.in",
+        "Ara": "ee.discom.ara@bihar.gov.in",
+        "Bihar Sharif": "ee.discom.biharsharif@bihar.gov.in",
+        "Begusarai": "ee.discom.begusarai@bihar.gov.in"
+      },
+      "Chhattisgarh": {
+        "Raipur": "ee.discom.raipur@chhattisgarh.gov.in",
+        "Bhilai": "ee.discom.bhilai@chhattisgarh.gov.in",
+        "Bilaspur": "ee.discom.bilaspur@chhattisgarh.gov.in",
+        "Korba": "ee.discom.korba@chhattisgarh.gov.in",
+        "Raigarh": "ee.discom.raigarh@chhattisgarh.gov.in",
+        "Jagdalpur": "ee.discom.jagdalpur@chhattisgarh.gov.in"
+      },
+      "Goa": {
+        "Panaji": "ee.discom.panaji@goa.gov.in",
+        "Margao": "ee.discom.margao@goa.gov.in",
+        "Vasco da Gama": "ee.discom.vascodagama@goa.gov.in",
+        "Mapusa": "ee.discom.mapusa@goa.gov.in",
+        "Ponda": "ee.discom.ponda@goa.gov.in"
+      },
+      "Gujarat": {
+        "Ahmedabad": "ee.discom.ahmedabad@gujarat.gov.in",
+        "Surat": "ee.discom.surat@gujarat.gov.in",
+        "Vadodara": "ee.discom.vadodara@gujarat.gov.in",
+        "Rajkot": "ee.discom.rajkot@gujarat.gov.in",
+        "Gandhinagar": "ee.discom.gandhinagar@gujarat.gov.in",
+        "Bhavnagar": "ee.discom.bhavnagar@gujarat.gov.in",
+        "Jamnagar": "ee.discom.jamnagar@gujarat.gov.in",
+        "Junagadh": "ee.discom.junagadh@gujarat.gov.in",
+        "Anand": "ee.discom.anand@gujarat.gov.in",
+        "Mehsana": "ee.discom.mehsana@gujarat.gov.in",
+        "Nadiad": "ee.discom.nadiad@gujarat.gov.in",
+        "Morbi": "ee.discom.morbi@gujarat.gov.in"
+      },
+      "Haryana": {
+        "Faridabad": "ee.discom.faridabad@haryana.gov.in",
+        "Gurugram": "ee.discom.gurugram@haryana.gov.in",
+        "Panipat": "ee.discom.panipat@haryana.gov.in",
+        "Ambala": "ee.discom.ambala@haryana.gov.in",
+        "Yamunanagar": "ee.discom.yamunanagar@haryana.gov.in",
+        "Rohtak": "ee.discom.rohtak@haryana.gov.in",
+        "Hisar": "ee.discom.hisar@haryana.gov.in",
+        "Karnal": "ee.discom.karnal@haryana.gov.in",
+        "Sonipat": "ee.discom.sonipat@haryana.gov.in"
+      },
+      "Himachal Pradesh": {
+        "Shimla": "ee.discom.shimla@himachalpradesh.gov.in",
+        "Dharamshala": "ee.discom.dharamshala@himachalpradesh.gov.in",
+        "Solan": "ee.discom.solan@himachalpradesh.gov.in",
+        "Mandi": "ee.discom.mandi@himachalpradesh.gov.in",
+        "Kullu": "ee.discom.kullu@himachalpradesh.gov.in",
+        "Baddi": "ee.discom.baddi@himachalpradesh.gov.in"
+      },
+      "Jharkhand": {
+        "Ranchi": "ee.discom.ranchi@jharkhand.gov.in",
+        "Jamshedpur": "ee.discom.jamshedpur@jharkhand.gov.in",
+        "Dhanbad": "ee.discom.dhanbad@jharkhand.gov.in",
+        "Bokaro": "ee.discom.bokaro@jharkhand.gov.in",
+        "Deoghar": "ee.discom.deoghar@jharkhand.gov.in",
+        "Hazaribagh": "ee.discom.hazaribagh@jharkhand.gov.in",
+        "Giridih": "ee.discom.giridih@jharkhand.gov.in"
+      },
+      "Karnataka": {
+        "Bengaluru": "ee.discom.bengaluru@karnataka.gov.in",
+        "Mysuru": "ee.discom.mysuru@karnataka.gov.in",
+        "Hubli-Dharwad": "ee.discom.hublidharwad@karnataka.gov.in",
+        "Mangaluru": "ee.discom.mangaluru@karnataka.gov.in",
+        "Belagavi": "ee.discom.belagavi@karnataka.gov.in",
+        "Kalaburagi": "ee.discom.kalaburagi@karnataka.gov.in",
+        "Ballari": "ee.discom.ballari@karnataka.gov.in",
+        "Vijayapura": "ee.discom.vijayapura@karnataka.gov.in",
+        "Shivamogga": "ee.discom.shivamogga@karnataka.gov.in",
+        "Tumakuru": "ee.discom.tumakuru@karnataka.gov.in"
+      },
+      "Kerala": {
+        "Thiruvananthapuram": "ee.discom.thiruvananthapuram@kerala.gov.in",
+        "Kochi": "ee.discom.kochi@kerala.gov.in",
+        "Kozhikode": "ee.discom.kozhikode@kerala.gov.in",
+        "Thrissur": "ee.discom.thrissur@kerala.gov.in",
+        "Kollam": "ee.discom.kollam@kerala.gov.in",
+        "Palakkad": "ee.discom.palakkad@kerala.gov.in",
+        "Alappuzha": "ee.discom.alappuzha@kerala.gov.in",
+        "Kannur": "ee.discom.kannur@kerala.gov.in",
+        "Kottayam": "ee.discom.kottayam@kerala.gov.in"
+      },
+      "Madhya Pradesh": {
+        "Indore": "ee.discom.indore@madhyapradesh.gov.in",
+        "Bhopal": "ee.discom.bhopal@madhyapradesh.gov.in",
+        "Jabalpur": "ee.discom.jabalpur@madhyapradesh.gov.in",
+        "Gwalior": "ee.discom.gwalior@madhyapradesh.gov.in",
+        "Ujjain": "ee.discom.ujjain@madhyapradesh.gov.in",
+        "Sagar": "ee.discom.sagar@madhyapradesh.gov.in",
+        "Rewa": "ee.discom.rewa@madhyapradesh.gov.in",
+        "Satna": "ee.discom.satna@madhyapradesh.gov.in",
+        "Dewas": "ee.discom.dewas@madhyapradesh.gov.in"
+      },
+      "Maharashtra": {
+        "Mumbai": "ee.discom.mumbai@maharashtra.gov.in",
+        "Pune": "ee.discom.pune@maharashtra.gov.in",
+        "Nagpur": "ee.discom.nagpur@maharashtra.gov.in",
+        "Nashik": "ee.discom.nashik@maharashtra.gov.in",
+        "Thane": "ee.discom.thane@maharashtra.gov.in",
+        "Aurangabad": "ee.discom.aurangabad@maharashtra.gov.in",
+        "Solapur": "ee.discom.solapur@maharashtra.gov.in",
+        "Kolhapur": "ee.discom.kolhapur@maharashtra.gov.in",
+        "Amravati": "ee.discom.amravati@maharashtra.gov.in",
+        "Navi Mumbai": "ee.discom.navimumbai@maharashtra.gov.in",
+        "Pimpri-Chinchwad": "ee.discom.pimprichinchwad@maharashtra.gov.in"
+      },
+      "Manipur": {
+        "Imphal": "ee.discom.imphal@manipur.gov.in",
+        "Churachandpur": "ee.discom.churachandpur@manipur.gov.in",
+        "Thoubal": "ee.discom.thoubal@manipur.gov.in",
+        "Bishnupur": "ee.discom.bishnupur@manipur.gov.in"
+      },
+      "Meghalaya": {
+        "Shillong": "ee.discom.shillong@meghalaya.gov.in",
+        "Tura": "ee.discom.tura@meghalaya.gov.in",
+        "Jowai": "ee.discom.jowai@meghalaya.gov.in"
+      },
+      "Mizoram": {
+        "Aizawl": "ee.discom.aizawl@mizoram.gov.in",
+        "Lunglei": "ee.discom.lunglei@mizoram.gov.in",
+        "Saiha": "ee.discom.saiha@mizoram.gov.in"
+      },
+      "Nagaland": {
+        "Kohima": "ee.discom.kohima@nagaland.gov.in",
+        "Dimapur": "ee.discom.dimapur@nagaland.gov.in",
+        "Mokokchung": "ee.discom.mokokchung@nagaland.gov.in"
+      },
+      "Odisha": {
+        "Bhubaneswar": "ee.discom.bhubaneswar@odisha.gov.in",
+        "Cuttack": "ee.discom.cuttack@odisha.gov.in",
+        "Rourkela": "ee.discom.rourkela@odisha.gov.in",
+        "Berhampur": "ee.discom.berhampur@odisha.gov.in",
+        "Sambalpur": "ee.discom.sambalpur@odisha.gov.in",
+        "Puri": "ee.discom.puri@odisha.gov.in",
+        "Balasore": "ee.discom.balasore@odisha.gov.in"
+      },
+      "Punjab": {
+        "Ludhiana": "ee.discom.ludhiana@punjab.gov.in",
+        "Amritsar": "ee.discom.amritsar@punjab.gov.in",
+        "Jalandhar": "ee.discom.jalandhar@punjab.gov.in",
+        "Patiala": "ee.discom.patiala@punjab.gov.in",
+        "Bathinda": "ee.discom.bathinda@punjab.gov.in",
+        "Mohali": "ee.discom.mohali@punjab.gov.in",
+        "Pathankot": "ee.discom.pathankot@punjab.gov.in"
+      },
+      "Rajasthan": {
+        "Jaipur": "ee.discom.jaipur@rajasthan.gov.in",
+        "Jodhpur": "ee.discom.jodhpur@rajasthan.gov.in",
+        "Kota": "ee.discom.kota@rajasthan.gov.in",
+        "Ajmer": "ee.discom.ajmer@rajasthan.gov.in",
+        "Bikaner": "ee.discom.bikaner@rajasthan.gov.in",
+        "Udaipur": "ee.discom.udaipur@rajasthan.gov.in",
+        "Bhilwara": "ee.discom.bhilwara@rajasthan.gov.in",
+        "Alwar": "ee.discom.alwar@rajasthan.gov.in",
+        "Sikar": "ee.discom.sikar@rajasthan.gov.in"
+      },
+      "Sikkim": {
+        "Gangtok": "ee.discom.gangtok@sikkim.gov.in",
+        "Namchi": "ee.discom.namchi@sikkim.gov.in",
+        "Mangan": "ee.discom.mangan@sikkim.gov.in"
+      },
+      "Tamil Nadu": {
+        "Chennai": "ee.discom.chennai@tamilnadu.gov.in",
+        "Coimbatore": "ee.discom.coimbatore@tamilnadu.gov.in",
+        "Madurai": "ee.discom.madurai@tamilnadu.gov.in",
+        "Tiruchirappalli": "ee.discom.tiruchirappalli@tamilnadu.gov.in",
+        "Salem": "ee.discom.salem@tamilnadu.gov.in",
+        "Tirunelveli": "ee.discom.tirunelveli@tamilnadu.gov.in",
+        "Erode": "ee.discom.erode@tamilnadu.gov.in",
+        "Vellore": "ee.discom.vellore@tamilnadu.gov.in",
+        "Thanjavur": "ee.discom.thanjavur@tamilnadu.gov.in",
+        "Tiruppur": "ee.discom.tiruppur@tamilnadu.gov.in"
+      },
+      "Telangana": {
+        "Hyderabad": "ee.discom.hyderabad@telangana.gov.in",
+        "Warangal": "ee.discom.warangal@telangana.gov.in",
+        "Nizamabad": "ee.discom.nizamabad@telangana.gov.in",
+        "Khammam": "ee.discom.khammam@telangana.gov.in",
+        "Karimnagar": "ee.discom.karimnagar@telangana.gov.in",
+        "Ramagundam": "ee.discom.ramagundam@telangana.gov.in"
+      },
+      "Tripura": {
+        "Agartala": "ee.discom.agartala@tripura.gov.in",
+        "Dharmanagar": "ee.discom.dharmanagar@tripura.gov.in",
+        "Udaipur": "ee.discom.udaipur@tripura.gov.in"
+      },
+      "Uttar Pradesh": {
+        "Lucknow": "ee.discom.lucknow@uttarpradesh.gov.in",
+        "Kanpur": "ee.discom.kanpur@uttarpradesh.gov.in",
+        "Ghaziabad": "ee.discom.ghaziabad@uttarpradesh.gov.in",
+        "Agra": "ee.discom.agra@uttarpradesh.gov.in",
+        "Meerut": "ee.discom.meerut@uttarpradesh.gov.in",
+        "Varanasi": "ee.discom.varanasi@uttarpradesh.gov.in",
+        "Allahabad": "ee.discom.allahabad@uttarpradesh.gov.in",
+        "Bareilly": "ee.discom.bareilly@uttarpradesh.gov.in",
+        "Aligarh": "ee.discom.aligarh@uttarpradesh.gov.in",
+        "Moradabad": "ee.discom.moradabad@uttarpradesh.gov.in",
+        "Gorakhpur": "ee.discom.gorakhpur@uttarpradesh.gov.in",
+        "Noida": "ee.discom.noida@uttarpradesh.gov.in"
+      },
+      "Uttarakhand": {
+        "Dehradun": "ee.discom.dehradun@uttarakhand.gov.in",
+        "Haridwar": "ee.discom.haridwar@uttarakhand.gov.in",
+        "Roorkee": "ee.discom.roorkee@uttarakhand.gov.in",
+        "Haldwani": "ee.discom.haldwani@uttarakhand.gov.in",
+        "Rudrapur": "ee.discom.rudrapur@uttarakhand.gov.in",
+        "Kashipur": "ee.discom.kashipur@uttarakhand.gov.in"
+      },
+      "West Bengal": {
+        "Kolkata": "ee.discom.kolkata@westbengal.gov.in",
+        "Howrah": "ee.discom.howrah@westbengal.gov.in",
+        "Durgapur": "ee.discom.durgapur@westbengal.gov.in",
+        "Asansol": "ee.discom.asansol@westbengal.gov.in",
+        "Siliguri": "ee.discom.siliguri@westbengal.gov.in",
+        "Bardhaman": "ee.discom.bardhaman@westbengal.gov.in",
+        "Malda": "ee.discom.malda@westbengal.gov.in",
+        "Barasat": "ee.discom.barasat@westbengal.gov.in"
+      },
+      "Andaman and Nicobar": {
+        "Port Blair": "ee.discom.portblair@andamanandnicobar.gov.in",
+        "Rangat": "ee.discom.rangat@andamanandnicobar.gov.in"
+      },
+      "Chandigarh": {
+        "Chandigarh": "ee.discom.chandigarh@chandigarh.gov.in",
+        "Manimajra": "ee.discom.manimajra@chandigarh.gov.in"
+      },
+      "Dadra and Nagar Haveli and Daman and Diu": {
+        "Daman": "ee.discom.daman@dadraandnagarhavelianddamananddiu.gov.in",
+        "Diu": "ee.discom.diu@dadraandnagarhavelianddamananddiu.gov.in",
+        "Silvassa": "ee.discom.silvassa@dadraandnagarhavelianddamananddiu.gov.in"
+      },
+      "Delhi": {
+        "New Delhi": "ee.discom.newdelhi@delhi.gov.in",
+        "North Delhi": "ee.discom.northdelhi@delhi.gov.in",
+        "South Delhi": "ee.discom.southdelhi@delhi.gov.in",
+        "East Delhi": "ee.discom.eastdelhi@delhi.gov.in",
+        "West Delhi": "ee.discom.westdelhi@delhi.gov.in",
+        "Central Delhi": "ee.discom.centraldelhi@delhi.gov.in",
+        "North East Delhi": "ee.discom.northeastdelhi@delhi.gov.in",
+        "North West Delhi": "ee.discom.northwestdelhi@delhi.gov.in",
+        "South East Delhi": "ee.discom.southeastdelhi@delhi.gov.in",
+        "South West Delhi": "ee.discom.southwestdelhi@delhi.gov.in",
+        "Shahdara": "ee.discom.shahdara@delhi.gov.in",
+        "Dwarka": "ee.discom.dwarka@delhi.gov.in"
+      },
+      "Jammu and Kashmir": {
+        "Srinagar": "ee.discom.srinagar@jammuandkashmir.gov.in",
+        "Jammu": "ee.discom.jammu@jammuandkashmir.gov.in",
+        "Anantnag": "ee.discom.anantnag@jammuandkashmir.gov.in",
+        "Baramulla": "ee.discom.baramulla@jammuandkashmir.gov.in",
+        "Sopore": "ee.discom.sopore@jammuandkashmir.gov.in",
+        "Kathua": "ee.discom.kathua@jammuandkashmir.gov.in"
+      },
+      "Ladakh": {
+        "Leh": "ee.discom.leh@ladakh.gov.in",
+        "Kargil": "ee.discom.kargil@ladakh.gov.in"
+      },
+      "Lakshadweep": {
+        "Kavaratti": "ee.discom.kavaratti@lakshadweep.gov.in",
+        "Agatti": "ee.discom.agatti@lakshadweep.gov.in"
+      },
+      "Puducherry": {
+        "Puducherry": "ee.discom.puducherry@puducherry.gov.in",
+        "Karaikal": "ee.discom.karaikal@puducherry.gov.in",
+        "Mahe": "ee.discom.mahe@puducherry.gov.in",
+        "Yanam": "ee.discom.yanam@puducherry.gov.in"
+      }
+    },
+    "water_resources": {
+      "Andhra Pradesh": {
+        "Visakhapatnam": "xen.water.visakhapatnam@andhrapradesh.gov.in",
+        "Vijayawada": "xen.water.vijayawada@andhrapradesh.gov.in",
+        "Guntur": "xen.water.guntur@andhrapradesh.gov.in",
+        "Nellore": "xen.water.nellore@andhrapradesh.gov.in",
+        "Kurnool": "xen.water.kurnool@andhrapradesh.gov.in",
+        "Tirupati": "xen.water.tirupati@andhrapradesh.gov.in",
+        "Rajahmundry": "xen.water.rajahmundry@andhrapradesh.gov.in",
+        "Kakinada": "xen.water.kakinada@andhrapradesh.gov.in",
+        "Anantapur": "xen.water.anantapur@andhrapradesh.gov.in",
+        "Chittoor": "xen.water.chittoor@andhrapradesh.gov.in"
+      },
+      "Arunachal Pradesh": {
+        "Itanagar": "xen.water.itanagar@arunachalpradesh.gov.in",
+        "Naharlagun": "xen.water.naharlagun@arunachalpradesh.gov.in",
+        "Pasighat": "xen.water.pasighat@arunachalpradesh.gov.in",
+        "Tawang": "xen.water.tawang@arunachalpradesh.gov.in",
+        "Ziro": "xen.water.ziro@arunachalpradesh.gov.in"
+      },
+      "Assam": {
+        "Guwahati": "xen.water.guwahati@assam.gov.in",
+        "Dibrugarh": "xen.water.dibrugarh@assam.gov.in",
+        "Jorhat": "xen.water.jorhat@assam.gov.in",
+        "Silchar": "xen.water.silchar@assam.gov.in",
+        "Tinsukia": "xen.water.tinsukia@assam.gov.in",
+        "Nagaon": "xen.water.nagaon@assam.gov.in",
+        "Bongaigaon": "xen.water.bongaigaon@assam.gov.in"
+      },
+      "Bihar": {
+        "Patna": "xen.water.patna@bihar.gov.in",
+        "Gaya": "xen.water.gaya@bihar.gov.in",
+        "Muzaffarpur": "xen.water.muzaffarpur@bihar.gov.in",
+        "Bhagalpur": "xen.water.bhagalpur@bihar.gov.in",
+        "Purnia": "xen.water.purnia@bihar.gov.in",
+        "Darbhanga": "xen.water.darbhanga@bihar.gov.in",
+        "Ara": "xen.water.ara@bihar.gov.in",
+        "Bihar Sharif": "xen.water.biharsharif@bihar.gov.in",
+        "Begusarai": "xen.water.begusarai@bihar.gov.in"
+      },
+      "Chhattisgarh": {
+        "Raipur": "xen.water.raipur@chhattisgarh.gov.in",
+        "Bhilai": "xen.water.bhilai@chhattisgarh.gov.in",
+        "Bilaspur": "xen.water.bilaspur@chhattisgarh.gov.in",
+        "Korba": "xen.water.korba@chhattisgarh.gov.in",
+        "Raigarh": "xen.water.raigarh@chhattisgarh.gov.in",
+        "Jagdalpur": "xen.water.jagdalpur@chhattisgarh.gov.in"
+      },
+      "Goa": {
+        "Panaji": "xen.water.panaji@goa.gov.in",
+        "Margao": "xen.water.margao@goa.gov.in",
+        "Vasco da Gama": "xen.water.vascodagama@goa.gov.in",
+        "Mapusa": "xen.water.mapusa@goa.gov.in",
+        "Ponda": "xen.water.ponda@goa.gov.in"
+      },
+      "Gujarat": {
+        "Ahmedabad": "xen.water.ahmedabad@gujarat.gov.in",
+        "Surat": "xen.water.surat@gujarat.gov.in",
+        "Vadodara": "xen.water.vadodara@gujarat.gov.in",
+        "Rajkot": "xen.water.rajkot@gujarat.gov.in",
+        "Gandhinagar": "xen.water.gandhinagar@gujarat.gov.in",
+        "Bhavnagar": "xen.water.bhavnagar@gujarat.gov.in",
+        "Jamnagar": "xen.water.jamnagar@gujarat.gov.in",
+        "Junagadh": "xen.water.junagadh@gujarat.gov.in",
+        "Anand": "xen.water.anand@gujarat.gov.in",
+        "Mehsana": "xen.water.mehsana@gujarat.gov.in",
+        "Nadiad": "xen.water.nadiad@gujarat.gov.in",
+        "Morbi": "xen.water.morbi@gujarat.gov.in"
+      },
+      "Haryana": {
+        "Faridabad": "xen.water.faridabad@haryana.gov.in",
+        "Gurugram": "xen.water.gurugram@haryana.gov.in",
+        "Panipat": "xen.water.panipat@haryana.gov.in",
+        "Ambala": "xen.water.ambala@haryana.gov.in",
+        "Yamunanagar": "xen.water.yamunanagar@haryana.gov.in",
+        "Rohtak": "xen.water.rohtak@haryana.gov.in",
+        "Hisar": "xen.water.hisar@haryana.gov.in",
+        "Karnal": "xen.water.karnal@haryana.gov.in",
+        "Sonipat": "xen.water.sonipat@haryana.gov.in"
+      },
+      "Himachal Pradesh": {
+        "Shimla": "xen.water.shimla@himachalpradesh.gov.in",
+        "Dharamshala": "xen.water.dharamshala@himachalpradesh.gov.in",
+        "Solan": "xen.water.solan@himachalpradesh.gov.in",
+        "Mandi": "xen.water.mandi@himachalpradesh.gov.in",
+        "Kullu": "xen.water.kullu@himachalpradesh.gov.in",
+        "Baddi": "xen.water.baddi@himachalpradesh.gov.in"
+      },
+      "Jharkhand": {
+        "Ranchi": "xen.water.ranchi@jharkhand.gov.in",
+        "Jamshedpur": "xen.water.jamshedpur@jharkhand.gov.in",
+        "Dhanbad": "xen.water.dhanbad@jharkhand.gov.in",
+        "Bokaro": "xen.water.bokaro@jharkhand.gov.in",
+        "Deoghar": "xen.water.deoghar@jharkhand.gov.in",
+        "Hazaribagh": "xen.water.hazaribagh@jharkhand.gov.in",
+        "Giridih": "xen.water.giridih@jharkhand.gov.in"
+      },
+      "Karnataka": {
+        "Bengaluru": "xen.water.bengaluru@karnataka.gov.in",
+        "Mysuru": "xen.water.mysuru@karnataka.gov.in",
+        "Hubli-Dharwad": "xen.water.hublidharwad@karnataka.gov.in",
+        "Mangaluru": "xen.water.mangaluru@karnataka.gov.in",
+        "Belagavi": "xen.water.belagavi@karnataka.gov.in",
+        "Kalaburagi": "xen.water.kalaburagi@karnataka.gov.in",
+        "Ballari": "xen.water.ballari@karnataka.gov.in",
+        "Vijayapura": "xen.water.vijayapura@karnataka.gov.in",
+        "Shivamogga": "xen.water.shivamogga@karnataka.gov.in",
+        "Tumakuru": "xen.water.tumakuru@karnataka.gov.in"
+      },
+      "Kerala": {
+        "Thiruvananthapuram": "xen.water.thiruvananthapuram@kerala.gov.in",
+        "Kochi": "xen.water.kochi@kerala.gov.in",
+        "Kozhikode": "xen.water.kozhikode@kerala.gov.in",
+        "Thrissur": "xen.water.thrissur@kerala.gov.in",
+        "Kollam": "xen.water.kollam@kerala.gov.in",
+        "Palakkad": "xen.water.palakkad@kerala.gov.in",
+        "Alappuzha": "xen.water.alappuzha@kerala.gov.in",
+        "Kannur": "xen.water.kannur@kerala.gov.in",
+        "Kottayam": "xen.water.kottayam@kerala.gov.in"
+      },
+      "Madhya Pradesh": {
+        "Indore": "xen.water.indore@madhyapradesh.gov.in",
+        "Bhopal": "xen.water.bhopal@madhyapradesh.gov.in",
+        "Jabalpur": "xen.water.jabalpur@madhyapradesh.gov.in",
+        "Gwalior": "xen.water.gwalior@madhyapradesh.gov.in",
+        "Ujjain": "xen.water.ujjain@madhyapradesh.gov.in",
+        "Sagar": "xen.water.sagar@madhyapradesh.gov.in",
+        "Rewa": "xen.water.rewa@madhyapradesh.gov.in",
+        "Satna": "xen.water.satna@madhyapradesh.gov.in",
+        "Dewas": "xen.water.dewas@madhyapradesh.gov.in"
+      },
+      "Maharashtra": {
+        "Mumbai": "xen.water.mumbai@maharashtra.gov.in",
+        "Pune": "xen.water.pune@maharashtra.gov.in",
+        "Nagpur": "xen.water.nagpur@maharashtra.gov.in",
+        "Nashik": "xen.water.nashik@maharashtra.gov.in",
+        "Thane": "xen.water.thane@maharashtra.gov.in",
+        "Aurangabad": "xen.water.aurangabad@maharashtra.gov.in",
+        "Solapur": "xen.water.solapur@maharashtra.gov.in",
+        "Kolhapur": "xen.water.kolhapur@maharashtra.gov.in",
+        "Amravati": "xen.water.amravati@maharashtra.gov.in",
+        "Navi Mumbai": "xen.water.navimumbai@maharashtra.gov.in",
+        "Pimpri-Chinchwad": "xen.water.pimprichinchwad@maharashtra.gov.in"
+      },
+      "Manipur": {
+        "Imphal": "xen.water.imphal@manipur.gov.in",
+        "Churachandpur": "xen.water.churachandpur@manipur.gov.in",
+        "Thoubal": "xen.water.thoubal@manipur.gov.in",
+        "Bishnupur": "xen.water.bishnupur@manipur.gov.in"
+      },
+      "Meghalaya": {
+        "Shillong": "xen.water.shillong@meghalaya.gov.in",
+        "Tura": "xen.water.tura@meghalaya.gov.in",
+        "Jowai": "xen.water.jowai@meghalaya.gov.in"
+      },
+      "Mizoram": {
+        "Aizawl": "xen.water.aizawl@mizoram.gov.in",
+        "Lunglei": "xen.water.lunglei@mizoram.gov.in",
+        "Saiha": "xen.water.saiha@mizoram.gov.in"
+      },
+      "Nagaland": {
+        "Kohima": "xen.water.kohima@nagaland.gov.in",
+        "Dimapur": "xen.water.dimapur@nagaland.gov.in",
+        "Mokokchung": "xen.water.mokokchung@nagaland.gov.in"
+      },
+      "Odisha": {
+        "Bhubaneswar": "xen.water.bhubaneswar@odisha.gov.in",
+        "Cuttack": "xen.water.cuttack@odisha.gov.in",
+        "Rourkela": "xen.water.rourkela@odisha.gov.in",
+        "Berhampur": "xen.water.berhampur@odisha.gov.in",
+        "Sambalpur": "xen.water.sambalpur@odisha.gov.in",
+        "Puri": "xen.water.puri@odisha.gov.in",
+        "Balasore": "xen.water.balasore@odisha.gov.in"
+      },
+      "Punjab": {
+        "Ludhiana": "xen.water.ludhiana@punjab.gov.in",
+        "Amritsar": "xen.water.amritsar@punjab.gov.in",
+        "Jalandhar": "xen.water.jalandhar@punjab.gov.in",
+        "Patiala": "xen.water.patiala@punjab.gov.in",
+        "Bathinda": "xen.water.bathinda@punjab.gov.in",
+        "Mohali": "xen.water.mohali@punjab.gov.in",
+        "Pathankot": "xen.water.pathankot@punjab.gov.in"
+      },
+      "Rajasthan": {
+        "Jaipur": "xen.water.jaipur@rajasthan.gov.in",
+        "Jodhpur": "xen.water.jodhpur@rajasthan.gov.in",
+        "Kota": "xen.water.kota@rajasthan.gov.in",
+        "Ajmer": "xen.water.ajmer@rajasthan.gov.in",
+        "Bikaner": "xen.water.bikaner@rajasthan.gov.in",
+        "Udaipur": "xen.water.udaipur@rajasthan.gov.in",
+        "Bhilwara": "xen.water.bhilwara@rajasthan.gov.in",
+        "Alwar": "xen.water.alwar@rajasthan.gov.in",
+        "Sikar": "xen.water.sikar@rajasthan.gov.in"
+      },
+      "Sikkim": {
+        "Gangtok": "xen.water.gangtok@sikkim.gov.in",
+        "Namchi": "xen.water.namchi@sikkim.gov.in",
+        "Mangan": "xen.water.mangan@sikkim.gov.in"
+      },
+      "Tamil Nadu": {
+        "Chennai": "xen.water.chennai@tamilnadu.gov.in",
+        "Coimbatore": "xen.water.coimbatore@tamilnadu.gov.in",
+        "Madurai": "xen.water.madurai@tamilnadu.gov.in",
+        "Tiruchirappalli": "xen.water.tiruchirappalli@tamilnadu.gov.in",
+        "Salem": "xen.water.salem@tamilnadu.gov.in",
+        "Tirunelveli": "xen.water.tirunelveli@tamilnadu.gov.in",
+        "Erode": "xen.water.erode@tamilnadu.gov.in",
+        "Vellore": "xen.water.vellore@tamilnadu.gov.in",
+        "Thanjavur": "xen.water.thanjavur@tamilnadu.gov.in",
+        "Tiruppur": "xen.water.tiruppur@tamilnadu.gov.in"
+      },
+      "Telangana": {
+        "Hyderabad": "xen.water.hyderabad@telangana.gov.in",
+        "Warangal": "xen.water.warangal@telangana.gov.in",
+        "Nizamabad": "xen.water.nizamabad@telangana.gov.in",
+        "Khammam": "xen.water.khammam@telangana.gov.in",
+        "Karimnagar": "xen.water.karimnagar@telangana.gov.in",
+        "Ramagundam": "xen.water.ramagundam@telangana.gov.in"
+      },
+      "Tripura": {
+        "Agartala": "xen.water.agartala@tripura.gov.in",
+        "Dharmanagar": "xen.water.dharmanagar@tripura.gov.in",
+        "Udaipur": "xen.water.udaipur@tripura.gov.in"
+      },
+      "Uttar Pradesh": {
+        "Lucknow": "xen.water.lucknow@uttarpradesh.gov.in",
+        "Kanpur": "xen.water.kanpur@uttarpradesh.gov.in",
+        "Ghaziabad": "xen.water.ghaziabad@uttarpradesh.gov.in",
+        "Agra": "xen.water.agra@uttarpradesh.gov.in",
+        "Meerut": "xen.water.meerut@uttarpradesh.gov.in",
+        "Varanasi": "xen.water.varanasi@uttarpradesh.gov.in",
+        "Allahabad": "xen.water.allahabad@uttarpradesh.gov.in",
+        "Bareilly": "xen.water.bareilly@uttarpradesh.gov.in",
+        "Aligarh": "xen.water.aligarh@uttarpradesh.gov.in",
+        "Moradabad": "xen.water.moradabad@uttarpradesh.gov.in",
+        "Gorakhpur": "xen.water.gorakhpur@uttarpradesh.gov.in",
+        "Noida": "xen.water.noida@uttarpradesh.gov.in"
+      },
+      "Uttarakhand": {
+        "Dehradun": "xen.water.dehradun@uttarakhand.gov.in",
+        "Haridwar": "xen.water.haridwar@uttarakhand.gov.in",
+        "Roorkee": "xen.water.roorkee@uttarakhand.gov.in",
+        "Haldwani": "xen.water.haldwani@uttarakhand.gov.in",
+        "Rudrapur": "xen.water.rudrapur@uttarakhand.gov.in",
+        "Kashipur": "xen.water.kashipur@uttarakhand.gov.in"
+      },
+      "West Bengal": {
+        "Kolkata": "xen.water.kolkata@westbengal.gov.in",
+        "Howrah": "xen.water.howrah@westbengal.gov.in",
+        "Durgapur": "xen.water.durgapur@westbengal.gov.in",
+        "Asansol": "xen.water.asansol@westbengal.gov.in",
+        "Siliguri": "xen.water.siliguri@westbengal.gov.in",
+        "Bardhaman": "xen.water.bardhaman@westbengal.gov.in",
+        "Malda": "xen.water.malda@westbengal.gov.in",
+        "Barasat": "xen.water.barasat@westbengal.gov.in"
+      },
+      "Andaman and Nicobar": {
+        "Port Blair": "xen.water.portblair@andamanandnicobar.gov.in",
+        "Rangat": "xen.water.rangat@andamanandnicobar.gov.in"
+      },
+      "Chandigarh": {
+        "Chandigarh": "xen.water.chandigarh@chandigarh.gov.in",
+        "Manimajra": "xen.water.manimajra@chandigarh.gov.in"
+      },
+      "Dadra and Nagar Haveli and Daman and Diu": {
+        "Daman": "xen.water.daman@dadraandnagarhavelianddamananddiu.gov.in",
+        "Diu": "xen.water.diu@dadraandnagarhavelianddamananddiu.gov.in",
+        "Silvassa": "xen.water.silvassa@dadraandnagarhavelianddamananddiu.gov.in"
+      },
+      "Delhi": {
+        "New Delhi": "xen.water.newdelhi@delhi.gov.in",
+        "North Delhi": "xen.water.northdelhi@delhi.gov.in",
+        "South Delhi": "xen.water.southdelhi@delhi.gov.in",
+        "East Delhi": "xen.water.eastdelhi@delhi.gov.in",
+        "West Delhi": "xen.water.westdelhi@delhi.gov.in",
+        "Central Delhi": "xen.water.centraldelhi@delhi.gov.in",
+        "North East Delhi": "xen.water.northeastdelhi@delhi.gov.in",
+        "North West Delhi": "xen.water.northwestdelhi@delhi.gov.in",
+        "South East Delhi": "xen.water.southeastdelhi@delhi.gov.in",
+        "South West Delhi": "xen.water.southwestdelhi@delhi.gov.in",
+        "Shahdara": "xen.water.shahdara@delhi.gov.in",
+        "Dwarka": "xen.water.dwarka@delhi.gov.in"
+      },
+      "Jammu and Kashmir": {
+        "Srinagar": "xen.water.srinagar@jammuandkashmir.gov.in",
+        "Jammu": "xen.water.jammu@jammuandkashmir.gov.in",
+        "Anantnag": "xen.water.anantnag@jammuandkashmir.gov.in",
+        "Baramulla": "xen.water.baramulla@jammuandkashmir.gov.in",
+        "Sopore": "xen.water.sopore@jammuandkashmir.gov.in",
+        "Kathua": "xen.water.kathua@jammuandkashmir.gov.in"
+      },
+      "Ladakh": {
+        "Leh": "xen.water.leh@ladakh.gov.in",
+        "Kargil": "xen.water.kargil@ladakh.gov.in"
+      },
+      "Lakshadweep": {
+        "Kavaratti": "xen.water.kavaratti@lakshadweep.gov.in",
+        "Agatti": "xen.water.agatti@lakshadweep.gov.in"
+      },
+      "Puducherry": {
+        "Puducherry": "xen.water.puducherry@puducherry.gov.in",
+        "Karaikal": "xen.water.karaikal@puducherry.gov.in",
+        "Mahe": "xen.water.mahe@puducherry.gov.in",
+        "Yanam": "xen.water.yanam@puducherry.gov.in"
+      }
+    },
+    "transport": {
+      "Andhra Pradesh": {
+        "Visakhapatnam": "rto.visakhapatnam@andhrapradesh.gov.in",
+        "Vijayawada": "rto.vijayawada@andhrapradesh.gov.in",
+        "Guntur": "rto.guntur@andhrapradesh.gov.in",
+        "Nellore": "rto.nellore@andhrapradesh.gov.in",
+        "Kurnool": "rto.kurnool@andhrapradesh.gov.in",
+        "Tirupati": "rto.tirupati@andhrapradesh.gov.in",
+        "Rajahmundry": "rto.rajahmundry@andhrapradesh.gov.in",
+        "Kakinada": "rto.kakinada@andhrapradesh.gov.in",
+        "Anantapur": "rto.anantapur@andhrapradesh.gov.in",
+        "Chittoor": "rto.chittoor@andhrapradesh.gov.in"
+      },
+      "Arunachal Pradesh": {
+        "Itanagar": "rto.itanagar@arunachalpradesh.gov.in",
+        "Naharlagun": "rto.naharlagun@arunachalpradesh.gov.in",
+        "Pasighat": "rto.pasighat@arunachalpradesh.gov.in",
+        "Tawang": "rto.tawang@arunachalpradesh.gov.in",
+        "Ziro": "rto.ziro@arunachalpradesh.gov.in"
+      },
+      "Assam": {
+        "Guwahati": "rto.guwahati@assam.gov.in",
+        "Dibrugarh": "rto.dibrugarh@assam.gov.in",
+        "Jorhat": "rto.jorhat@assam.gov.in",
+        "Silchar": "rto.silchar@assam.gov.in",
+        "Tinsukia": "rto.tinsukia@assam.gov.in",
+        "Nagaon": "rto.nagaon@assam.gov.in",
+        "Bongaigaon": "rto.bongaigaon@assam.gov.in"
+      },
+      "Bihar": {
+        "Patna": "rto.patna@bihar.gov.in",
+        "Gaya": "rto.gaya@bihar.gov.in",
+        "Muzaffarpur": "rto.muzaffarpur@bihar.gov.in",
+        "Bhagalpur": "rto.bhagalpur@bihar.gov.in",
+        "Purnia": "rto.purnia@bihar.gov.in",
+        "Darbhanga": "rto.darbhanga@bihar.gov.in",
+        "Ara": "rto.ara@bihar.gov.in",
+        "Bihar Sharif": "rto.biharsharif@bihar.gov.in",
+        "Begusarai": "rto.begusarai@bihar.gov.in"
+      },
+      "Chhattisgarh": {
+        "Raipur": "rto.raipur@chhattisgarh.gov.in",
+        "Bhilai": "rto.bhilai@chhattisgarh.gov.in",
+        "Bilaspur": "rto.bilaspur@chhattisgarh.gov.in",
+        "Korba": "rto.korba@chhattisgarh.gov.in",
+        "Raigarh": "rto.raigarh@chhattisgarh.gov.in",
+        "Jagdalpur": "rto.jagdalpur@chhattisgarh.gov.in"
+      },
+      "Goa": {
+        "Panaji": "rto.panaji@goa.gov.in",
+        "Margao": "rto.margao@goa.gov.in",
+        "Vasco da Gama": "rto.vascodagama@goa.gov.in",
+        "Mapusa": "rto.mapusa@goa.gov.in",
+        "Ponda": "rto.ponda@goa.gov.in"
+      },
+      "Gujarat": {
+        "Ahmedabad": "rto.ahmedabad@gujarat.gov.in",
+        "Surat": "rto.surat@gujarat.gov.in",
+        "Vadodara": "rto.vadodara@gujarat.gov.in",
+        "Rajkot": "rto.rajkot@gujarat.gov.in",
+        "Gandhinagar": "rto.gandhinagar@gujarat.gov.in",
+        "Bhavnagar": "rto.bhavnagar@gujarat.gov.in",
+        "Jamnagar": "rto.jamnagar@gujarat.gov.in",
+        "Junagadh": "rto.junagadh@gujarat.gov.in",
+        "Anand": "rto.anand@gujarat.gov.in",
+        "Mehsana": "rto.mehsana@gujarat.gov.in",
+        "Nadiad": "rto.nadiad@gujarat.gov.in",
+        "Morbi": "rto.morbi@gujarat.gov.in"
+      },
+      "Haryana": {
+        "Faridabad": "rto.faridabad@haryana.gov.in",
+        "Gurugram": "rto.gurugram@haryana.gov.in",
+        "Panipat": "rto.panipat@haryana.gov.in",
+        "Ambala": "rto.ambala@haryana.gov.in",
+        "Yamunanagar": "rto.yamunanagar@haryana.gov.in",
+        "Rohtak": "rto.rohtak@haryana.gov.in",
+        "Hisar": "rto.hisar@haryana.gov.in",
+        "Karnal": "rto.karnal@haryana.gov.in",
+        "Sonipat": "rto.sonipat@haryana.gov.in"
+      },
+      "Himachal Pradesh": {
+        "Shimla": "rto.shimla@himachalpradesh.gov.in",
+        "Dharamshala": "rto.dharamshala@himachalpradesh.gov.in",
+        "Solan": "rto.solan@himachalpradesh.gov.in",
+        "Mandi": "rto.mandi@himachalpradesh.gov.in",
+        "Kullu": "rto.kullu@himachalpradesh.gov.in",
+        "Baddi": "rto.baddi@himachalpradesh.gov.in"
+      },
+      "Jharkhand": {
+        "Ranchi": "rto.ranchi@jharkhand.gov.in",
+        "Jamshedpur": "rto.jamshedpur@jharkhand.gov.in",
+        "Dhanbad": "rto.dhanbad@jharkhand.gov.in",
+        "Bokaro": "rto.bokaro@jharkhand.gov.in",
+        "Deoghar": "rto.deoghar@jharkhand.gov.in",
+        "Hazaribagh": "rto.hazaribagh@jharkhand.gov.in",
+        "Giridih": "rto.giridih@jharkhand.gov.in"
+      },
+      "Karnataka": {
+        "Bengaluru": "rto.bengaluru@karnataka.gov.in",
+        "Mysuru": "rto.mysuru@karnataka.gov.in",
+        "Hubli-Dharwad": "rto.hublidharwad@karnataka.gov.in",
+        "Mangaluru": "rto.mangaluru@karnataka.gov.in",
+        "Belagavi": "rto.belagavi@karnataka.gov.in",
+        "Kalaburagi": "rto.kalaburagi@karnataka.gov.in",
+        "Ballari": "rto.ballari@karnataka.gov.in",
+        "Vijayapura": "rto.vijayapura@karnataka.gov.in",
+        "Shivamogga": "rto.shivamogga@karnataka.gov.in",
+        "Tumakuru": "rto.tumakuru@karnataka.gov.in"
+      },
+      "Kerala": {
+        "Thiruvananthapuram": "rto.thiruvananthapuram@kerala.gov.in",
+        "Kochi": "rto.kochi@kerala.gov.in",
+        "Kozhikode": "rto.kozhikode@kerala.gov.in",
+        "Thrissur": "rto.thrissur@kerala.gov.in",
+        "Kollam": "rto.kollam@kerala.gov.in",
+        "Palakkad": "rto.palakkad@kerala.gov.in",
+        "Alappuzha": "rto.alappuzha@kerala.gov.in",
+        "Kannur": "rto.kannur@kerala.gov.in",
+        "Kottayam": "rto.kottayam@kerala.gov.in"
+      },
+      "Madhya Pradesh": {
+        "Indore": "rto.indore@madhyapradesh.gov.in",
+        "Bhopal": "rto.bhopal@madhyapradesh.gov.in",
+        "Jabalpur": "rto.jabalpur@madhyapradesh.gov.in",
+        "Gwalior": "rto.gwalior@madhyapradesh.gov.in",
+        "Ujjain": "rto.ujjain@madhyapradesh.gov.in",
+        "Sagar": "rto.sagar@madhyapradesh.gov.in",
+        "Rewa": "rto.rewa@madhyapradesh.gov.in",
+        "Satna": "rto.satna@madhyapradesh.gov.in",
+        "Dewas": "rto.dewas@madhyapradesh.gov.in"
+      },
+      "Maharashtra": {
+        "Mumbai": "rto.mumbai@maharashtra.gov.in",
+        "Pune": "rto.pune@maharashtra.gov.in",
+        "Nagpur": "rto.nagpur@maharashtra.gov.in",
+        "Nashik": "rto.nashik@maharashtra.gov.in",
+        "Thane": "rto.thane@maharashtra.gov.in",
+        "Aurangabad": "rto.aurangabad@maharashtra.gov.in",
+        "Solapur": "rto.solapur@maharashtra.gov.in",
+        "Kolhapur": "rto.kolhapur@maharashtra.gov.in",
+        "Amravati": "rto.amravati@maharashtra.gov.in",
+        "Navi Mumbai": "rto.navimumbai@maharashtra.gov.in",
+        "Pimpri-Chinchwad": "rto.pimprichinchwad@maharashtra.gov.in"
+      },
+      "Manipur": {
+        "Imphal": "rto.imphal@manipur.gov.in",
+        "Churachandpur": "rto.churachandpur@manipur.gov.in",
+        "Thoubal": "rto.thoubal@manipur.gov.in",
+        "Bishnupur": "rto.bishnupur@manipur.gov.in"
+      },
+      "Meghalaya": {
+        "Shillong": "rto.shillong@meghalaya.gov.in",
+        "Tura": "rto.tura@meghalaya.gov.in",
+        "Jowai": "rto.jowai@meghalaya.gov.in"
+      },
+      "Mizoram": {
+        "Aizawl": "rto.aizawl@mizoram.gov.in",
+        "Lunglei": "rto.lunglei@mizoram.gov.in",
+        "Saiha": "rto.saiha@mizoram.gov.in"
+      },
+      "Nagaland": {
+        "Kohima": "rto.kohima@nagaland.gov.in",
+        "Dimapur": "rto.dimapur@nagaland.gov.in",
+        "Mokokchung": "rto.mokokchung@nagaland.gov.in"
+      },
+      "Odisha": {
+        "Bhubaneswar": "rto.bhubaneswar@odisha.gov.in",
+        "Cuttack": "rto.cuttack@odisha.gov.in",
+        "Rourkela": "rto.rourkela@odisha.gov.in",
+        "Berhampur": "rto.berhampur@odisha.gov.in",
+        "Sambalpur": "rto.sambalpur@odisha.gov.in",
+        "Puri": "rto.puri@odisha.gov.in",
+        "Balasore": "rto.balasore@odisha.gov.in"
+      },
+      "Punjab": {
+        "Ludhiana": "rto.ludhiana@punjab.gov.in",
+        "Amritsar": "rto.amritsar@punjab.gov.in",
+        "Jalandhar": "rto.jalandhar@punjab.gov.in",
+        "Patiala": "rto.patiala@punjab.gov.in",
+        "Bathinda": "rto.bathinda@punjab.gov.in",
+        "Mohali": "rto.mohali@punjab.gov.in",
+        "Pathankot": "rto.pathankot@punjab.gov.in"
+      },
+      "Rajasthan": {
+        "Jaipur": "rto.jaipur@rajasthan.gov.in",
+        "Jodhpur": "rto.jodhpur@rajasthan.gov.in",
+        "Kota": "rto.kota@rajasthan.gov.in",
+        "Ajmer": "rto.ajmer@rajasthan.gov.in",
+        "Bikaner": "rto.bikaner@rajasthan.gov.in",
+        "Udaipur": "rto.udaipur@rajasthan.gov.in",
+        "Bhilwara": "rto.bhilwara@rajasthan.gov.in",
+        "Alwar": "rto.alwar@rajasthan.gov.in",
+        "Sikar": "rto.sikar@rajasthan.gov.in"
+      },
+      "Sikkim": {
+        "Gangtok": "rto.gangtok@sikkim.gov.in",
+        "Namchi": "rto.namchi@sikkim.gov.in",
+        "Mangan": "rto.mangan@sikkim.gov.in"
+      },
+      "Tamil Nadu": {
+        "Chennai": "rto.chennai@tamilnadu.gov.in",
+        "Coimbatore": "rto.coimbatore@tamilnadu.gov.in",
+        "Madurai": "rto.madurai@tamilnadu.gov.in",
+        "Tiruchirappalli": "rto.tiruchirappalli@tamilnadu.gov.in",
+        "Salem": "rto.salem@tamilnadu.gov.in",
+        "Tirunelveli": "rto.tirunelveli@tamilnadu.gov.in",
+        "Erode": "rto.erode@tamilnadu.gov.in",
+        "Vellore": "rto.vellore@tamilnadu.gov.in",
+        "Thanjavur": "rto.thanjavur@tamilnadu.gov.in",
+        "Tiruppur": "rto.tiruppur@tamilnadu.gov.in"
+      },
+      "Telangana": {
+        "Hyderabad": "rto.hyderabad@telangana.gov.in",
+        "Warangal": "rto.warangal@telangana.gov.in",
+        "Nizamabad": "rto.nizamabad@telangana.gov.in",
+        "Khammam": "rto.khammam@telangana.gov.in",
+        "Karimnagar": "rto.karimnagar@telangana.gov.in",
+        "Ramagundam": "rto.ramagundam@telangana.gov.in"
+      },
+      "Tripura": {
+        "Agartala": "rto.agartala@tripura.gov.in",
+        "Dharmanagar": "rto.dharmanagar@tripura.gov.in",
+        "Udaipur": "rto.udaipur@tripura.gov.in"
+      },
+      "Uttar Pradesh": {
+        "Lucknow": "rto.lucknow@uttarpradesh.gov.in",
+        "Kanpur": "rto.kanpur@uttarpradesh.gov.in",
+        "Ghaziabad": "rto.ghaziabad@uttarpradesh.gov.in",
+        "Agra": "rto.agra@uttarpradesh.gov.in",
+        "Meerut": "rto.meerut@uttarpradesh.gov.in",
+        "Varanasi": "rto.varanasi@uttarpradesh.gov.in",
+        "Allahabad": "rto.allahabad@uttarpradesh.gov.in",
+        "Bareilly": "rto.bareilly@uttarpradesh.gov.in",
+        "Aligarh": "rto.aligarh@uttarpradesh.gov.in",
+        "Moradabad": "rto.moradabad@uttarpradesh.gov.in",
+        "Gorakhpur": "rto.gorakhpur@uttarpradesh.gov.in",
+        "Noida": "rto.noida@uttarpradesh.gov.in"
+      },
+      "Uttarakhand": {
+        "Dehradun": "rto.dehradun@uttarakhand.gov.in",
+        "Haridwar": "rto.haridwar@uttarakhand.gov.in",
+        "Roorkee": "rto.roorkee@uttarakhand.gov.in",
+        "Haldwani": "rto.haldwani@uttarakhand.gov.in",
+        "Rudrapur": "rto.rudrapur@uttarakhand.gov.in",
+        "Kashipur": "rto.kashipur@uttarakhand.gov.in"
+      },
+      "West Bengal": {
+        "Kolkata": "rto.kolkata@westbengal.gov.in",
+        "Howrah": "rto.howrah@westbengal.gov.in",
+        "Durgapur": "rto.durgapur@westbengal.gov.in",
+        "Asansol": "rto.asansol@westbengal.gov.in",
+        "Siliguri": "rto.siliguri@westbengal.gov.in",
+        "Bardhaman": "rto.bardhaman@westbengal.gov.in",
+        "Malda": "rto.malda@westbengal.gov.in",
+        "Barasat": "rto.barasat@westbengal.gov.in"
+      },
+      "Andaman and Nicobar": {
+        "Port Blair": "rto.portblair@andamanandnicobar.gov.in",
+        "Rangat": "rto.rangat@andamanandnicobar.gov.in"
+      },
+      "Chandigarh": {
+        "Chandigarh": "rto.chandigarh@chandigarh.gov.in",
+        "Manimajra": "rto.manimajra@chandigarh.gov.in"
+      },
+      "Dadra and Nagar Haveli and Daman and Diu": {
+        "Daman": "rto.daman@dadraandnagarhavelianddamananddiu.gov.in",
+        "Diu": "rto.diu@dadraandnagarhavelianddamananddiu.gov.in",
+        "Silvassa": "rto.silvassa@dadraandnagarhavelianddamananddiu.gov.in"
+      },
+      "Delhi": {
+        "New Delhi": "rto.newdelhi@delhi.gov.in",
+        "North Delhi": "rto.northdelhi@delhi.gov.in",
+        "South Delhi": "rto.southdelhi@delhi.gov.in",
+        "East Delhi": "rto.eastdelhi@delhi.gov.in",
+        "West Delhi": "rto.westdelhi@delhi.gov.in",
+        "Central Delhi": "rto.centraldelhi@delhi.gov.in",
+        "North East Delhi": "rto.northeastdelhi@delhi.gov.in",
+        "North West Delhi": "rto.northwestdelhi@delhi.gov.in",
+        "South East Delhi": "rto.southeastdelhi@delhi.gov.in",
+        "South West Delhi": "rto.southwestdelhi@delhi.gov.in",
+        "Shahdara": "rto.shahdara@delhi.gov.in",
+        "Dwarka": "rto.dwarka@delhi.gov.in"
+      },
+      "Jammu and Kashmir": {
+        "Srinagar": "rto.srinagar@jammuandkashmir.gov.in",
+        "Jammu": "rto.jammu@jammuandkashmir.gov.in",
+        "Anantnag": "rto.anantnag@jammuandkashmir.gov.in",
+        "Baramulla": "rto.baramulla@jammuandkashmir.gov.in",
+        "Sopore": "rto.sopore@jammuandkashmir.gov.in",
+        "Kathua": "rto.kathua@jammuandkashmir.gov.in"
+      },
+      "Ladakh": {
+        "Leh": "rto.leh@ladakh.gov.in",
+        "Kargil": "rto.kargil@ladakh.gov.in"
+      },
+      "Lakshadweep": {
+        "Kavaratti": "rto.kavaratti@lakshadweep.gov.in",
+        "Agatti": "rto.agatti@lakshadweep.gov.in"
+      },
+      "Puducherry": {
+        "Puducherry": "rto.puducherry@puducherry.gov.in",
+        "Karaikal": "rto.karaikal@puducherry.gov.in",
+        "Mahe": "rto.mahe@puducherry.gov.in",
+        "Yanam": "rto.yanam@puducherry.gov.in"
+      }
+    },
+    "food_civil_supplies": {
+      "Andhra Pradesh": {
+        "Visakhapatnam": "dso.food.visakhapatnam@andhrapradesh.gov.in",
+        "Vijayawada": "dso.food.vijayawada@andhrapradesh.gov.in",
+        "Guntur": "dso.food.guntur@andhrapradesh.gov.in",
+        "Nellore": "dso.food.nellore@andhrapradesh.gov.in",
+        "Kurnool": "dso.food.kurnool@andhrapradesh.gov.in",
+        "Tirupati": "dso.food.tirupati@andhrapradesh.gov.in",
+        "Rajahmundry": "dso.food.rajahmundry@andhrapradesh.gov.in",
+        "Kakinada": "dso.food.kakinada@andhrapradesh.gov.in",
+        "Anantapur": "dso.food.anantapur@andhrapradesh.gov.in",
+        "Chittoor": "dso.food.chittoor@andhrapradesh.gov.in"
+      },
+      "Arunachal Pradesh": {
+        "Itanagar": "dso.food.itanagar@arunachalpradesh.gov.in",
+        "Naharlagun": "dso.food.naharlagun@arunachalpradesh.gov.in",
+        "Pasighat": "dso.food.pasighat@arunachalpradesh.gov.in",
+        "Tawang": "dso.food.tawang@arunachalpradesh.gov.in",
+        "Ziro": "dso.food.ziro@arunachalpradesh.gov.in"
+      },
+      "Assam": {
+        "Guwahati": "dso.food.guwahati@assam.gov.in",
+        "Dibrugarh": "dso.food.dibrugarh@assam.gov.in",
+        "Jorhat": "dso.food.jorhat@assam.gov.in",
+        "Silchar": "dso.food.silchar@assam.gov.in",
+        "Tinsukia": "dso.food.tinsukia@assam.gov.in",
+        "Nagaon": "dso.food.nagaon@assam.gov.in",
+        "Bongaigaon": "dso.food.bongaigaon@assam.gov.in"
+      },
+      "Bihar": {
+        "Patna": "dso.food.patna@bihar.gov.in",
+        "Gaya": "dso.food.gaya@bihar.gov.in",
+        "Muzaffarpur": "dso.food.muzaffarpur@bihar.gov.in",
+        "Bhagalpur": "dso.food.bhagalpur@bihar.gov.in",
+        "Purnia": "dso.food.purnia@bihar.gov.in",
+        "Darbhanga": "dso.food.darbhanga@bihar.gov.in",
+        "Ara": "dso.food.ara@bihar.gov.in",
+        "Bihar Sharif": "dso.food.biharsharif@bihar.gov.in",
+        "Begusarai": "dso.food.begusarai@bihar.gov.in"
+      },
+      "Chhattisgarh": {
+        "Raipur": "dso.food.raipur@chhattisgarh.gov.in",
+        "Bhilai": "dso.food.bhilai@chhattisgarh.gov.in",
+        "Bilaspur": "dso.food.bilaspur@chhattisgarh.gov.in",
+        "Korba": "dso.food.korba@chhattisgarh.gov.in",
+        "Raigarh": "dso.food.raigarh@chhattisgarh.gov.in",
+        "Jagdalpur": "dso.food.jagdalpur@chhattisgarh.gov.in"
+      },
+      "Goa": {
+        "Panaji": "dso.food.panaji@goa.gov.in",
+        "Margao": "dso.food.margao@goa.gov.in",
+        "Vasco da Gama": "dso.food.vascodagama@goa.gov.in",
+        "Mapusa": "dso.food.mapusa@goa.gov.in",
+        "Ponda": "dso.food.ponda@goa.gov.in"
+      },
+      "Gujarat": {
+        "Ahmedabad": "dso.food.ahmedabad@gujarat.gov.in",
+        "Surat": "dso.food.surat@gujarat.gov.in",
+        "Vadodara": "dso.food.vadodara@gujarat.gov.in",
+        "Rajkot": "dso.food.rajkot@gujarat.gov.in",
+        "Gandhinagar": "dso.food.gandhinagar@gujarat.gov.in",
+        "Bhavnagar": "dso.food.bhavnagar@gujarat.gov.in",
+        "Jamnagar": "dso.food.jamnagar@gujarat.gov.in",
+        "Junagadh": "dso.food.junagadh@gujarat.gov.in",
+        "Anand": "dso.food.anand@gujarat.gov.in",
+        "Mehsana": "dso.food.mehsana@gujarat.gov.in",
+        "Nadiad": "dso.food.nadiad@gujarat.gov.in",
+        "Morbi": "dso.food.morbi@gujarat.gov.in"
+      },
+      "Haryana": {
+        "Faridabad": "dso.food.faridabad@haryana.gov.in",
+        "Gurugram": "dso.food.gurugram@haryana.gov.in",
+        "Panipat": "dso.food.panipat@haryana.gov.in",
+        "Ambala": "dso.food.ambala@haryana.gov.in",
+        "Yamunanagar": "dso.food.yamunanagar@haryana.gov.in",
+        "Rohtak": "dso.food.rohtak@haryana.gov.in",
+        "Hisar": "dso.food.hisar@haryana.gov.in",
+        "Karnal": "dso.food.karnal@haryana.gov.in",
+        "Sonipat": "dso.food.sonipat@haryana.gov.in"
+      },
+      "Himachal Pradesh": {
+        "Shimla": "dso.food.shimla@himachalpradesh.gov.in",
+        "Dharamshala": "dso.food.dharamshala@himachalpradesh.gov.in",
+        "Solan": "dso.food.solan@himachalpradesh.gov.in",
+        "Mandi": "dso.food.mandi@himachalpradesh.gov.in",
+        "Kullu": "dso.food.kullu@himachalpradesh.gov.in",
+        "Baddi": "dso.food.baddi@himachalpradesh.gov.in"
+      },
+      "Jharkhand": {
+        "Ranchi": "dso.food.ranchi@jharkhand.gov.in",
+        "Jamshedpur": "dso.food.jamshedpur@jharkhand.gov.in",
+        "Dhanbad": "dso.food.dhanbad@jharkhand.gov.in",
+        "Bokaro": "dso.food.bokaro@jharkhand.gov.in",
+        "Deoghar": "dso.food.deoghar@jharkhand.gov.in",
+        "Hazaribagh": "dso.food.hazaribagh@jharkhand.gov.in",
+        "Giridih": "dso.food.giridih@jharkhand.gov.in"
+      },
+      "Karnataka": {
+        "Bengaluru": "dso.food.bengaluru@karnataka.gov.in",
+        "Mysuru": "dso.food.mysuru@karnataka.gov.in",
+        "Hubli-Dharwad": "dso.food.hublidharwad@karnataka.gov.in",
+        "Mangaluru": "dso.food.mangaluru@karnataka.gov.in",
+        "Belagavi": "dso.food.belagavi@karnataka.gov.in",
+        "Kalaburagi": "dso.food.kalaburagi@karnataka.gov.in",
+        "Ballari": "dso.food.ballari@karnataka.gov.in",
+        "Vijayapura": "dso.food.vijayapura@karnataka.gov.in",
+        "Shivamogga": "dso.food.shivamogga@karnataka.gov.in",
+        "Tumakuru": "dso.food.tumakuru@karnataka.gov.in"
+      },
+      "Kerala": {
+        "Thiruvananthapuram": "dso.food.thiruvananthapuram@kerala.gov.in",
+        "Kochi": "dso.food.kochi@kerala.gov.in",
+        "Kozhikode": "dso.food.kozhikode@kerala.gov.in",
+        "Thrissur": "dso.food.thrissur@kerala.gov.in",
+        "Kollam": "dso.food.kollam@kerala.gov.in",
+        "Palakkad": "dso.food.palakkad@kerala.gov.in",
+        "Alappuzha": "dso.food.alappuzha@kerala.gov.in",
+        "Kannur": "dso.food.kannur@kerala.gov.in",
+        "Kottayam": "dso.food.kottayam@kerala.gov.in"
+      },
+      "Madhya Pradesh": {
+        "Indore": "dso.food.indore@madhyapradesh.gov.in",
+        "Bhopal": "dso.food.bhopal@madhyapradesh.gov.in",
+        "Jabalpur": "dso.food.jabalpur@madhyapradesh.gov.in",
+        "Gwalior": "dso.food.gwalior@madhyapradesh.gov.in",
+        "Ujjain": "dso.food.ujjain@madhyapradesh.gov.in",
+        "Sagar": "dso.food.sagar@madhyapradesh.gov.in",
+        "Rewa": "dso.food.rewa@madhyapradesh.gov.in",
+        "Satna": "dso.food.satna@madhyapradesh.gov.in",
+        "Dewas": "dso.food.dewas@madhyapradesh.gov.in"
+      },
+      "Maharashtra": {
+        "Mumbai": "dso.food.mumbai@maharashtra.gov.in",
+        "Pune": "dso.food.pune@maharashtra.gov.in",
+        "Nagpur": "dso.food.nagpur@maharashtra.gov.in",
+        "Nashik": "dso.food.nashik@maharashtra.gov.in",
+        "Thane": "dso.food.thane@maharashtra.gov.in",
+        "Aurangabad": "dso.food.aurangabad@maharashtra.gov.in",
+        "Solapur": "dso.food.solapur@maharashtra.gov.in",
+        "Kolhapur": "dso.food.kolhapur@maharashtra.gov.in",
+        "Amravati": "dso.food.amravati@maharashtra.gov.in",
+        "Navi Mumbai": "dso.food.navimumbai@maharashtra.gov.in",
+        "Pimpri-Chinchwad": "dso.food.pimprichinchwad@maharashtra.gov.in"
+      },
+      "Manipur": {
+        "Imphal": "dso.food.imphal@manipur.gov.in",
+        "Churachandpur": "dso.food.churachandpur@manipur.gov.in",
+        "Thoubal": "dso.food.thoubal@manipur.gov.in",
+        "Bishnupur": "dso.food.bishnupur@manipur.gov.in"
+      },
+      "Meghalaya": {
+        "Shillong": "dso.food.shillong@meghalaya.gov.in",
+        "Tura": "dso.food.tura@meghalaya.gov.in",
+        "Jowai": "dso.food.jowai@meghalaya.gov.in"
+      },
+      "Mizoram": {
+        "Aizawl": "dso.food.aizawl@mizoram.gov.in",
+        "Lunglei": "dso.food.lunglei@mizoram.gov.in",
+        "Saiha": "dso.food.saiha@mizoram.gov.in"
+      },
+      "Nagaland": {
+        "Kohima": "dso.food.kohima@nagaland.gov.in",
+        "Dimapur": "dso.food.dimapur@nagaland.gov.in",
+        "Mokokchung": "dso.food.mokokchung@nagaland.gov.in"
+      },
+      "Odisha": {
+        "Bhubaneswar": "dso.food.bhubaneswar@odisha.gov.in",
+        "Cuttack": "dso.food.cuttack@odisha.gov.in",
+        "Rourkela": "dso.food.rourkela@odisha.gov.in",
+        "Berhampur": "dso.food.berhampur@odisha.gov.in",
+        "Sambalpur": "dso.food.sambalpur@odisha.gov.in",
+        "Puri": "dso.food.puri@odisha.gov.in",
+        "Balasore": "dso.food.balasore@odisha.gov.in"
+      },
+      "Punjab": {
+        "Ludhiana": "dso.food.ludhiana@punjab.gov.in",
+        "Amritsar": "dso.food.amritsar@punjab.gov.in",
+        "Jalandhar": "dso.food.jalandhar@punjab.gov.in",
+        "Patiala": "dso.food.patiala@punjab.gov.in",
+        "Bathinda": "dso.food.bathinda@punjab.gov.in",
+        "Mohali": "dso.food.mohali@punjab.gov.in",
+        "Pathankot": "dso.food.pathankot@punjab.gov.in"
+      },
+      "Rajasthan": {
+        "Jaipur": "dso.food.jaipur@rajasthan.gov.in",
+        "Jodhpur": "dso.food.jodhpur@rajasthan.gov.in",
+        "Kota": "dso.food.kota@rajasthan.gov.in",
+        "Ajmer": "dso.food.ajmer@rajasthan.gov.in",
+        "Bikaner": "dso.food.bikaner@rajasthan.gov.in",
+        "Udaipur": "dso.food.udaipur@rajasthan.gov.in",
+        "Bhilwara": "dso.food.bhilwara@rajasthan.gov.in",
+        "Alwar": "dso.food.alwar@rajasthan.gov.in",
+        "Sikar": "dso.food.sikar@rajasthan.gov.in"
+      },
+      "Sikkim": {
+        "Gangtok": "dso.food.gangtok@sikkim.gov.in",
+        "Namchi": "dso.food.namchi@sikkim.gov.in",
+        "Mangan": "dso.food.mangan@sikkim.gov.in"
+      },
+      "Tamil Nadu": {
+        "Chennai": "dso.food.chennai@tamilnadu.gov.in",
+        "Coimbatore": "dso.food.coimbatore@tamilnadu.gov.in",
+        "Madurai": "dso.food.madurai@tamilnadu.gov.in",
+        "Tiruchirappalli": "dso.food.tiruchirappalli@tamilnadu.gov.in",
+        "Salem": "dso.food.salem@tamilnadu.gov.in",
+        "Tirunelveli": "dso.food.tirunelveli@tamilnadu.gov.in",
+        "Erode": "dso.food.erode@tamilnadu.gov.in",
+        "Vellore": "dso.food.vellore@tamilnadu.gov.in",
+        "Thanjavur": "dso.food.thanjavur@tamilnadu.gov.in",
+        "Tiruppur": "dso.food.tiruppur@tamilnadu.gov.in"
+      },
+      "Telangana": {
+        "Hyderabad": "dso.food.hyderabad@telangana.gov.in",
+        "Warangal": "dso.food.warangal@telangana.gov.in",
+        "Nizamabad": "dso.food.nizamabad@telangana.gov.in",
+        "Khammam": "dso.food.khammam@telangana.gov.in",
+        "Karimnagar": "dso.food.karimnagar@telangana.gov.in",
+        "Ramagundam": "dso.food.ramagundam@telangana.gov.in"
+      },
+      "Tripura": {
+        "Agartala": "dso.food.agartala@tripura.gov.in",
+        "Dharmanagar": "dso.food.dharmanagar@tripura.gov.in",
+        "Udaipur": "dso.food.udaipur@tripura.gov.in"
+      },
+      "Uttar Pradesh": {
+        "Lucknow": "dso.food.lucknow@uttarpradesh.gov.in",
+        "Kanpur": "dso.food.kanpur@uttarpradesh.gov.in",
+        "Ghaziabad": "dso.food.ghaziabad@uttarpradesh.gov.in",
+        "Agra": "dso.food.agra@uttarpradesh.gov.in",
+        "Meerut": "dso.food.meerut@uttarpradesh.gov.in",
+        "Varanasi": "dso.food.varanasi@uttarpradesh.gov.in",
+        "Allahabad": "dso.food.allahabad@uttarpradesh.gov.in",
+        "Bareilly": "dso.food.bareilly@uttarpradesh.gov.in",
+        "Aligarh": "dso.food.aligarh@uttarpradesh.gov.in",
+        "Moradabad": "dso.food.moradabad@uttarpradesh.gov.in",
+        "Gorakhpur": "dso.food.gorakhpur@uttarpradesh.gov.in",
+        "Noida": "dso.food.noida@uttarpradesh.gov.in"
+      },
+      "Uttarakhand": {
+        "Dehradun": "dso.food.dehradun@uttarakhand.gov.in",
+        "Haridwar": "dso.food.haridwar@uttarakhand.gov.in",
+        "Roorkee": "dso.food.roorkee@uttarakhand.gov.in",
+        "Haldwani": "dso.food.haldwani@uttarakhand.gov.in",
+        "Rudrapur": "dso.food.rudrapur@uttarakhand.gov.in",
+        "Kashipur": "dso.food.kashipur@uttarakhand.gov.in"
+      },
+      "West Bengal": {
+        "Kolkata": "dso.food.kolkata@westbengal.gov.in",
+        "Howrah": "dso.food.howrah@westbengal.gov.in",
+        "Durgapur": "dso.food.durgapur@westbengal.gov.in",
+        "Asansol": "dso.food.asansol@westbengal.gov.in",
+        "Siliguri": "dso.food.siliguri@westbengal.gov.in",
+        "Bardhaman": "dso.food.bardhaman@westbengal.gov.in",
+        "Malda": "dso.food.malda@westbengal.gov.in",
+        "Barasat": "dso.food.barasat@westbengal.gov.in"
+      },
+      "Andaman and Nicobar": {
+        "Port Blair": "dso.food.portblair@andamanandnicobar.gov.in",
+        "Rangat": "dso.food.rangat@andamanandnicobar.gov.in"
+      },
+      "Chandigarh": {
+        "Chandigarh": "dso.food.chandigarh@chandigarh.gov.in",
+        "Manimajra": "dso.food.manimajra@chandigarh.gov.in"
+      },
+      "Dadra and Nagar Haveli and Daman and Diu": {
+        "Daman": "dso.food.daman@dadraandnagarhavelianddamananddiu.gov.in",
+        "Diu": "dso.food.diu@dadraandnagarhavelianddamananddiu.gov.in",
+        "Silvassa": "dso.food.silvassa@dadraandnagarhavelianddamananddiu.gov.in"
+      },
+      "Delhi": {
+        "New Delhi": "dso.food.newdelhi@delhi.gov.in",
+        "North Delhi": "dso.food.northdelhi@delhi.gov.in",
+        "South Delhi": "dso.food.southdelhi@delhi.gov.in",
+        "East Delhi": "dso.food.eastdelhi@delhi.gov.in",
+        "West Delhi": "dso.food.westdelhi@delhi.gov.in",
+        "Central Delhi": "dso.food.centraldelhi@delhi.gov.in",
+        "North East Delhi": "dso.food.northeastdelhi@delhi.gov.in",
+        "North West Delhi": "dso.food.northwestdelhi@delhi.gov.in",
+        "South East Delhi": "dso.food.southeastdelhi@delhi.gov.in",
+        "South West Delhi": "dso.food.southwestdelhi@delhi.gov.in",
+        "Shahdara": "dso.food.shahdara@delhi.gov.in",
+        "Dwarka": "dso.food.dwarka@delhi.gov.in"
+      },
+      "Jammu and Kashmir": {
+        "Srinagar": "dso.food.srinagar@jammuandkashmir.gov.in",
+        "Jammu": "dso.food.jammu@jammuandkashmir.gov.in",
+        "Anantnag": "dso.food.anantnag@jammuandkashmir.gov.in",
+        "Baramulla": "dso.food.baramulla@jammuandkashmir.gov.in",
+        "Sopore": "dso.food.sopore@jammuandkashmir.gov.in",
+        "Kathua": "dso.food.kathua@jammuandkashmir.gov.in"
+      },
+      "Ladakh": {
+        "Leh": "dso.food.leh@ladakh.gov.in",
+        "Kargil": "dso.food.kargil@ladakh.gov.in"
+      },
+      "Lakshadweep": {
+        "Kavaratti": "dso.food.kavaratti@lakshadweep.gov.in",
+        "Agatti": "dso.food.agatti@lakshadweep.gov.in"
+      },
+      "Puducherry": {
+        "Puducherry": "dso.food.puducherry@puducherry.gov.in",
+        "Karaikal": "dso.food.karaikal@puducherry.gov.in",
+        "Mahe": "dso.food.mahe@puducherry.gov.in",
+        "Yanam": "dso.food.yanam@puducherry.gov.in"
+      }
+    },
+    "women_child": {
+      "Andhra Pradesh": {
+        "Visakhapatnam": "dpo.wcd.visakhapatnam@andhrapradesh.gov.in",
+        "Vijayawada": "dpo.wcd.vijayawada@andhrapradesh.gov.in",
+        "Guntur": "dpo.wcd.guntur@andhrapradesh.gov.in",
+        "Nellore": "dpo.wcd.nellore@andhrapradesh.gov.in",
+        "Kurnool": "dpo.wcd.kurnool@andhrapradesh.gov.in",
+        "Tirupati": "dpo.wcd.tirupati@andhrapradesh.gov.in",
+        "Rajahmundry": "dpo.wcd.rajahmundry@andhrapradesh.gov.in",
+        "Kakinada": "dpo.wcd.kakinada@andhrapradesh.gov.in",
+        "Anantapur": "dpo.wcd.anantapur@andhrapradesh.gov.in",
+        "Chittoor": "dpo.wcd.chittoor@andhrapradesh.gov.in"
+      },
+      "Arunachal Pradesh": {
+        "Itanagar": "dpo.wcd.itanagar@arunachalpradesh.gov.in",
+        "Naharlagun": "dpo.wcd.naharlagun@arunachalpradesh.gov.in",
+        "Pasighat": "dpo.wcd.pasighat@arunachalpradesh.gov.in",
+        "Tawang": "dpo.wcd.tawang@arunachalpradesh.gov.in",
+        "Ziro": "dpo.wcd.ziro@arunachalpradesh.gov.in"
+      },
+      "Assam": {
+        "Guwahati": "dpo.wcd.guwahati@assam.gov.in",
+        "Dibrugarh": "dpo.wcd.dibrugarh@assam.gov.in",
+        "Jorhat": "dpo.wcd.jorhat@assam.gov.in",
+        "Silchar": "dpo.wcd.silchar@assam.gov.in",
+        "Tinsukia": "dpo.wcd.tinsukia@assam.gov.in",
+        "Nagaon": "dpo.wcd.nagaon@assam.gov.in",
+        "Bongaigaon": "dpo.wcd.bongaigaon@assam.gov.in"
+      },
+      "Bihar": {
+        "Patna": "dpo.wcd.patna@bihar.gov.in",
+        "Gaya": "dpo.wcd.gaya@bihar.gov.in",
+        "Muzaffarpur": "dpo.wcd.muzaffarpur@bihar.gov.in",
+        "Bhagalpur": "dpo.wcd.bhagalpur@bihar.gov.in",
+        "Purnia": "dpo.wcd.purnia@bihar.gov.in",
+        "Darbhanga": "dpo.wcd.darbhanga@bihar.gov.in",
+        "Ara": "dpo.wcd.ara@bihar.gov.in",
+        "Bihar Sharif": "dpo.wcd.biharsharif@bihar.gov.in",
+        "Begusarai": "dpo.wcd.begusarai@bihar.gov.in"
+      },
+      "Chhattisgarh": {
+        "Raipur": "dpo.wcd.raipur@chhattisgarh.gov.in",
+        "Bhilai": "dpo.wcd.bhilai@chhattisgarh.gov.in",
+        "Bilaspur": "dpo.wcd.bilaspur@chhattisgarh.gov.in",
+        "Korba": "dpo.wcd.korba@chhattisgarh.gov.in",
+        "Raigarh": "dpo.wcd.raigarh@chhattisgarh.gov.in",
+        "Jagdalpur": "dpo.wcd.jagdalpur@chhattisgarh.gov.in"
+      },
+      "Goa": {
+        "Panaji": "dpo.wcd.panaji@goa.gov.in",
+        "Margao": "dpo.wcd.margao@goa.gov.in",
+        "Vasco da Gama": "dpo.wcd.vascodagama@goa.gov.in",
+        "Mapusa": "dpo.wcd.mapusa@goa.gov.in",
+        "Ponda": "dpo.wcd.ponda@goa.gov.in"
+      },
+      "Gujarat": {
+        "Ahmedabad": "dpo.wcd.ahmedabad@gujarat.gov.in",
+        "Surat": "dpo.wcd.surat@gujarat.gov.in",
+        "Vadodara": "dpo.wcd.vadodara@gujarat.gov.in",
+        "Rajkot": "dpo.wcd.rajkot@gujarat.gov.in",
+        "Gandhinagar": "dpo.wcd.gandhinagar@gujarat.gov.in",
+        "Bhavnagar": "dpo.wcd.bhavnagar@gujarat.gov.in",
+        "Jamnagar": "dpo.wcd.jamnagar@gujarat.gov.in",
+        "Junagadh": "dpo.wcd.junagadh@gujarat.gov.in",
+        "Anand": "dpo.wcd.anand@gujarat.gov.in",
+        "Mehsana": "dpo.wcd.mehsana@gujarat.gov.in",
+        "Nadiad": "dpo.wcd.nadiad@gujarat.gov.in",
+        "Morbi": "dpo.wcd.morbi@gujarat.gov.in"
+      },
+      "Haryana": {
+        "Faridabad": "dpo.wcd.faridabad@haryana.gov.in",
+        "Gurugram": "dpo.wcd.gurugram@haryana.gov.in",
+        "Panipat": "dpo.wcd.panipat@haryana.gov.in",
+        "Ambala": "dpo.wcd.ambala@haryana.gov.in",
+        "Yamunanagar": "dpo.wcd.yamunanagar@haryana.gov.in",
+        "Rohtak": "dpo.wcd.rohtak@haryana.gov.in",
+        "Hisar": "dpo.wcd.hisar@haryana.gov.in",
+        "Karnal": "dpo.wcd.karnal@haryana.gov.in",
+        "Sonipat": "dpo.wcd.sonipat@haryana.gov.in"
+      },
+      "Himachal Pradesh": {
+        "Shimla": "dpo.wcd.shimla@himachalpradesh.gov.in",
+        "Dharamshala": "dpo.wcd.dharamshala@himachalpradesh.gov.in",
+        "Solan": "dpo.wcd.solan@himachalpradesh.gov.in",
+        "Mandi": "dpo.wcd.mandi@himachalpradesh.gov.in",
+        "Kullu": "dpo.wcd.kullu@himachalpradesh.gov.in",
+        "Baddi": "dpo.wcd.baddi@himachalpradesh.gov.in"
+      },
+      "Jharkhand": {
+        "Ranchi": "dpo.wcd.ranchi@jharkhand.gov.in",
+        "Jamshedpur": "dpo.wcd.jamshedpur@jharkhand.gov.in",
+        "Dhanbad": "dpo.wcd.dhanbad@jharkhand.gov.in",
+        "Bokaro": "dpo.wcd.bokaro@jharkhand.gov.in",
+        "Deoghar": "dpo.wcd.deoghar@jharkhand.gov.in",
+        "Hazaribagh": "dpo.wcd.hazaribagh@jharkhand.gov.in",
+        "Giridih": "dpo.wcd.giridih@jharkhand.gov.in"
+      },
+      "Karnataka": {
+        "Bengaluru": "dpo.wcd.bengaluru@karnataka.gov.in",
+        "Mysuru": "dpo.wcd.mysuru@karnataka.gov.in",
+        "Hubli-Dharwad": "dpo.wcd.hublidharwad@karnataka.gov.in",
+        "Mangaluru": "dpo.wcd.mangaluru@karnataka.gov.in",
+        "Belagavi": "dpo.wcd.belagavi@karnataka.gov.in",
+        "Kalaburagi": "dpo.wcd.kalaburagi@karnataka.gov.in",
+        "Ballari": "dpo.wcd.ballari@karnataka.gov.in",
+        "Vijayapura": "dpo.wcd.vijayapura@karnataka.gov.in",
+        "Shivamogga": "dpo.wcd.shivamogga@karnataka.gov.in",
+        "Tumakuru": "dpo.wcd.tumakuru@karnataka.gov.in"
+      },
+      "Kerala": {
+        "Thiruvananthapuram": "dpo.wcd.thiruvananthapuram@kerala.gov.in",
+        "Kochi": "dpo.wcd.kochi@kerala.gov.in",
+        "Kozhikode": "dpo.wcd.kozhikode@kerala.gov.in",
+        "Thrissur": "dpo.wcd.thrissur@kerala.gov.in",
+        "Kollam": "dpo.wcd.kollam@kerala.gov.in",
+        "Palakkad": "dpo.wcd.palakkad@kerala.gov.in",
+        "Alappuzha": "dpo.wcd.alappuzha@kerala.gov.in",
+        "Kannur": "dpo.wcd.kannur@kerala.gov.in",
+        "Kottayam": "dpo.wcd.kottayam@kerala.gov.in"
+      },
+      "Madhya Pradesh": {
+        "Indore": "dpo.wcd.indore@madhyapradesh.gov.in",
+        "Bhopal": "dpo.wcd.bhopal@madhyapradesh.gov.in",
+        "Jabalpur": "dpo.wcd.jabalpur@madhyapradesh.gov.in",
+        "Gwalior": "dpo.wcd.gwalior@madhyapradesh.gov.in",
+        "Ujjain": "dpo.wcd.ujjain@madhyapradesh.gov.in",
+        "Sagar": "dpo.wcd.sagar@madhyapradesh.gov.in",
+        "Rewa": "dpo.wcd.rewa@madhyapradesh.gov.in",
+        "Satna": "dpo.wcd.satna@madhyapradesh.gov.in",
+        "Dewas": "dpo.wcd.dewas@madhyapradesh.gov.in"
+      },
+      "Maharashtra": {
+        "Mumbai": "dpo.wcd.mumbai@maharashtra.gov.in",
+        "Pune": "dpo.wcd.pune@maharashtra.gov.in",
+        "Nagpur": "dpo.wcd.nagpur@maharashtra.gov.in",
+        "Nashik": "dpo.wcd.nashik@maharashtra.gov.in",
+        "Thane": "dpo.wcd.thane@maharashtra.gov.in",
+        "Aurangabad": "dpo.wcd.aurangabad@maharashtra.gov.in",
+        "Solapur": "dpo.wcd.solapur@maharashtra.gov.in",
+        "Kolhapur": "dpo.wcd.kolhapur@maharashtra.gov.in",
+        "Amravati": "dpo.wcd.amravati@maharashtra.gov.in",
+        "Navi Mumbai": "dpo.wcd.navimumbai@maharashtra.gov.in",
+        "Pimpri-Chinchwad": "dpo.wcd.pimprichinchwad@maharashtra.gov.in"
+      },
+      "Manipur": {
+        "Imphal": "dpo.wcd.imphal@manipur.gov.in",
+        "Churachandpur": "dpo.wcd.churachandpur@manipur.gov.in",
+        "Thoubal": "dpo.wcd.thoubal@manipur.gov.in",
+        "Bishnupur": "dpo.wcd.bishnupur@manipur.gov.in"
+      },
+      "Meghalaya": {
+        "Shillong": "dpo.wcd.shillong@meghalaya.gov.in",
+        "Tura": "dpo.wcd.tura@meghalaya.gov.in",
+        "Jowai": "dpo.wcd.jowai@meghalaya.gov.in"
+      },
+      "Mizoram": {
+        "Aizawl": "dpo.wcd.aizawl@mizoram.gov.in",
+        "Lunglei": "dpo.wcd.lunglei@mizoram.gov.in",
+        "Saiha": "dpo.wcd.saiha@mizoram.gov.in"
+      },
+      "Nagaland": {
+        "Kohima": "dpo.wcd.kohima@nagaland.gov.in",
+        "Dimapur": "dpo.wcd.dimapur@nagaland.gov.in",
+        "Mokokchung": "dpo.wcd.mokokchung@nagaland.gov.in"
+      },
+      "Odisha": {
+        "Bhubaneswar": "dpo.wcd.bhubaneswar@odisha.gov.in",
+        "Cuttack": "dpo.wcd.cuttack@odisha.gov.in",
+        "Rourkela": "dpo.wcd.rourkela@odisha.gov.in",
+        "Berhampur": "dpo.wcd.berhampur@odisha.gov.in",
+        "Sambalpur": "dpo.wcd.sambalpur@odisha.gov.in",
+        "Puri": "dpo.wcd.puri@odisha.gov.in",
+        "Balasore": "dpo.wcd.balasore@odisha.gov.in"
+      },
+      "Punjab": {
+        "Ludhiana": "dpo.wcd.ludhiana@punjab.gov.in",
+        "Amritsar": "dpo.wcd.amritsar@punjab.gov.in",
+        "Jalandhar": "dpo.wcd.jalandhar@punjab.gov.in",
+        "Patiala": "dpo.wcd.patiala@punjab.gov.in",
+        "Bathinda": "dpo.wcd.bathinda@punjab.gov.in",
+        "Mohali": "dpo.wcd.mohali@punjab.gov.in",
+        "Pathankot": "dpo.wcd.pathankot@punjab.gov.in"
+      },
+      "Rajasthan": {
+        "Jaipur": "dpo.wcd.jaipur@rajasthan.gov.in",
+        "Jodhpur": "dpo.wcd.jodhpur@rajasthan.gov.in",
+        "Kota": "dpo.wcd.kota@rajasthan.gov.in",
+        "Ajmer": "dpo.wcd.ajmer@rajasthan.gov.in",
+        "Bikaner": "dpo.wcd.bikaner@rajasthan.gov.in",
+        "Udaipur": "dpo.wcd.udaipur@rajasthan.gov.in",
+        "Bhilwara": "dpo.wcd.bhilwara@rajasthan.gov.in",
+        "Alwar": "dpo.wcd.alwar@rajasthan.gov.in",
+        "Sikar": "dpo.wcd.sikar@rajasthan.gov.in"
+      },
+      "Sikkim": {
+        "Gangtok": "dpo.wcd.gangtok@sikkim.gov.in",
+        "Namchi": "dpo.wcd.namchi@sikkim.gov.in",
+        "Mangan": "dpo.wcd.mangan@sikkim.gov.in"
+      },
+      "Tamil Nadu": {
+        "Chennai": "dpo.wcd.chennai@tamilnadu.gov.in",
+        "Coimbatore": "dpo.wcd.coimbatore@tamilnadu.gov.in",
+        "Madurai": "dpo.wcd.madurai@tamilnadu.gov.in",
+        "Tiruchirappalli": "dpo.wcd.tiruchirappalli@tamilnadu.gov.in",
+        "Salem": "dpo.wcd.salem@tamilnadu.gov.in",
+        "Tirunelveli": "dpo.wcd.tirunelveli@tamilnadu.gov.in",
+        "Erode": "dpo.wcd.erode@tamilnadu.gov.in",
+        "Vellore": "dpo.wcd.vellore@tamilnadu.gov.in",
+        "Thanjavur": "dpo.wcd.thanjavur@tamilnadu.gov.in",
+        "Tiruppur": "dpo.wcd.tiruppur@tamilnadu.gov.in"
+      },
+      "Telangana": {
+        "Hyderabad": "dpo.wcd.hyderabad@telangana.gov.in",
+        "Warangal": "dpo.wcd.warangal@telangana.gov.in",
+        "Nizamabad": "dpo.wcd.nizamabad@telangana.gov.in",
+        "Khammam": "dpo.wcd.khammam@telangana.gov.in",
+        "Karimnagar": "dpo.wcd.karimnagar@telangana.gov.in",
+        "Ramagundam": "dpo.wcd.ramagundam@telangana.gov.in"
+      },
+      "Tripura": {
+        "Agartala": "dpo.wcd.agartala@tripura.gov.in",
+        "Dharmanagar": "dpo.wcd.dharmanagar@tripura.gov.in",
+        "Udaipur": "dpo.wcd.udaipur@tripura.gov.in"
+      },
+      "Uttar Pradesh": {
+        "Lucknow": "dpo.wcd.lucknow@uttarpradesh.gov.in",
+        "Kanpur": "dpo.wcd.kanpur@uttarpradesh.gov.in",
+        "Ghaziabad": "dpo.wcd.ghaziabad@uttarpradesh.gov.in",
+        "Agra": "dpo.wcd.agra@uttarpradesh.gov.in",
+        "Meerut": "dpo.wcd.meerut@uttarpradesh.gov.in",
+        "Varanasi": "dpo.wcd.varanasi@uttarpradesh.gov.in",
+        "Allahabad": "dpo.wcd.allahabad@uttarpradesh.gov.in",
+        "Bareilly": "dpo.wcd.bareilly@uttarpradesh.gov.in",
+        "Aligarh": "dpo.wcd.aligarh@uttarpradesh.gov.in",
+        "Moradabad": "dpo.wcd.moradabad@uttarpradesh.gov.in",
+        "Gorakhpur": "dpo.wcd.gorakhpur@uttarpradesh.gov.in",
+        "Noida": "dpo.wcd.noida@uttarpradesh.gov.in"
+      },
+      "Uttarakhand": {
+        "Dehradun": "dpo.wcd.dehradun@uttarakhand.gov.in",
+        "Haridwar": "dpo.wcd.haridwar@uttarakhand.gov.in",
+        "Roorkee": "dpo.wcd.roorkee@uttarakhand.gov.in",
+        "Haldwani": "dpo.wcd.haldwani@uttarakhand.gov.in",
+        "Rudrapur": "dpo.wcd.rudrapur@uttarakhand.gov.in",
+        "Kashipur": "dpo.wcd.kashipur@uttarakhand.gov.in"
+      },
+      "West Bengal": {
+        "Kolkata": "dpo.wcd.kolkata@westbengal.gov.in",
+        "Howrah": "dpo.wcd.howrah@westbengal.gov.in",
+        "Durgapur": "dpo.wcd.durgapur@westbengal.gov.in",
+        "Asansol": "dpo.wcd.asansol@westbengal.gov.in",
+        "Siliguri": "dpo.wcd.siliguri@westbengal.gov.in",
+        "Bardhaman": "dpo.wcd.bardhaman@westbengal.gov.in",
+        "Malda": "dpo.wcd.malda@westbengal.gov.in",
+        "Barasat": "dpo.wcd.barasat@westbengal.gov.in"
+      },
+      "Andaman and Nicobar": {
+        "Port Blair": "dpo.wcd.portblair@andamanandnicobar.gov.in",
+        "Rangat": "dpo.wcd.rangat@andamanandnicobar.gov.in"
+      },
+      "Chandigarh": {
+        "Chandigarh": "dpo.wcd.chandigarh@chandigarh.gov.in",
+        "Manimajra": "dpo.wcd.manimajra@chandigarh.gov.in"
+      },
+      "Dadra and Nagar Haveli and Daman and Diu": {
+        "Daman": "dpo.wcd.daman@dadraandnagarhavelianddamananddiu.gov.in",
+        "Diu": "dpo.wcd.diu@dadraandnagarhavelianddamananddiu.gov.in",
+        "Silvassa": "dpo.wcd.silvassa@dadraandnagarhavelianddamananddiu.gov.in"
+      },
+      "Delhi": {
+        "New Delhi": "dpo.wcd.newdelhi@delhi.gov.in",
+        "North Delhi": "dpo.wcd.northdelhi@delhi.gov.in",
+        "South Delhi": "dpo.wcd.southdelhi@delhi.gov.in",
+        "East Delhi": "dpo.wcd.eastdelhi@delhi.gov.in",
+        "West Delhi": "dpo.wcd.westdelhi@delhi.gov.in",
+        "Central Delhi": "dpo.wcd.centraldelhi@delhi.gov.in",
+        "North East Delhi": "dpo.wcd.northeastdelhi@delhi.gov.in",
+        "North West Delhi": "dpo.wcd.northwestdelhi@delhi.gov.in",
+        "South East Delhi": "dpo.wcd.southeastdelhi@delhi.gov.in",
+        "South West Delhi": "dpo.wcd.southwestdelhi@delhi.gov.in",
+        "Shahdara": "dpo.wcd.shahdara@delhi.gov.in",
+        "Dwarka": "dpo.wcd.dwarka@delhi.gov.in"
+      },
+      "Jammu and Kashmir": {
+        "Srinagar": "dpo.wcd.srinagar@jammuandkashmir.gov.in",
+        "Jammu": "dpo.wcd.jammu@jammuandkashmir.gov.in",
+        "Anantnag": "dpo.wcd.anantnag@jammuandkashmir.gov.in",
+        "Baramulla": "dpo.wcd.baramulla@jammuandkashmir.gov.in",
+        "Sopore": "dpo.wcd.sopore@jammuandkashmir.gov.in",
+        "Kathua": "dpo.wcd.kathua@jammuandkashmir.gov.in"
+      },
+      "Ladakh": {
+        "Leh": "dpo.wcd.leh@ladakh.gov.in",
+        "Kargil": "dpo.wcd.kargil@ladakh.gov.in"
+      },
+      "Lakshadweep": {
+        "Kavaratti": "dpo.wcd.kavaratti@lakshadweep.gov.in",
+        "Agatti": "dpo.wcd.agatti@lakshadweep.gov.in"
+      },
+      "Puducherry": {
+        "Puducherry": "dpo.wcd.puducherry@puducherry.gov.in",
+        "Karaikal": "dpo.wcd.karaikal@puducherry.gov.in",
+        "Mahe": "dpo.wcd.mahe@puducherry.gov.in",
+        "Yanam": "dpo.wcd.yanam@puducherry.gov.in"
+      }
+    },
+    "revenue": {
+      "Andhra Pradesh": {
+        "Visakhapatnam": "collector.visakhapatnam@andhrapradesh.gov.in",
+        "Vijayawada": "collector.vijayawada@andhrapradesh.gov.in",
+        "Guntur": "collector.guntur@andhrapradesh.gov.in",
+        "Nellore": "collector.nellore@andhrapradesh.gov.in",
+        "Kurnool": "collector.kurnool@andhrapradesh.gov.in",
+        "Tirupati": "collector.tirupati@andhrapradesh.gov.in",
+        "Rajahmundry": "collector.rajahmundry@andhrapradesh.gov.in",
+        "Kakinada": "collector.kakinada@andhrapradesh.gov.in",
+        "Anantapur": "collector.anantapur@andhrapradesh.gov.in",
+        "Chittoor": "collector.chittoor@andhrapradesh.gov.in"
+      },
+      "Arunachal Pradesh": {
+        "Itanagar": "collector.itanagar@arunachalpradesh.gov.in",
+        "Naharlagun": "collector.naharlagun@arunachalpradesh.gov.in",
+        "Pasighat": "collector.pasighat@arunachalpradesh.gov.in",
+        "Tawang": "collector.tawang@arunachalpradesh.gov.in",
+        "Ziro": "collector.ziro@arunachalpradesh.gov.in"
+      },
+      "Assam": {
+        "Guwahati": "collector.guwahati@assam.gov.in",
+        "Dibrugarh": "collector.dibrugarh@assam.gov.in",
+        "Jorhat": "collector.jorhat@assam.gov.in",
+        "Silchar": "collector.silchar@assam.gov.in",
+        "Tinsukia": "collector.tinsukia@assam.gov.in",
+        "Nagaon": "collector.nagaon@assam.gov.in",
+        "Bongaigaon": "collector.bongaigaon@assam.gov.in"
+      },
+      "Bihar": {
+        "Patna": "collector.patna@bihar.gov.in",
+        "Gaya": "collector.gaya@bihar.gov.in",
+        "Muzaffarpur": "collector.muzaffarpur@bihar.gov.in",
+        "Bhagalpur": "collector.bhagalpur@bihar.gov.in",
+        "Purnia": "collector.purnia@bihar.gov.in",
+        "Darbhanga": "collector.darbhanga@bihar.gov.in",
+        "Ara": "collector.ara@bihar.gov.in",
+        "Bihar Sharif": "collector.biharsharif@bihar.gov.in",
+        "Begusarai": "collector.begusarai@bihar.gov.in"
+      },
+      "Chhattisgarh": {
+        "Raipur": "collector.raipur@chhattisgarh.gov.in",
+        "Bhilai": "collector.bhilai@chhattisgarh.gov.in",
+        "Bilaspur": "collector.bilaspur@chhattisgarh.gov.in",
+        "Korba": "collector.korba@chhattisgarh.gov.in",
+        "Raigarh": "collector.raigarh@chhattisgarh.gov.in",
+        "Jagdalpur": "collector.jagdalpur@chhattisgarh.gov.in"
+      },
+      "Goa": {
+        "Panaji": "collector.panaji@goa.gov.in",
+        "Margao": "collector.margao@goa.gov.in",
+        "Vasco da Gama": "collector.vascodagama@goa.gov.in",
+        "Mapusa": "collector.mapusa@goa.gov.in",
+        "Ponda": "collector.ponda@goa.gov.in"
+      },
+      "Gujarat": {
+        "Ahmedabad": "collector.ahmedabad@gujarat.gov.in",
+        "Surat": "collector.surat@gujarat.gov.in",
+        "Vadodara": "collector.vadodara@gujarat.gov.in",
+        "Rajkot": "collector.rajkot@gujarat.gov.in",
+        "Gandhinagar": "collector.gandhinagar@gujarat.gov.in",
+        "Bhavnagar": "collector.bhavnagar@gujarat.gov.in",
+        "Jamnagar": "collector.jamnagar@gujarat.gov.in",
+        "Junagadh": "collector.junagadh@gujarat.gov.in",
+        "Anand": "collector.anand@gujarat.gov.in",
+        "Mehsana": "collector.mehsana@gujarat.gov.in",
+        "Nadiad": "collector.nadiad@gujarat.gov.in",
+        "Morbi": "collector.morbi@gujarat.gov.in"
+      },
+      "Haryana": {
+        "Faridabad": "collector.faridabad@haryana.gov.in",
+        "Gurugram": "collector.gurugram@haryana.gov.in",
+        "Panipat": "collector.panipat@haryana.gov.in",
+        "Ambala": "collector.ambala@haryana.gov.in",
+        "Yamunanagar": "collector.yamunanagar@haryana.gov.in",
+        "Rohtak": "collector.rohtak@haryana.gov.in",
+        "Hisar": "collector.hisar@haryana.gov.in",
+        "Karnal": "collector.karnal@haryana.gov.in",
+        "Sonipat": "collector.sonipat@haryana.gov.in"
+      },
+      "Himachal Pradesh": {
+        "Shimla": "collector.shimla@himachalpradesh.gov.in",
+        "Dharamshala": "collector.dharamshala@himachalpradesh.gov.in",
+        "Solan": "collector.solan@himachalpradesh.gov.in",
+        "Mandi": "collector.mandi@himachalpradesh.gov.in",
+        "Kullu": "collector.kullu@himachalpradesh.gov.in",
+        "Baddi": "collector.baddi@himachalpradesh.gov.in"
+      },
+      "Jharkhand": {
+        "Ranchi": "collector.ranchi@jharkhand.gov.in",
+        "Jamshedpur": "collector.jamshedpur@jharkhand.gov.in",
+        "Dhanbad": "collector.dhanbad@jharkhand.gov.in",
+        "Bokaro": "collector.bokaro@jharkhand.gov.in",
+        "Deoghar": "collector.deoghar@jharkhand.gov.in",
+        "Hazaribagh": "collector.hazaribagh@jharkhand.gov.in",
+        "Giridih": "collector.giridih@jharkhand.gov.in"
+      },
+      "Karnataka": {
+        "Bengaluru": "collector.bengaluru@karnataka.gov.in",
+        "Mysuru": "collector.mysuru@karnataka.gov.in",
+        "Hubli-Dharwad": "collector.hublidharwad@karnataka.gov.in",
+        "Mangaluru": "collector.mangaluru@karnataka.gov.in",
+        "Belagavi": "collector.belagavi@karnataka.gov.in",
+        "Kalaburagi": "collector.kalaburagi@karnataka.gov.in",
+        "Ballari": "collector.ballari@karnataka.gov.in",
+        "Vijayapura": "collector.vijayapura@karnataka.gov.in",
+        "Shivamogga": "collector.shivamogga@karnataka.gov.in",
+        "Tumakuru": "collector.tumakuru@karnataka.gov.in"
+      },
+      "Kerala": {
+        "Thiruvananthapuram": "collector.thiruvananthapuram@kerala.gov.in",
+        "Kochi": "collector.kochi@kerala.gov.in",
+        "Kozhikode": "collector.kozhikode@kerala.gov.in",
+        "Thrissur": "collector.thrissur@kerala.gov.in",
+        "Kollam": "collector.kollam@kerala.gov.in",
+        "Palakkad": "collector.palakkad@kerala.gov.in",
+        "Alappuzha": "collector.alappuzha@kerala.gov.in",
+        "Kannur": "collector.kannur@kerala.gov.in",
+        "Kottayam": "collector.kottayam@kerala.gov.in"
+      },
+      "Madhya Pradesh": {
+        "Indore": "collector.indore@madhyapradesh.gov.in",
+        "Bhopal": "collector.bhopal@madhyapradesh.gov.in",
+        "Jabalpur": "collector.jabalpur@madhyapradesh.gov.in",
+        "Gwalior": "collector.gwalior@madhyapradesh.gov.in",
+        "Ujjain": "collector.ujjain@madhyapradesh.gov.in",
+        "Sagar": "collector.sagar@madhyapradesh.gov.in",
+        "Rewa": "collector.rewa@madhyapradesh.gov.in",
+        "Satna": "collector.satna@madhyapradesh.gov.in",
+        "Dewas": "collector.dewas@madhyapradesh.gov.in"
+      },
+      "Maharashtra": {
+        "Mumbai": "collector.mumbai@maharashtra.gov.in",
+        "Pune": "collector.pune@maharashtra.gov.in",
+        "Nagpur": "collector.nagpur@maharashtra.gov.in",
+        "Nashik": "collector.nashik@maharashtra.gov.in",
+        "Thane": "collector.thane@maharashtra.gov.in",
+        "Aurangabad": "collector.aurangabad@maharashtra.gov.in",
+        "Solapur": "collector.solapur@maharashtra.gov.in",
+        "Kolhapur": "collector.kolhapur@maharashtra.gov.in",
+        "Amravati": "collector.amravati@maharashtra.gov.in",
+        "Navi Mumbai": "collector.navimumbai@maharashtra.gov.in",
+        "Pimpri-Chinchwad": "collector.pimprichinchwad@maharashtra.gov.in"
+      },
+      "Manipur": {
+        "Imphal": "collector.imphal@manipur.gov.in",
+        "Churachandpur": "collector.churachandpur@manipur.gov.in",
+        "Thoubal": "collector.thoubal@manipur.gov.in",
+        "Bishnupur": "collector.bishnupur@manipur.gov.in"
+      },
+      "Meghalaya": {
+        "Shillong": "collector.shillong@meghalaya.gov.in",
+        "Tura": "collector.tura@meghalaya.gov.in",
+        "Jowai": "collector.jowai@meghalaya.gov.in"
+      },
+      "Mizoram": {
+        "Aizawl": "collector.aizawl@mizoram.gov.in",
+        "Lunglei": "collector.lunglei@mizoram.gov.in",
+        "Saiha": "collector.saiha@mizoram.gov.in"
+      },
+      "Nagaland": {
+        "Kohima": "collector.kohima@nagaland.gov.in",
+        "Dimapur": "collector.dimapur@nagaland.gov.in",
+        "Mokokchung": "collector.mokokchung@nagaland.gov.in"
+      },
+      "Odisha": {
+        "Bhubaneswar": "collector.bhubaneswar@odisha.gov.in",
+        "Cuttack": "collector.cuttack@odisha.gov.in",
+        "Rourkela": "collector.rourkela@odisha.gov.in",
+        "Berhampur": "collector.berhampur@odisha.gov.in",
+        "Sambalpur": "collector.sambalpur@odisha.gov.in",
+        "Puri": "collector.puri@odisha.gov.in",
+        "Balasore": "collector.balasore@odisha.gov.in"
+      },
+      "Punjab": {
+        "Ludhiana": "collector.ludhiana@punjab.gov.in",
+        "Amritsar": "collector.amritsar@punjab.gov.in",
+        "Jalandhar": "collector.jalandhar@punjab.gov.in",
+        "Patiala": "collector.patiala@punjab.gov.in",
+        "Bathinda": "collector.bathinda@punjab.gov.in",
+        "Mohali": "collector.mohali@punjab.gov.in",
+        "Pathankot": "collector.pathankot@punjab.gov.in"
+      },
+      "Rajasthan": {
+        "Jaipur": "collector.jaipur@rajasthan.gov.in",
+        "Jodhpur": "collector.jodhpur@rajasthan.gov.in",
+        "Kota": "collector.kota@rajasthan.gov.in",
+        "Ajmer": "collector.ajmer@rajasthan.gov.in",
+        "Bikaner": "collector.bikaner@rajasthan.gov.in",
+        "Udaipur": "collector.udaipur@rajasthan.gov.in",
+        "Bhilwara": "collector.bhilwara@rajasthan.gov.in",
+        "Alwar": "collector.alwar@rajasthan.gov.in",
+        "Sikar": "collector.sikar@rajasthan.gov.in"
+      },
+      "Sikkim": {
+        "Gangtok": "collector.gangtok@sikkim.gov.in",
+        "Namchi": "collector.namchi@sikkim.gov.in",
+        "Mangan": "collector.mangan@sikkim.gov.in"
+      },
+      "Tamil Nadu": {
+        "Chennai": "collector.chennai@tamilnadu.gov.in",
+        "Coimbatore": "collector.coimbatore@tamilnadu.gov.in",
+        "Madurai": "collector.madurai@tamilnadu.gov.in",
+        "Tiruchirappalli": "collector.tiruchirappalli@tamilnadu.gov.in",
+        "Salem": "collector.salem@tamilnadu.gov.in",
+        "Tirunelveli": "collector.tirunelveli@tamilnadu.gov.in",
+        "Erode": "collector.erode@tamilnadu.gov.in",
+        "Vellore": "collector.vellore@tamilnadu.gov.in",
+        "Thanjavur": "collector.thanjavur@tamilnadu.gov.in",
+        "Tiruppur": "collector.tiruppur@tamilnadu.gov.in"
+      },
+      "Telangana": {
+        "Hyderabad": "collector.hyderabad@telangana.gov.in",
+        "Warangal": "collector.warangal@telangana.gov.in",
+        "Nizamabad": "collector.nizamabad@telangana.gov.in",
+        "Khammam": "collector.khammam@telangana.gov.in",
+        "Karimnagar": "collector.karimnagar@telangana.gov.in",
+        "Ramagundam": "collector.ramagundam@telangana.gov.in"
+      },
+      "Tripura": {
+        "Agartala": "collector.agartala@tripura.gov.in",
+        "Dharmanagar": "collector.dharmanagar@tripura.gov.in",
+        "Udaipur": "collector.udaipur@tripura.gov.in"
+      },
+      "Uttar Pradesh": {
+        "Lucknow": "collector.lucknow@uttarpradesh.gov.in",
+        "Kanpur": "collector.kanpur@uttarpradesh.gov.in",
+        "Ghaziabad": "collector.ghaziabad@uttarpradesh.gov.in",
+        "Agra": "collector.agra@uttarpradesh.gov.in",
+        "Meerut": "collector.meerut@uttarpradesh.gov.in",
+        "Varanasi": "collector.varanasi@uttarpradesh.gov.in",
+        "Allahabad": "collector.allahabad@uttarpradesh.gov.in",
+        "Bareilly": "collector.bareilly@uttarpradesh.gov.in",
+        "Aligarh": "collector.aligarh@uttarpradesh.gov.in",
+        "Moradabad": "collector.moradabad@uttarpradesh.gov.in",
+        "Gorakhpur": "collector.gorakhpur@uttarpradesh.gov.in",
+        "Noida": "collector.noida@uttarpradesh.gov.in"
+      },
+      "Uttarakhand": {
+        "Dehradun": "collector.dehradun@uttarakhand.gov.in",
+        "Haridwar": "collector.haridwar@uttarakhand.gov.in",
+        "Roorkee": "collector.roorkee@uttarakhand.gov.in",
+        "Haldwani": "collector.haldwani@uttarakhand.gov.in",
+        "Rudrapur": "collector.rudrapur@uttarakhand.gov.in",
+        "Kashipur": "collector.kashipur@uttarakhand.gov.in"
+      },
+      "West Bengal": {
+        "Kolkata": "collector.kolkata@westbengal.gov.in",
+        "Howrah": "collector.howrah@westbengal.gov.in",
+        "Durgapur": "collector.durgapur@westbengal.gov.in",
+        "Asansol": "collector.asansol@westbengal.gov.in",
+        "Siliguri": "collector.siliguri@westbengal.gov.in",
+        "Bardhaman": "collector.bardhaman@westbengal.gov.in",
+        "Malda": "collector.malda@westbengal.gov.in",
+        "Barasat": "collector.barasat@westbengal.gov.in"
+      },
+      "Andaman and Nicobar": {
+        "Port Blair": "collector.portblair@andamanandnicobar.gov.in",
+        "Rangat": "collector.rangat@andamanandnicobar.gov.in"
+      },
+      "Chandigarh": {
+        "Chandigarh": "collector.chandigarh@chandigarh.gov.in",
+        "Manimajra": "collector.manimajra@chandigarh.gov.in"
+      },
+      "Dadra and Nagar Haveli and Daman and Diu": {
+        "Daman": "collector.daman@dadraandnagarhavelianddamananddiu.gov.in",
+        "Diu": "collector.diu@dadraandnagarhavelianddamananddiu.gov.in",
+        "Silvassa": "collector.silvassa@dadraandnagarhavelianddamananddiu.gov.in"
+      },
+      "Delhi": {
+        "New Delhi": "collector.newdelhi@delhi.gov.in",
+        "North Delhi": "collector.northdelhi@delhi.gov.in",
+        "South Delhi": "collector.southdelhi@delhi.gov.in",
+        "East Delhi": "collector.eastdelhi@delhi.gov.in",
+        "West Delhi": "collector.westdelhi@delhi.gov.in",
+        "Central Delhi": "collector.centraldelhi@delhi.gov.in",
+        "North East Delhi": "collector.northeastdelhi@delhi.gov.in",
+        "North West Delhi": "collector.northwestdelhi@delhi.gov.in",
+        "South East Delhi": "collector.southeastdelhi@delhi.gov.in",
+        "South West Delhi": "collector.southwestdelhi@delhi.gov.in",
+        "Shahdara": "collector.shahdara@delhi.gov.in",
+        "Dwarka": "collector.dwarka@delhi.gov.in"
+      },
+      "Jammu and Kashmir": {
+        "Srinagar": "collector.srinagar@jammuandkashmir.gov.in",
+        "Jammu": "collector.jammu@jammuandkashmir.gov.in",
+        "Anantnag": "collector.anantnag@jammuandkashmir.gov.in",
+        "Baramulla": "collector.baramulla@jammuandkashmir.gov.in",
+        "Sopore": "collector.sopore@jammuandkashmir.gov.in",
+        "Kathua": "collector.kathua@jammuandkashmir.gov.in"
+      },
+      "Ladakh": {
+        "Leh": "collector.leh@ladakh.gov.in",
+        "Kargil": "collector.kargil@ladakh.gov.in"
+      },
+      "Lakshadweep": {
+        "Kavaratti": "collector.kavaratti@lakshadweep.gov.in",
+        "Agatti": "collector.agatti@lakshadweep.gov.in"
+      },
+      "Puducherry": {
+        "Puducherry": "collector.puducherry@puducherry.gov.in",
+        "Karaikal": "collector.karaikal@puducherry.gov.in",
+        "Mahe": "collector.mahe@puducherry.gov.in",
+        "Yanam": "collector.yanam@puducherry.gov.in"
+      }
+    }
+  }
+}
