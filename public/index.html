@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Civic Complaint & Grievance Portal | Government of India</title>
+  <meta name="description"
+        content="Unified national civic grievance redressal portal. Lodge complaints, track live status, inspect GIS heatmaps, and access open municipal analytics." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Leaflet CSS for GIS Geotagging & Heatmap -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { inter: ["Inter", "sans-serif"] },
+          colors: {
+            brand: {
+              50:  "#eff6ff",
+              100: "#dbeafe",
+              200: "#bfdbfe",
+              300: "#93c5fd",
+              400: "#60a5fa",
+              500: "#3b82f6",
+              600: "#2563eb",
+              700: "#1d4ed8",
+              800: "#1e40af",
+              900: "#1a3a6e",
+            },
+            saffron: "#FF9933",
+            ashoka:  "#000080",
+            indiaGreen: "#138808"
+          },
+          animation: {
+            "fade-in-up": "fadeInUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) both",
+            "pulse-slow": "pulse 2.5s infinite",
+            "spin-slow":  "spin 1.2s linear infinite",
+          },
+          keyframes: {
+            fadeInUp: {
+              "0%":   { opacity: "0", transform: "translateY(20px)" },
+              "100%": { opacity: "1", transform: "translateY(0)"    },
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* ── Base reset & Dark Glass Aesthetic ───────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      font-family: "Inter", sans-serif;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #0b1120 0%, #111f38 50%, #080e1a 100%);
+      background-attachment: fixed;
+      color: #f1f5f9;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background-image: radial-gradient(circle, rgba(255,255,255,0.04) 1px, transparent 1px);
+      background-size: 28px 28px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .tricolour-bar {
+      height: 4px;
+      background: linear-gradient(to right, #FF9933 33.33%, #ffffff 33.33% 66.66%, #138808 66.66%);
+    }
+
+    .glass-card {
+      background: rgba(15, 23, 42, 0.75);
+      backdrop-filter: blur(20px) saturate(1.8);
+      -webkit-backdrop-filter: blur(20px) saturate(1.8);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.05) inset;
+    }
+
+    .glass-panel {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+    }
+
+    .field-input {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1.5px solid rgba(255, 255, 255, 0.14);
+      border-radius: 10px;
+      padding: 11px 14px;
+      color: #f1f5f9;
+      font-size: 0.95rem;
+      transition: all 0.2s ease;
+      outline: none;
+    }
+    .field-input:focus {
+      border-color: #60a5fa;
+      background: rgba(255, 255, 255, 0.09);
+      box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.22);
+    }
+    .field-input option {
+      background: #0f172a;
+      color: #f1f5f9;
+    }
+
+    /* Tab navigation buttons */
+    .nav-tab-btn {
+      transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+      position: relative;
+    }
+    .nav-tab-btn.active {
+      background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+      color: #ffffff;
+      box-shadow: 0 4px 16px rgba(37, 99, 235, 0.4);
+    }
+
+    /* Timeline Stepper */
+    .step-node.completed {
+      background: #10b981;
+      color: white;
+      box-shadow: 0 0 14px rgba(16, 185, 129, 0.6);
+    }
+    .step-node.active {
+      background: #3b82f6;
+      color: white;
+      animation: pulse 2s infinite;
+      box-shadow: 0 0 14px rgba(59, 130, 246, 0.6);
+    }
+    .step-node.pending {
+      background: rgba(255, 255, 255, 0.1);
+      color: #94a3b8;
+    }
+
+    /* Leaflet dark map fix */
+    .leaflet-container {
+      border-radius: 12px;
+      z-index: 10;
+    }
+
+    /* Keyboard focus ring */
+    button:focus-visible, a:focus-visible, select:focus-visible {
+      outline: 2px solid #60a5fa;
+      outline-offset: 2px;
+    }
+
+    /* Toast notifications */
+    #toastStack {
+      position: fixed; right: 16px; bottom: 16px; z-index: 100;
+      display: flex; flex-direction: column; gap: 8px; max-width: min(420px, calc(100vw - 32px));
+    }
+    .toast {
+      padding: 12px 14px; border-radius: 12px; font-size: 13px; line-height: 1.45;
+      background: rgba(15, 23, 42, 0.96); border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.45); color: #f1f5f9;
+      display: flex; gap: 10px; align-items: flex-start;
+      animation: fadeInUp 0.3s cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+    .toast.success { border-color: rgba(16,185,129,0.5); }
+    .toast.error   { border-color: rgba(244,63,94,0.6); }
+    .toast.info    { border-color: rgba(96,165,250,0.5); }
+    .toast button  { margin-left: auto; color: #94a3b8; font-weight: 700; }
+    @keyframes fadeInUp { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+
+    .field-error { border-color: #f43f5e !important; box-shadow: 0 0 0 3px rgba(244, 63, 94, 0.25) !important; }
+    .field-error-msg { color: #fda4af; font-size: 11px; margin-top: 4px; }
+
+    #fileDropZone.dragover { border-color: #3b82f6; background: rgba(37, 99, 235, 0.12); }
+
+    .star-btn { transition: transform 0.1s ease, opacity 0.15s ease; }
+    .star-btn:hover { transform: scale(1.15); }
+
+    /* Print Receipt Mode */
+    @media print {
+      body * { visibility: hidden; }
+      body::before { display: none; }
+      #printableReceipt, #printableReceipt * { visibility: visible; }
+      #printableReceipt {
+        display: block !important;
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        color: #000;
+        background: #fff;
+        padding: 20px;
+      }
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: rgba(15, 23, 42, 0.6); }
+    ::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.2); border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(255, 255, 255, 0.35); }
+  </style>
+</head>
+<body class="relative min-h-screen text-slate-100 flex flex-col justify-between selection:bg-blue-600 selection:text-white">
+
+  <!-- TOP TRICOLOUR BAR -->
+  <div class="tricolour-bar sticky top-0 z-50 shadow-md"></div>
+
+  <!-- MAIN HEADER -->
+  <header class="relative z-40 bg-slate-950/80 backdrop-blur-xl border-b border-slate-800/80 sticky top-[4px]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-col md:flex-row items-center justify-between gap-4">
+      
+      <!-- Brand & Emblem -->
+      <div class="flex items-center gap-3.5 cursor-pointer" onclick="switchTab('file')">
+        <div class="w-11 h-11 rounded-xl bg-gradient-to-tr from-blue-700 to-indigo-600 flex items-center justify-center font-bold text-xl shadow-lg shadow-blue-500/20 border border-blue-400/30">
+          🏛️
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Govt of India</span>
+            <span class="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-semibold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
+              Live v3.1
+            </span>
+          </div>
+          <h1 class="text-lg sm:text-xl font-extrabold text-white tracking-tight leading-tight">
+            Civic Complaint & Grievance Portal
+          </h1>
+        </div>
+      </div>
+
+      <!-- Live Navigation Tabs -->
+      <nav class="flex items-center gap-1.5 bg-slate-900/90 p-1.5 rounded-xl border border-slate-800 shadow-inner overflow-x-auto max-w-full">
+        <button id="tabBtnFile" onclick="switchTab('file')" class="nav-tab-btn active px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold flex items-center gap-2 whitespace-nowrap">
+          <span>✍️</span> <span>File Complaint</span>
+        </button>
+        <button id="tabBtnTrack" onclick="switchTab('track')" class="nav-tab-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold text-slate-300 hover:text-white hover:bg-slate-800/60 flex items-center gap-2 whitespace-nowrap">
+          <span>🔍</span> <span>Track Status</span>
+        </button>
+        <button id="tabBtnMap" onclick="switchTab('map')" class="nav-tab-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold text-slate-300 hover:text-white hover:bg-slate-800/60 flex items-center gap-2 whitespace-nowrap">
+          <span>🗺️</span> <span>Civic Map</span>
+        </button>
+        <button id="tabBtnAnalytics" onclick="switchTab('analytics')" class="nav-tab-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold text-slate-300 hover:text-white hover:bg-slate-800/60 flex items-center gap-2 whitespace-nowrap">
+          <span>📊</span> <span>Analytics</span>
+        </button>
+        <button id="tabBtnAdmin" onclick="switchTab('admin')" class="nav-tab-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold text-slate-300 hover:text-white hover:bg-slate-800/60 flex items-center gap-2 whitespace-nowrap">
+          <span>🛡️</span> <span>Officer Portal</span>
+        </button>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- CONTENT CONTAINER -->
+  <main class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex-grow">
+
+    <!-- ══════════════════════════════════════════════════════════════════════
+         TAB 1: FILE COMPLAINT
+         ══════════════════════════════════════════════════════════════════════ -->
+    <section id="viewFile" class="tab-view animate-fade-in-up">
+      <div class="max-w-3xl mx-auto">
+
+        <!-- Banner Intro -->
+        <div class="mb-6 text-center">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/10 border border-blue-400/20 text-blue-300 text-xs font-semibold mb-3">
+            <span>✨ AI-Powered Grievance Triage</span> • <span>Multi-Tier Authority Routing</span>
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
+            Lodge Citizen Grievance
+          </h2>
+          <p class="text-sm text-slate-300 mt-1 max-w-lg mx-auto">
+            Directly dispatches your ticket to the local municipal engineer or police division, with automated CC to State & Central oversight.
+          </p>
+        </div>
+
+        <!-- Main Form Card -->
+        <div class="glass-card rounded-2xl p-6 sm:p-8 border border-white/10 shadow-2xl">
+          <form id="complaintForm" novalidate class="space-y-6">
+
+            <!-- Complainant Identity -->
+            <div class="space-y-4">
+              <div class="flex items-center gap-2 border-b border-slate-700/80 pb-2">
+                <span class="text-blue-400 font-bold">1.</span>
+                <h3 class="text-sm font-bold uppercase tracking-wider text-slate-300">Complainant Information</h3>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="fullName" class="block text-xs font-semibold text-slate-300 mb-1.5">
+                    Full Legal Name <span class="text-rose-400">*</span>
+                  </label>
+                  <input type="text" id="fullName" name="fullName" required placeholder="e.g. Ramesh Patel" class="field-input" />
+                </div>
+                <div>
+                  <label for="contactEmail" class="block text-xs font-semibold text-slate-300 mb-1.5">
+                    Contact Email (for official confirmation receipt) <span class="text-rose-400">*</span>
+                  </label>
+                  <input type="email" id="contactEmail" name="contactEmail" required placeholder="name@example.com" class="field-input" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="contactPhone" class="block text-xs font-semibold text-slate-300 mb-1.5">
+                    Mobile Number (SMS updates)
+                  </label>
+                  <input type="tel" id="contactPhone" name="contactPhone" inputmode="numeric" maxlength="14" placeholder="10-digit mobile number" class="field-input" />
+                </div>
+                <div>
+                  <label for="priority" class="block text-xs font-semibold text-slate-300 mb-1.5">
+                    Urgency Priority Level
+                  </label>
+                  <select id="priority" name="priority" class="field-input">
+                    <option value="HIGH">⚡ High Priority (48 hrs SLA)</option>
+                    <option value="URGENT">🚨 Urgent / Safety Hazard (24 hrs SLA)</option>
+                    <option value="MEDIUM">🟢 Normal Civic Maintenance (72 hrs SLA)</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- Jurisdiction & Department -->
+            <div class="space-y-4 pt-2">
+              <div class="flex items-center gap-2 border-b border-slate-700/80 pb-2">
+                <span class="text-blue-400 font-bold">2.</span>
+                <h3 class="text-sm font-bold uppercase tracking-wider text-slate-300">Jurisdiction & Department</h3>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                  <label for="ministry" class="block text-xs font-semibold text-slate-300 mb-1.5">
+                    Department / Ministry <span class="text-rose-400">*</span>
+                  </label>
+                  <select id="ministry" name="ministry" required class="field-input text-xs">
+                    <option value="" disabled selected>Select Department</option>
+                    <option value="municipality">🏙️ Municipality / Urban Dev</option>
+                    <option value="police">🚔 Police & Traffic</option>
+                    <option value="health">🏥 Health & Sanitation</option>
+                    <option value="education">🎓 Education & Schools</option>
+                    <option value="forest">🌳 Environment, Forest & Wildlife</option>
+                    <option value="electricity">⚡ Power & Electricity (DISCOM)</option>
+                    <option value="water_resources">💧 Water Resources & Jal Shakti</option>
+                    <option value="transport">🚌 Transport & Highways (RTO)</option>
+                    <option value="food_civil_supplies">🌾 Food Civil Supplies & Ration</option>
+                    <option value="women_child">👩 Women & Child Welfare</option>
+                    <option value="revenue">📜 Revenue & Land Administration</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="state" class="block text-xs font-semibold text-slate-300 mb-1.5">
+                    State / UT <span class="text-rose-400">*</span>
+                  </label>
+                  <select id="state" name="state" required class="field-input">
+                    <option value="" disabled selected>Select State / UT</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="district" class="block text-xs font-semibold text-slate-300 mb-1.5">
+                    District <span class="text-rose-400">*</span>
+                  </label>
+                  <select id="district" name="district" required disabled class="field-input disabled:opacity-50">
+                    <option value="" disabled selected>Select State first</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Ward & Category -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="ward" class="block text-xs font-semibold text-slate-300 mb-1.5">
+                    Ward / Sector / Colony Name
+                  </label>
+                  <input type="text" id="ward" name="ward" placeholder="e.g. Ward 14, Navrangpura" class="field-input" />
+                </div>
+                <div>
+                  <label for="category" class="block text-xs font-semibold text-slate-300 mb-1.5">
+                    Grievance Category
+                  </label>
+                  <input type="text" id="category" name="category" placeholder="e.g. Hazardous Pothole / Streetlight Broken" class="field-input" />
+                </div>
+              </div>
+
+              <!-- Dynamic Routing Hierarchy Preview Badge -->
+              <div id="routingPreviewBox" class="hidden rounded-xl bg-blue-950/40 border border-blue-500/30 p-3.5 flex items-center justify-between text-xs">
+                <div class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                  <span class="text-slate-300 font-medium">Auto-Routing Target:</span>
+                  <span id="routePreviewLabel" class="text-blue-300 font-bold"></span>
+                </div>
+                <span class="text-[11px] text-blue-400 font-semibold">State + Central CC Active</span>
+              </div>
+            </div>
+
+            <!-- Grievance Description with AI & Voice Tools -->
+            <div class="space-y-4 pt-2">
+              <div class="flex items-center justify-between border-b border-slate-700/80 pb-2">
+                <div class="flex items-center gap-2">
+                  <span class="text-blue-400 font-bold">3.</span>
+                  <h3 class="text-sm font-bold uppercase tracking-wider text-slate-300">Grievance Details</h3>
+                </div>
+
+                <!-- AI and Voice Actions -->
+                <div class="flex items-center gap-2">
+                  <button type="button" id="voiceBtn" onclick="toggleVoiceInput()" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs text-amber-300 border border-amber-500/30 flex items-center gap-1.5 transition">
+                    <span id="voiceIcon">🎙️</span> <span id="voiceLabel">Voice Input</span>
+                  </button>
+                  <button type="button" id="aiTriageBtn" onclick="runAiTriage()" class="px-2.5 py-1 rounded-lg bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-500 hover:to-indigo-500 text-xs text-white font-medium shadow-md shadow-purple-500/20 flex items-center gap-1.5 transition">
+                    <span>✨</span> <span>AI Auto-Classify</span>
+                  </button>
+                </div>
+              </div>
+
+              <div>
+                <textarea id="complaintText" name="complaintText" required rows="4" maxlength="3000"
+                          placeholder="Describe the issue clearly. Mention landmarks, duration, and safety hazards..."
+                          class="field-input resize-none"></textarea>
+                <div class="flex items-center justify-between mt-1 text-xs text-slate-400">
+                  <span id="aiClassificationBadge" class="hidden text-purple-300 font-medium"></span>
+                  <span><span id="charCount">0</span> / 3000 chars</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- GIS Geotagging & Location Pinpoint -->
+            <div class="space-y-4 pt-2">
+              <div class="flex items-center justify-between border-b border-slate-700/80 pb-2">
+                <div class="flex items-center gap-2">
+                  <span class="text-blue-400 font-bold">4.</span>
+                  <h3 class="text-sm font-bold uppercase tracking-wider text-slate-300">Exact Location & Geotag</h3>
+                </div>
+                <button type="button" onclick="locateUserGps()" class="px-2.5 py-1 rounded-lg bg-blue-600/30 hover:bg-blue-600/50 text-xs text-blue-300 border border-blue-400/40 flex items-center gap-1.5 transition">
+                  <span>🎯</span> <span>Use GPS Location</span>
+                </button>
+              </div>
+
+              <div>
+                <!-- Location Search on Map -->
+                <div class="flex gap-2 mb-2">
+                  <input type="text" id="mapSearchInput" onkeydown="if(event.key==='Enter'){event.preventDefault();searchLocationOnMap();}" placeholder="🔍 Search locality, landmark, or street (e.g. CG Road, Ahmedabad)..." class="field-input text-xs" />
+                  <button type="button" onclick="searchLocationOnMap()" class="px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-xs font-bold text-white shadow-md shadow-blue-600/20 transition whitespace-nowrap">
+                    Search Map
+                  </button>
+                </div>
+
+                <label for="addressInput" class="block text-xs font-semibold text-slate-300 mb-1.5">
+                  Specific Street Address / Landmark (Auto-filled on map click)
+                </label>
+                <input type="text" id="addressInput" name="address" placeholder="e.g. Near Bank of Baroda, MG Road, Ward 5" class="field-input mb-3 text-xs" />
+                
+                <!-- Mini Leaflet Picker Map -->
+                <div class="rounded-xl overflow-hidden border border-slate-700/80 relative">
+                  <div id="pickerMap" class="h-48 w-full bg-slate-900"></div>
+                </div>
+                <input type="hidden" id="geoLat" name="lat" />
+                <input type="hidden" id="geoLng" name="lng" />
+                <div class="flex items-center justify-between mt-1.5 text-[11px] text-slate-400">
+                  <p id="geoCoordsDisplay" class="flex items-center gap-1">
+                    <span>📍 Pinpoint:</span> <span id="geoCoordsText">Click on map or search location above.</span>
+                  </p>
+                  <span id="geoAutoMatchedBadge" class="hidden font-semibold text-emerald-400"></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Supporting Evidence Photo Upload -->
+            <div class="space-y-4 pt-2">
+              <div class="flex items-center gap-2 border-b border-slate-700/80 pb-2">
+                <span class="text-blue-400 font-bold">5.</span>
+                <h3 class="text-sm font-bold uppercase tracking-wider text-slate-300">Supporting Evidence (Photo)</h3>
+              </div>
+
+              <div id="fileDropZone" class="border-2 border-dashed border-slate-700 hover:border-blue-500 rounded-xl p-5 text-center transition cursor-pointer bg-slate-900/40">
+                <input type="file" id="photo" name="photo" accept="image/jpeg,image/png,image/webp" class="hidden" />
+                <div id="fileZoneContent" class="space-y-2">
+                  <div class="text-3xl">📷</div>
+                  <p class="text-xs font-medium text-slate-300">Click to upload photo evidence or drag & drop</p>
+                  <p class="text-[11px] text-slate-500">Supports JPEG, PNG, WebP (Max 5MB)</p>
+                </div>
+
+                <div id="filePreview" class="hidden flex items-center justify-between p-2 bg-slate-800/80 rounded-lg border border-slate-700">
+                  <div class="flex items-center gap-3">
+                    <img id="previewImg" src="" alt="Preview" class="w-12 h-12 rounded object-cover border border-slate-600" />
+                    <div class="text-left">
+                      <p id="previewName" class="text-xs font-semibold text-slate-200 truncate max-w-[200px]"></p>
+                      <p id="previewSize" class="text-[10px] text-slate-400"></p>
+                    </div>
+                  </div>
+                  <button type="button" id="removeFileBtn" onclick="removeSelectedFile()" class="p-1.5 text-rose-400 hover:bg-rose-500/20 rounded-lg text-xs font-bold transition">✕ Remove</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Submit Action -->
+            <div class="pt-4">
+              <button type="submit" id="submitBtn" class="w-full py-3.5 px-6 rounded-xl bg-gradient-to-r from-blue-600 via-indigo-600 to-blue-700 hover:from-blue-500 hover:to-indigo-500 text-white font-bold text-sm shadow-xl shadow-blue-600/30 flex items-center justify-center gap-2 transition-all transform active:scale-[0.99]">
+                <span id="submitBtnSpinner" class="hidden animate-spin">🌀</span>
+                <span id="submitBtnText">Submit Grievance & Dispatch Emails</span>
+              </button>
+            </div>
+
+          </form>
+        </div>
+
+        <!-- Success Result Card -->
+        <div id="successCard" class="hidden mt-6 glass-card rounded-2xl p-6 sm:p-8 border border-emerald-500/30 bg-emerald-950/20 shadow-2xl animate-fade-in-up">
+          <div class="text-center space-y-3">
+            <div class="w-14 h-14 rounded-full bg-emerald-500/20 border border-emerald-400/40 flex items-center justify-center text-2xl mx-auto">
+              ✅
+            </div>
+            <h3 class="text-xl font-extrabold text-emerald-300">Grievance Forwarded Successfully!</h3>
+            <p id="successMsg" class="text-sm text-slate-300 max-w-md mx-auto"></p>
+
+            <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-700 max-w-md mx-auto">
+              <p class="text-xs text-slate-400 font-semibold uppercase tracking-wider">Your Official Reference ID</p>
+              <p id="successComplaintId" class="text-2xl font-black text-blue-400 font-mono tracking-wider mt-1 select-all"></p>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-center gap-3 pt-3">
+              <button type="button" id="btnTrackSuccess" class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold transition shadow-lg shadow-blue-600/30">
+                🔍 Track This Grievance Live
+              </button>
+              <button type="button" onclick="resetFormForNew()" class="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-semibold transition border border-slate-700">
+                ✍️ File Another Complaint
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════════════════
+         TAB 2: TRACK GRIEVANCE (CITIZEN TRACKING PORTAL)
+         ══════════════════════════════════════════════════════════════════════ -->
+    <section id="viewTrack" class="tab-view hidden animate-fade-in-up">
+      <div class="max-w-4xl mx-auto">
+
+        <!-- Search Bar Header -->
+        <div class="glass-card rounded-2xl p-6 sm:p-8 border border-white/10 mb-6">
+          <div class="text-center max-w-lg mx-auto mb-6">
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Live Grievance Tracker</h2>
+            <p class="text-xs text-slate-300 mt-1">Enter your Complaint Reference ID, registered email, or mobile number to track real-time resolution progress.</p>
+          </div>
+
+          <form id="trackForm" onsubmit="handleTrackSearch(event)" class="flex flex-col sm:flex-row gap-3 max-w-2xl mx-auto">
+            <input type="text" id="trackInput" required placeholder="e.g. CCP-L8K3J2-9A4B1 or rajesh.sharma.demo@gmail.com"
+                   class="field-input flex-grow font-mono text-sm uppercase placeholder:normal-case placeholder:font-sans" />
+            <button type="submit" class="px-6 py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs sm:text-sm shadow-lg shadow-blue-600/30 whitespace-nowrap transition">
+              🔍 Search Status
+            </button>
+          </form>
+
+          <!-- Quick Samples -->
+          <div class="flex items-center justify-center gap-2 mt-4 text-[11px] text-slate-400 flex-wrap">
+            <span>Quick Samples:</span>
+            <button type="button" onclick="quickTrack('CCP-EDU99-4A1B2')" class="underline hover:text-blue-300 font-mono">CCP-EDU99-4A1B2 (In Progress)</button>
+            <span>•</span>
+            <button type="button" onclick="quickTrack('CCP-M4N5P6-8C2D3')" class="underline hover:text-blue-300 font-mono">CCP-M4N5P6-8C2D3 (Resolved)</button>
+            <span>•</span>
+            <button type="button" onclick="quickTrack('CCP-P2Q3R4-5G6H7')" class="underline hover:text-blue-300 font-mono">CCP-P2Q3R4-5G6H7 (Acknowledged)</button>
+          </div>
+        </div>
+
+        <!-- Loading / not-found message -->
+        <div id="trackStatusMsg" class="hidden glass-card rounded-2xl p-5 border border-white/10 text-center text-sm text-slate-300 mb-6"></div>
+
+        <!-- Tracking Results Container -->
+        <div id="trackResultContainer" class="hidden space-y-6">
+
+          <!-- Ticket Header Summary -->
+          <div class="glass-card rounded-2xl p-6 border border-white/10">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 border-b border-slate-700/80 pb-5">
+              <div>
+                <div class="flex items-center gap-2">
+                  <span id="trackBadgeMinistry" class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-blue-500/20 text-blue-300 border border-blue-400/30"></span>
+                  <span id="trackBadgePriority" class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-rose-500/20 text-rose-300 border border-rose-400/30"></span>
+                </div>
+                <h3 id="trackCategory" class="text-xl font-bold text-white mt-1.5"></h3>
+                <p id="trackDistrictState" class="text-xs text-slate-300 mt-0.5"></p>
+                <p id="trackDescription" class="text-xs text-slate-400 mt-2 max-w-xl leading-relaxed"></p>
+              </div>
+
+              <div class="flex flex-col sm:flex-row items-start sm:items-center gap-3">
+                <div class="text-right">
+                  <p class="text-[10px] text-slate-400 uppercase font-semibold">Reference ID</p>
+                  <p id="trackComplaintId" class="text-lg font-mono font-black text-blue-400"></p>
+                </div>
+                <button type="button" onclick="printReceipt()" class="px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-600 text-xs font-semibold text-slate-200 flex items-center gap-1.5 transition">
+                  <span>🖨️</span> <span>Print Receipt</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Other complaints filed with the same email / phone -->
+            <div id="trackOthersBox" class="hidden pt-4 text-xs text-slate-400 flex items-center gap-2 flex-wrap"></div>
+
+            <!-- SLA & Status Progress Pipeline -->
+            <div class="pt-6">
+              <div class="flex items-center justify-between mb-4">
+                <h4 class="text-xs font-bold uppercase tracking-wider text-slate-300">Resolution Progress Pipeline</h4>
+                <div id="trackSlaBadge" class="px-3 py-1 rounded-full text-xs font-bold bg-amber-500/20 text-amber-300 border border-amber-400/30 flex items-center gap-1.5"></div>
+              </div>
+
+              <!-- 5-Step Pipeline -->
+              <div class="grid grid-cols-5 gap-2 text-center relative">
+                <div id="step1" class="step-item space-y-1">
+                  <div class="step-node completed w-9 h-9 rounded-full mx-auto flex items-center justify-center font-bold text-sm">✓</div>
+                  <p class="text-[10px] sm:text-xs font-bold text-emerald-400 uppercase">Lodged</p>
+                </div>
+                <div id="step2" class="step-item space-y-1">
+                  <div class="step-node pending w-9 h-9 rounded-full mx-auto flex items-center justify-center font-bold text-sm">2</div>
+                  <p class="text-[10px] sm:text-xs font-bold text-slate-400 uppercase">Acknowledged</p>
+                </div>
+                <div id="step3" class="step-item space-y-1">
+                  <div class="step-node pending w-9 h-9 rounded-full mx-auto flex items-center justify-center font-bold text-sm">3</div>
+                  <p class="text-[10px] sm:text-xs font-bold text-slate-400 uppercase">Assigned</p>
+                </div>
+                <div id="step4" class="step-item space-y-1">
+                  <div class="step-node pending w-9 h-9 rounded-full mx-auto flex items-center justify-center font-bold text-sm">4</div>
+                  <p class="text-[10px] sm:text-xs font-bold text-slate-400 uppercase">In Progress</p>
+                </div>
+                <div id="step5" class="step-item space-y-1">
+                  <div class="step-node pending w-9 h-9 rounded-full mx-auto flex items-center justify-center font-bold text-sm">5</div>
+                  <p class="text-[10px] sm:text-xs font-bold text-slate-400 uppercase">Resolved</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2 Columns: Timeline Events & Evidence Photos -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+            <!-- Activity Log -->
+            <div class="glass-card rounded-2xl p-6 border border-white/10 space-y-4">
+              <h4 class="text-xs font-bold uppercase tracking-wider text-slate-300 border-b border-slate-700/80 pb-2">
+                📜 Timeline Activity Log
+              </h4>
+              <div id="trackTimelineList" class="space-y-4 text-xs"></div>
+            </div>
+
+            <!-- Assigned Officer & Photos -->
+            <div class="space-y-6">
+              <!-- Officer in charge -->
+              <div class="glass-card rounded-2xl p-6 border border-white/10 space-y-3">
+                <h4 class="text-xs font-bold uppercase tracking-wider text-slate-300 border-b border-slate-700/80 pb-2">
+                  👮 In-Charge Official
+                </h4>
+                <div id="trackOfficerInfo" class="text-xs text-slate-300 space-y-1"></div>
+              </div>
+
+              <!-- Before vs After Photos -->
+              <div class="glass-card rounded-2xl p-6 border border-white/10 space-y-3">
+                <h4 class="text-xs font-bold uppercase tracking-wider text-slate-300 border-b border-slate-700/80 pb-2">
+                  📸 Evidence & Resolution Proof
+                </h4>
+                <div class="grid grid-cols-2 gap-3">
+                  <div class="space-y-1 text-center">
+                    <p class="text-[11px] font-semibold text-slate-400">Citizen Photo (Before)</p>
+                    <div id="trackPhotoCitizen" class="h-32 rounded-xl bg-slate-900 flex items-center justify-center text-slate-600 border border-slate-800 overflow-hidden">
+                      <span class="text-xs">No image attached</span>
+                    </div>
+                  </div>
+                  <div class="space-y-1 text-center">
+                    <p class="text-[11px] font-semibold text-emerald-400">Officer Proof (After)</p>
+                    <div id="trackPhotoResolution" class="h-32 rounded-xl bg-slate-900 flex items-center justify-center text-slate-600 border border-slate-800 overflow-hidden">
+                      <span class="text-xs">Pending resolution</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Citizen Feedback / Reopen Section -->
+          <div id="trackFeedbackSection" class="glass-card rounded-2xl p-6 border border-white/10">
+            <h4 class="text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">
+              ⭐ Citizen Resolution Feedback
+            </h4>
+            <p id="feedbackNotReadyNote" class="hidden text-xs text-slate-400">
+              You can rate the resolution, or reopen the grievance if you are not satisfied, once the department marks it as resolved.
+            </p>
+            <div id="feedbackFormContainer">
+              <form id="feedbackForm" onsubmit="handleFeedbackSubmit(event)" class="space-y-3">
+                <p class="text-xs text-slate-300">How satisfied are you with the resolution of this grievance?</p>
+                <div class="flex items-center gap-3">
+                  <div class="flex items-center gap-1 text-2xl text-amber-400" id="starRatingGroup" role="radiogroup" aria-label="Rating">
+                    <button type="button" class="star-btn" aria-label="1 star" onclick="setStarRating(1)">★</button>
+                    <button type="button" class="star-btn" aria-label="2 stars" onclick="setStarRating(2)">★</button>
+                    <button type="button" class="star-btn" aria-label="3 stars" onclick="setStarRating(3)">★</button>
+                    <button type="button" class="star-btn" aria-label="4 stars" onclick="setStarRating(4)">★</button>
+                    <button type="button" class="star-btn" aria-label="5 stars" onclick="setStarRating(5)">★</button>
+                  </div>
+                  <input type="hidden" id="feedbackRating" value="5" />
+                  <span id="starRatingLabel" class="text-xs font-bold text-amber-300">5 / 5 Excellent</span>
+                </div>
+                <textarea id="feedbackComment" rows="2" maxlength="1000" placeholder="Leave remarks for the department. If you reopen, explain what is still wrong." class="field-input text-xs"></textarea>
+                <div class="flex items-center gap-3 pt-1 flex-wrap">
+                  <button type="submit" id="feedbackSubmitBtn" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold shadow-md transition disabled:opacity-50">
+                    Submit Feedback
+                  </button>
+                  <button type="button" id="reopenBtn" onclick="reopenTicket()" class="px-4 py-2 rounded-xl bg-rose-600/30 hover:bg-rose-600/50 border border-rose-500/40 text-rose-300 text-xs font-bold transition disabled:opacity-50">
+                    🔄 Not fixed? Reopen Grievance
+                  </button>
+                </div>
+              </form>
+            </div>
+            <div id="feedbackRecordedBox" class="hidden p-3 rounded-xl bg-emerald-950/40 border border-emerald-500/30 text-xs text-emerald-300"></div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════════════════
+         TAB 3: CIVIC GIS MAP & HEATMAP
+         ══════════════════════════════════════════════════════════════════════ -->
+    <section id="viewMap" class="tab-view hidden animate-fade-in-up">
+      <div class="glass-card rounded-2xl p-6 border border-white/10 space-y-4">
+        
+        <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 border-b border-slate-700/80 pb-4">
+          <div>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-white">Live Civic Issues GIS Map</h2>
+            <p class="text-xs text-slate-300 mt-0.5">Explore open community reports in your locality and upvote active issues to expedite action.</p>
+          </div>
+
+          <!-- Filter Pills -->
+          <div class="flex items-center gap-1.5 flex-wrap">
+            <button onclick="filterMap('ALL', this)" class="map-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-blue-600 text-white shadow">All Issues</button>
+            <button onclick="filterMap('municipality', this)" class="map-filter-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-slate-300 hover:bg-slate-700">🏙️ Municipality</button>
+            <button onclick="filterMap('police', this)" class="map-filter-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-slate-300 hover:bg-slate-700">🚔 Police</button>
+            <button onclick="filterMap('health', this)" class="map-filter-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-slate-300 hover:bg-slate-700">🏥 Health</button>
+            <button onclick="filterMap('education', this)" class="map-filter-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-slate-300 hover:bg-slate-700">🎓 Education</button>
+            <button onclick="filterMap('forest', this)" class="map-filter-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-slate-300 hover:bg-slate-700">🌳 Forest</button>
+            <button onclick="filterMap('electricity', this)" class="map-filter-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-slate-300 hover:bg-slate-700">⚡ Electricity</button>
+            <button onclick="filterMap('water_resources', this)" class="map-filter-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-slate-300 hover:bg-slate-700">💧 Water</button>
+            <button onclick="filterMap('transport', this)" class="map-filter-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-slate-300 hover:bg-slate-700">🚌 Transport</button>
+            <button onclick="filterMap('RESOLVED', this)" class="map-filter-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-emerald-300 hover:bg-slate-700">🟢 Resolved</button>
+          </div>
+        </div>
+
+        <!-- Fullscreen Leaflet Interactive Map Container -->
+        <div class="rounded-xl overflow-hidden border border-slate-700 shadow-2xl relative">
+          <div id="civicGisMap" class="h-[520px] w-full bg-slate-950"></div>
+        </div>
+
+        <!-- Map Legend -->
+        <div class="flex items-center justify-between text-xs text-slate-400 pt-2 flex-wrap gap-2">
+          <div id="mapLegend" class="flex items-center gap-3 flex-wrap"></div>
+          <span><span id="mapCountLabel" class="font-semibold text-slate-300"></span> 💡 Click any marker to view details & upvote "Me Too".</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════════════════
+         TAB 4: PUBLIC TRANSPARENCY & ANALYTICS
+         ══════════════════════════════════════════════════════════════════════ -->
+    <section id="viewAnalytics" class="tab-view hidden animate-fade-in-up">
+      <div class="space-y-6 max-w-5xl mx-auto">
+        
+        <div class="text-center max-w-lg mx-auto">
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Public Transparency & City Metrics</h2>
+          <p class="text-xs text-slate-300 mt-1">Real-time civic resolution metrics, SLA adherence, and department accountability indicators.</p>
+        </div>
+
+        <!-- Key Metrics Cards -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="glass-card rounded-2xl p-5 border border-white/10">
+            <p class="text-xs text-slate-400 font-semibold uppercase">Total Lodged</p>
+            <p id="statTotal" class="text-3xl font-black text-white mt-1">--</p>
+            <p class="text-[11px] text-blue-400 mt-1">All departments</p>
+          </div>
+          <div class="glass-card rounded-2xl p-5 border border-emerald-500/20 bg-emerald-950/10">
+            <p class="text-xs text-emerald-400 font-semibold uppercase">Resolution Rate</p>
+            <p id="statResolutionRate" class="text-3xl font-black text-emerald-400 mt-1">--%</p>
+            <p class="text-[11px] text-emerald-300 mt-1">Successfully closed</p>
+          </div>
+          <div class="glass-card rounded-2xl p-5 border border-white/10">
+            <p class="text-xs text-slate-400 font-semibold uppercase">Avg Turnaround</p>
+            <p id="statAvgHours" class="text-3xl font-black text-amber-300 mt-1">--</p>
+            <p class="text-[11px] text-slate-400 mt-1">Average time to resolve</p>
+          </div>
+          <div class="glass-card rounded-2xl p-5 border border-white/10">
+            <p class="text-xs text-slate-400 font-semibold uppercase">SLA Adherence</p>
+            <p id="statSlaAdherence" class="text-3xl font-black text-blue-400 mt-1">--%</p>
+            <p id="statSlaDetail" class="text-[11px] text-slate-400 mt-1">Within standard SLA</p>
+          </div>
+        </div>
+
+        <!-- Status pipeline summary -->
+        <div class="glass-card rounded-2xl p-6 border border-white/10 space-y-3">
+          <h3 class="text-sm font-bold uppercase tracking-wider text-slate-300">📍 Where complaints are right now</h3>
+          <div id="analyticsStatusBar" class="flex h-4 rounded-full overflow-hidden bg-slate-800"></div>
+          <div id="analyticsStatusLegend" class="flex flex-wrap gap-4 text-xs text-slate-300"></div>
+        </div>
+
+        <!-- Department Breakdown & District Leaderboard -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          
+          <!-- Department Share -->
+          <div class="glass-card rounded-2xl p-6 border border-white/10 space-y-4">
+            <h3 class="text-sm font-bold uppercase tracking-wider text-slate-300 border-b border-slate-700/80 pb-2">
+              🏛️ Department Volume Breakdown
+            </h3>
+            <div id="analyticsMinistryBars" class="space-y-4 text-xs"></div>
+          </div>
+
+          <!-- District Performance -->
+          <div class="glass-card rounded-2xl p-6 border border-white/10 space-y-4">
+            <h3 class="text-sm font-bold uppercase tracking-wider text-slate-300 border-b border-slate-700/80 pb-2">
+              🏆 District Performance
+            </h3>
+            <p class="text-[11px] text-slate-400 -mt-2">Busiest districts, with the share of their complaints already resolved.</p>
+            <div id="analyticsDistrictList" class="space-y-2.5 text-xs"></div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════════════════
+         TAB 5: AUTHORITY & OFFICER DASHBOARD
+         ══════════════════════════════════════════════════════════════════════ -->
+    <section id="viewAdmin" class="tab-view hidden animate-fade-in-up">
+
+      <!-- Officer login gate -->
+      <div id="adminLoginCard" class="max-w-md mx-auto glass-card rounded-2xl p-6 sm:p-8 border border-white/10 space-y-5">
+        <div class="text-center space-y-1">
+          <div class="text-3xl">🛡️</div>
+          <h2 class="text-xl font-extrabold text-white">Officer Sign-in</h2>
+          <p class="text-xs text-slate-400">The action desk shows citizens' contact details, so it is for authorised officers only.</p>
+        </div>
+        <form id="adminLoginForm" onsubmit="handleAdminLogin(event)" class="space-y-4 text-xs">
+          <div>
+            <label for="loginOfficerName" class="block font-semibold text-slate-300 mb-1">Your name (shown in the activity log)</label>
+            <input type="text" id="loginOfficerName" maxlength="80" autocomplete="name" placeholder="e.g. Er. Rajesh Verma" class="field-input text-xs" />
+          </div>
+          <div>
+            <label for="loginPassword" class="block font-semibold text-slate-300 mb-1">Officer password</label>
+            <input type="password" id="loginPassword" required autocomplete="current-password" class="field-input text-xs" />
+          </div>
+          <p id="adminLoginError" class="hidden text-rose-300"></p>
+          <button type="submit" id="adminLoginBtn" class="w-full py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold transition shadow-lg shadow-blue-600/30">Sign in</button>
+        </form>
+      </div>
+
+      <div id="adminDesk" class="hidden glass-card rounded-2xl p-6 border border-white/10 space-y-6">
+        
+        <!-- Header & Role Switcher -->
+        <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 border-b border-slate-700/80 pb-5">
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="px-2.5 py-0.5 rounded text-[11px] font-bold bg-amber-500/20 text-amber-300 border border-amber-400/30">Official Portal</span>
+              <h2 class="text-xl sm:text-2xl font-extrabold text-white">Authority Action & Escalation Desk</h2>
+            </div>
+            <p class="text-xs text-slate-300 mt-0.5">Manage incoming complaints, dispatch field engineers, and upload resolution proof.</p>
+          </div>
+
+          <div class="flex items-center gap-2 flex-wrap">
+            <span class="text-xs text-slate-400">Signed in as <strong id="adminOfficerLabel" class="text-blue-300"></strong></span>
+            <button type="button" onclick="loadAdminComplaints()" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-semibold text-slate-200 transition">↻ Refresh</button>
+            <button type="button" onclick="exportAdminCsv()" class="px-3 py-1.5 rounded-lg bg-emerald-600/30 hover:bg-emerald-600/50 border border-emerald-500/40 text-xs font-semibold text-emerald-200 transition">⬇ Export CSV</button>
+            <button type="button" onclick="adminLogout()" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-rose-600/40 border border-slate-700 text-xs font-semibold text-slate-300 transition">Sign out</button>
+          </div>
+        </div>
+
+        <!-- Desk summary counters (for the current filter) -->
+        <div id="adminSummary" class="grid grid-cols-2 sm:grid-cols-5 gap-3 text-center"></div>
+
+        <!-- Filter Bar -->
+        <div class="grid grid-cols-1 sm:grid-cols-4 gap-3">
+          <input type="text" id="adminSearchInput" oninput="debouncedAdminLoad()" placeholder="Search ID, citizen, email, district, text..." class="field-input text-xs" />
+          <select id="adminFilterStatus" onchange="loadAdminComplaints()" class="field-input text-xs">
+            <option value="ALL">All Statuses</option>
+            <option value="SUBMITTED">Submitted (New)</option>
+            <option value="ACKNOWLEDGED">Acknowledged</option>
+            <option value="ASSIGNED">Assigned</option>
+            <option value="IN_PROGRESS">In Progress</option>
+            <option value="RESOLVED">Resolved</option>
+            <option value="REOPENED">Reopened</option>
+          </select>
+          <select id="adminFilterMinistry" onchange="loadAdminComplaints()" class="field-input text-xs">
+            <option value="ALL">All Departments</option>
+            <option value="municipality">🏙️ Municipality</option>
+            <option value="police">🚔 Police</option>
+            <option value="health">🏥 Health</option>
+            <option value="education">🎓 Education</option>
+            <option value="forest">🌳 Forest</option>
+            <option value="electricity">⚡ Electricity</option>
+            <option value="water_resources">💧 Water Resources</option>
+            <option value="transport">🚌 Transport</option>
+            <option value="food_civil_supplies">🌾 Food & Supplies</option>
+            <option value="women_child">👩 Women & Child</option>
+            <option value="revenue">📜 Revenue</option>
+          </select>
+          <select id="adminFilterPriority" onchange="loadAdminComplaints()" class="field-input text-xs">
+            <option value="ALL">All Priorities</option>
+            <option value="URGENT">🚨 Urgent</option>
+            <option value="HIGH">⚡ High</option>
+            <option value="MEDIUM">🟢 Normal</option>
+          </select>
+        </div>
+
+        <!-- Complaints Table -->
+        <div class="overflow-x-auto rounded-xl border border-slate-700">
+          <table class="w-full text-left text-xs text-slate-300">
+            <thead class="bg-slate-900 text-slate-400 uppercase font-semibold border-b border-slate-700">
+              <tr>
+                <th class="p-3.5">Reference ID</th>
+                <th class="p-3.5">Citizen</th>
+                <th class="p-3.5">Department & Ward</th>
+                <th class="p-3.5">Priority</th>
+                <th class="p-3.5">Status / SLA</th>
+                <th class="p-3.5 text-right">Action</th>
+              </tr>
+            </thead>
+            <tbody id="adminComplaintsTableBody" class="divide-y divide-slate-800 bg-slate-950/50"></tbody>
+          </table>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- OFFICER ACTION MODAL -->
+  <div id="officerModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 backdrop-blur-sm animate-fade-in-up">
+    <div class="glass-card rounded-2xl max-w-lg w-full p-6 border border-white/10 shadow-2xl space-y-4">
+      <div class="flex items-center justify-between border-b border-slate-700/80 pb-3">
+        <div>
+          <h3 class="text-base font-bold text-white">Update Grievance Status & Proof</h3>
+          <p id="modalComplaintLabel" class="text-[11px] font-mono text-blue-300 mt-0.5"></p>
+        </div>
+        <button onclick="closeOfficerModal()" aria-label="Close" class="text-slate-400 hover:text-white font-bold text-lg">✕</button>
+      </div>
+
+      <p id="modalComplaintText" class="text-xs text-slate-300 bg-slate-900/60 border border-slate-800 rounded-xl p-3 max-h-28 overflow-y-auto leading-relaxed"></p>
+
+      <form id="officerUpdateForm" onsubmit="handleOfficerUpdate(event)" class="space-y-4 text-xs">
+        <input type="hidden" id="modalComplaintId" />
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label for="modalStatusSelect" class="block font-semibold text-slate-300 mb-1">New Status</label>
+            <select id="modalStatusSelect" required class="field-input text-xs">
+              <option value="ACKNOWLEDGED">Acknowledged by Department</option>
+              <option value="ASSIGNED">Officer Assigned</option>
+              <option value="IN_PROGRESS">In Progress (Field Team Dispatched)</option>
+              <option value="RESOLVED">Resolved & Closed</option>
+            </select>
+          </div>
+          <div>
+            <label for="modalPrioritySelect" class="block font-semibold text-slate-300 mb-1">Priority</label>
+            <select id="modalPrioritySelect" class="field-input text-xs">
+              <option value="URGENT">🚨 Urgent (24h SLA)</option>
+              <option value="HIGH">⚡ High (48h SLA)</option>
+              <option value="MEDIUM">🟢 Normal (72h SLA)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block font-semibold text-slate-300 mb-1">Assigned Officer Name</label>
+            <input type="text" id="modalOfficerName" placeholder="e.g. Er. Rajesh Verma" class="field-input text-xs" />
+          </div>
+          <div>
+            <label class="block font-semibold text-slate-300 mb-1">Designation</label>
+            <input type="text" id="modalOfficerDesig" placeholder="e.g. Ward Engineer" class="field-input text-xs" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block font-semibold text-slate-300 mb-1">Action Remarks (Sent to citizen email)</label>
+          <textarea id="modalRemarks" rows="2" placeholder="e.g. Road repair completed with cold mix asphalt." class="field-input text-xs"></textarea>
+        </div>
+
+        <div>
+          <label class="block font-semibold text-slate-300 mb-1">Upload Resolution Proof Photo (After)</label>
+          <input type="file" id="modalProofPhoto" accept="image/jpeg,image/png,image/webp" class="field-input text-xs file:mr-2 file:py-1 file:px-2 file:rounded-md file:border-0 file:bg-blue-600 file:text-white file:text-[11px]" />
+        </div>
+
+        <div class="flex items-center justify-end gap-2 pt-2">
+          <button type="button" onclick="closeOfficerModal()" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 font-semibold transition">Cancel</button>
+          <button type="submit" id="modalSubmitBtn" class="px-5 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold transition shadow-lg shadow-blue-600/30">Save & Notify Citizen</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- PRINTABLE RECEIPT TEMPLATE (Hidden until print is triggered) -->
+  <div id="printableReceipt" class="hidden text-black bg-white p-8 max-w-2xl mx-auto font-sans">
+    <div style="text-align: center; border-bottom: 2px solid #000; padding-bottom: 12px; margin-bottom: 16px;">
+      <h2 style="margin: 0; font-size: 20px; font-weight: bold;">GOVERNMENT OF INDIA • CIVIC GRIEVANCE RECEIPT</h2>
+      <p style="margin: 4px 0 0; font-size: 12px; color: #555;">Official Acknowledgement of Citizen Grievance</p>
+    </div>
+    <div style="margin-bottom: 16px;">
+      <p style="font-size: 14px; margin: 4px 0;"><strong>Complaint ID:</strong> <span id="printId" style="font-family: monospace; font-weight: bold;"></span></p>
+      <p style="font-size: 14px; margin: 4px 0;"><strong>Complainant:</strong> <span id="printName"></span></p>
+      <p style="font-size: 14px; margin: 4px 0;"><strong>Email:</strong> <span id="printEmail"></span></p>
+      <p style="font-size: 14px; margin: 4px 0;"><strong>Location:</strong> <span id="printLocation"></span></p>
+      <p style="font-size: 14px; margin: 4px 0;"><strong>Department:</strong> <span id="printDept"></span></p>
+      <p style="font-size: 14px; margin: 4px 0;"><strong>Status:</strong> <span id="printStatus"></span></p>
+    </div>
+    <div style="border: 1px solid #ccc; padding: 12px; margin-bottom: 16px; border-radius: 6px;">
+      <p style="font-size: 12px; font-weight: bold; margin: 0 0 6px;">Grievance Summary:</p>
+      <p id="printDesc" style="font-size: 13px; margin: 0; line-height: 1.5;"></p>
+    </div>
+    <p style="font-size: 11px; color: #777; text-align: center; margin-top: 24px;">
+      This is a digitally generated acknowledgement. Verify status anytime at the Civic Grievance Portal.
+    </p>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="relative z-10 bg-slate-950 border-t border-slate-800/80 py-6 text-center text-xs text-slate-400">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <p>© 2026 Government of India • National Civic Grievance & Complaint Redressal System</p>
+      <div class="flex items-center gap-4 text-[11px] text-slate-500">
+        <span>Citizen Charter</span>
+        <span>•</span>
+        <span>SLA Guidelines</span>
+        <span>•</span>
+        <span>Open Data Portal</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast notifications -->
+  <div id="toastStack" aria-live="polite"></div>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <!-- Application Client JS -->
+  <script src="/script.js"></script>
+</body>
+</html>
