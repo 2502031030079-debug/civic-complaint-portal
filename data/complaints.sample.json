@@ -1,0 +1,329 @@
+[
+    {
+        "complaintId":  "CCP-EDU99-4A1B2",
+        "fullName":  "Sunita Deshmukh",
+        "contactEmail":  "sunita.d.edu@gmail.com",
+        "contactPhone":  "9820112233",
+        "ministry":  "education",
+        "category":  "School Infrastructure \u0026 Mid-Day Meals",
+        "state":  "Maharashtra",
+        "district":  "Pune",
+        "ward":  "Kothrud Ward 15",
+        "location":  {
+                         "lat":  18.5074,
+                         "lng":  73.8077,
+                         "address":  "Zilla Parishad Primary School, Paud Road, Kothrud, Pune, Maharashtra 411038"
+                     },
+        "complaintText":  "Drinking water filter broken in primary school for 2 weeks. Children forced to drink unfiltered borewell water. Mid-day meal quality also deteriorating.",
+        "priority":  "HIGH",
+        "status":  "IN_PROGRESS",
+        "slaHours":  48,
+        "createdAt":  "2026-08-21T09:15:00.000Z",
+        "slaDeadline":  "2026-08-23T09:15:00.000Z",
+        "photo":  null,
+        "resolutionPhoto":  null,
+        "assignedOfficer":  {
+                                "name":  "Dr. V. K. Shinde",
+                                "designation":  "Block Education Officer (BEO)",
+                                "department":  "Pune District Education Department"
+                            },
+        "timeline":  [
+                         {
+                             "status":  "SUBMITTED",
+                             "title":  "Grievance Lodged \u0026 Dispatched",
+                             "description":  "Routed to Pune DEO with State Education Directorate CC.",
+                             "timestamp":  "2026-08-21T09:15:00.000Z"
+                         },
+                         {
+                             "status":  "IN_PROGRESS",
+                             "title":  "BEO Inspection \u0026 RO Repair Scheduled",
+                             "description":  "RO technician dispatched and food sample sent for testing.",
+                             "timestamp":  "2026-08-22T08:00:00.000Z"
+                         }
+                     ],
+        "upvotes":  22,
+        "upvoters":  [
+
+                     ],
+        "feedback":  null
+    },
+    {
+        "complaintId":  "CCP-FOR88-7C3D4",
+        "fullName":  "Karan Singhal",
+        "contactEmail":  "karan.singhal.nature@gmail.com",
+        "contactPhone":  "9810998877",
+        "ministry":  "forest",
+        "category":  "Illegal Tree Felling \u0026 Green Belt Encroachment",
+        "state":  "Delhi",
+        "district":  "South Delhi",
+        "ward":  "Sainik Farm / Ridge Forest",
+        "location":  {
+                         "lat":  28.5132,
+                         "lng":  77.2038,
+                         "address":  "Southern Ridge Forest Area, Near MB Road, South Delhi, Delhi 110062"
+                     },
+        "complaintText":  "Illegal felling of 12 mature native Neem and Peepal trees along the southern ridge forest border by private commercial contractors without Forest Department permission.",
+        "priority":  "URGENT",
+        "status":  "ACKNOWLEDGED",
+        "slaHours":  24,
+        "createdAt":  "2026-08-22T07:00:00.000Z",
+        "slaDeadline":  "2026-08-23T07:00:00.000Z",
+        "photo":  null,
+        "resolutionPhoto":  null,
+        "assignedOfficer":  {
+                                "name":  "Shri M. P. Gaur",
+                                "designation":  "Range Forest Officer (South)",
+                                "department":  "Department of Forests \u0026 Wildlife, GNCTD"
+                            },
+        "timeline":  [
+                         {
+                             "status":  "SUBMITTED",
+                             "title":  "Grievance Lodged \u0026 Dispatched",
+                             "description":  "Routed to South Delhi DFO and Principal Chief Conservator of Forests.",
+                             "timestamp":  "2026-08-22T07:00:00.000Z"
+                         },
+                         {
+                             "status":  "ACKNOWLEDGED",
+                             "title":  "Forest Range Squad Alerted",
+                             "description":  "Forest patrol squad dispatched to issue stop-work notice and seize equipment.",
+                             "timestamp":  "2026-08-22T08:30:00.000Z"
+                         }
+                     ],
+        "upvotes":  35,
+        "upvoters":  [
+
+                     ],
+        "feedback":  null
+    },
+    {
+        "complaintId":  "CCP-L8K3J2-9A4B1",
+        "fullName":  "Rajesh Sharma",
+        "contactEmail":  "rajesh.sharma.demo@gmail.com",
+        "contactPhone":  "9876543210",
+        "ministry":  "municipality",
+        "category":  "Roads \u0026 Potholes",
+        "state":  "Gujarat",
+        "district":  "Ahmedabad",
+        "ward":  "Navrangpura Ward 12",
+        "location":  {
+                         "lat":  23.0338,
+                         "lng":  72.5467,
+                         "address":  "Opp. University Tower, CG Road, Navrangpura, Ahmedabad, Gujarat 380009"
+                     },
+        "complaintText":  "Deep dangerous pothole near the main intersection causing two-wheeler accidents and heavy traffic jam during rush hours.",
+        "priority":  "HIGH",
+        "status":  "RESOLVED",
+        "slaHours":  48,
+        "createdAt":  "2026-08-20T10:30:00.000Z",
+        "slaDeadline":  "2026-08-22T10:30:00.000Z",
+        "photo":  null,
+        "resolutionPhoto":  "/uploads/1787411898859-577387997-canva-neutral-aesthetic-simple-quote-instagram-post-h09UxnKyjQ0.webp",
+        "assignedOfficer":  {
+                                "name":  "rajesh",
+                                "designation":  "bharat",
+                                "department":  "Urban Civic Dept"
+                            },
+        "timeline":  [
+                         {
+                             "status":  "SUBMITTED",
+                             "title":  "Grievance Lodged \u0026 Dispatched",
+                             "description":  "Complaint registered and routed to AMC Road Maintenance cell with State Urban CC.",
+                             "timestamp":  "2026-08-20T10:30:00.000Z"
+                         },
+                         {
+                             "status":  "ACKNOWLEDGED",
+                             "title":  "Acknowledged by AMC Control Room",
+                             "description":  "Ticket accepted and verified by local municipal control cell.",
+                             "timestamp":  "2026-08-20T12:15:00.000Z"
+                         },
+                         {
+                             "status":  "ASSIGNED",
+                             "title":  "Field Engineer Assigned",
+                             "description":  "Assigned to Er. Amit Patel (AMC West Zone)",
+                             "timestamp":  "2026-08-21T09:00:00.000Z"
+                         },
+                         {
+                             "status":  "IN_PROGRESS",
+                             "title":  "Asphalt Repair Team Dispatched",
+                             "description":  "Road crew scheduled for cold-mix patch work tonight.",
+                             "timestamp":  "2026-08-22T08:30:00.000Z"
+                         },
+                         {
+                             "status":  "RESOLVED",
+                             "title":  "Status updated to RESOLVED",
+                             "description":  "rrgegevgv",
+                             "timestamp":  "2026-08-22T15:17:55.933Z",
+                             "officer":  "rajesh"
+                         }
+                     ],
+        "upvotes":  15,
+        "upvoters":  [
+                         "127.0.0.1",
+                         "::1"
+                     ],
+        "feedback":  null
+    },
+    {
+        "complaintId":  "CCP-M4N5P6-8C2D3",
+        "fullName":  "Priya Venkatesh",
+        "contactEmail":  "priya.v.demo@gmail.com",
+        "contactPhone":  "9823456789",
+        "ministry":  "health",
+        "category":  "Solid Waste \u0026 Sanitation",
+        "state":  "Maharashtra",
+        "district":  "Mumbai",
+        "ward":  "K-West Ward (Andheri)",
+        "location":  {
+                         "lat":  19.1197,
+                         "lng":  72.8468,
+                         "address":  "Near Railway Station West, Andheri, Mumbai, Maharashtra 400058"
+                     },
+        "complaintText":  "Overflowing garbage dump not cleared for 4 days. Foul smell and stray animal menace creating health hazard for residents.",
+        "priority":  "URGENT",
+        "status":  "RESOLVED",
+        "slaHours":  24,
+        "createdAt":  "2026-08-19T08:00:00.000Z",
+        "slaDeadline":  "2026-08-20T08:00:00.000Z",
+        "photo":  null,
+        "resolutionPhoto":  null,
+        "assignedOfficer":  {
+                                "name":  "Dr. Suresh More",
+                                "designation":  "Sanitation Inspector",
+                                "department":  "Brihanmumbai Municipal Corporation (BMC)",
+                                "contact":  "health.sanitation@bmc.gov.in"
+                            },
+        "timeline":  [
+                         {
+                             "status":  "SUBMITTED",
+                             "title":  "Grievance Lodged",
+                             "description":  "Dispatched to BMC Solid Waste Management.",
+                             "timestamp":  "2026-08-19T08:00:00.000Z"
+                         },
+                         {
+                             "status":  "ASSIGNED",
+                             "title":  "Sanitation Crew Assigned",
+                             "description":  "Assigned to K-West Quick Response Vehicle.",
+                             "timestamp":  "2026-08-19T09:30:00.000Z"
+                         },
+                         {
+                             "status":  "IN_PROGRESS",
+                             "title":  "Waste Clearance \u0026 Disinfection",
+                             "description":  "Compactor truck on site, bleaching powder sprayed.",
+                             "timestamp":  "2026-08-19T11:45:00.000Z"
+                         },
+                         {
+                             "status":  "RESOLVED",
+                             "title":  "Garbage Cleared \u0026 Bin Replaced",
+                             "description":  "Area cleared completely. Regular daily pickup resumed.",
+                             "timestamp":  "2026-08-19T14:20:00.000Z"
+                         }
+                     ],
+        "upvotes":  28,
+        "upvoters":  [
+                         "127.0.0.1"
+                     ],
+        "feedback":  {
+                         "rating":  5,
+                         "comment":  "Quick action by BMC team within 6 hours. Excellent service!",
+                         "submittedAt":  "2026-08-19T16:00:00.000Z"
+                     }
+    },
+    {
+        "complaintId":  "CCP-K9L0M1-7E6F5",
+        "fullName":  "Vikram Malhotra",
+        "contactEmail":  "vikram.m.demo@gmail.com",
+        "contactPhone":  "9811223344",
+        "ministry":  "police",
+        "category":  "Traffic \u0026 Parking Violations",
+        "state":  "Delhi",
+        "district":  "New Delhi",
+        "ward":  "Connaught Place Circle",
+        "location":  {
+                         "lat":  28.6315,
+                         "lng":  77.2167,
+                         "address":  "Inner Circle, Block C, Connaught Place, New Delhi 110001"
+                     },
+        "complaintText":  "Illegal commercial vehicle parking blocking pedestrian walkway and fire hydrant access constantly during evening hours.",
+        "priority":  "MEDIUM",
+        "status":  "ACKNOWLEDGED",
+        "slaHours":  72,
+        "createdAt":  "2026-08-21T15:00:00.000Z",
+        "slaDeadline":  "2026-08-24T15:00:00.000Z",
+        "photo":  null,
+        "resolutionPhoto":  null,
+        "assignedOfficer":  {
+                                "name":  "Inspector R. K. Yadav",
+                                "designation":  "Traffic Circle In-Charge",
+                                "department":  "Delhi Traffic Police",
+                                "contact":  "traffic.cp@delhipolice.gov.in"
+                            },
+        "timeline":  [
+                         {
+                             "status":  "SUBMITTED",
+                             "title":  "Grievance Lodged",
+                             "description":  "Dispatched to Delhi Traffic Police Circle CP.",
+                             "timestamp":  "2026-08-21T15:00:00.000Z"
+                         },
+                         {
+                             "status":  "ACKNOWLEDGED",
+                             "title":  "Acknowledged by Traffic Control",
+                             "description":  "Forwarded to Beat Officer for daily evening patrolling and challan drive.",
+                             "timestamp":  "2026-08-21T16:30:00.000Z"
+                         }
+                     ],
+        "upvotes":  8,
+        "upvoters":  [
+
+                     ],
+        "feedback":  null
+    },
+    {
+        "complaintId":  "CCP-P2Q3R4-5G6H7",
+        "fullName":  "Ananya Rao",
+        "contactEmail":  "ananya.rao.demo@gmail.com",
+        "contactPhone":  "9945671234",
+        "ministry":  "municipality",
+        "category":  "Streetlights \u0026 Electricity",
+        "state":  "Karnataka",
+        "district":  "Bengaluru",
+        "ward":  "Indiranagar Ward 112",
+        "location":  {
+                         "lat":  12.9784,
+                         "lng":  77.6408,
+                         "address":  "100 Feet Road, 12th Main, Indiranagar, Bengaluru, Karnataka 560038"
+                     },
+        "complaintText":  "Entire stretch of 6 streetlights non-functional for over a week, making the street pitch dark and unsafe for women at night.",
+        "priority":  "HIGH",
+        "status":  "ACKNOWLEDGED",
+        "slaHours":  48,
+        "createdAt":  "2026-08-22T06:15:00.000Z",
+        "slaDeadline":  "2026-08-24T06:15:00.000Z",
+        "photo":  null,
+        "resolutionPhoto":  "/uploads/1787411892713-480548894-canva-neutral-aesthetic-simple-quote-instagram-post-h09UxnKyjQ0.webp",
+        "assignedOfficer":  {
+                                "name":  "rajesh",
+                                "designation":  "bharat",
+                                "department":  "Urban Civic Dept"
+                            },
+        "timeline":  [
+                         {
+                             "status":  "SUBMITTED",
+                             "title":  "Grievance Lodged \u0026 Dispatched",
+                             "description":  "Dispatched to BBMP Electrical Division and Bangalore BESCOM cell.",
+                             "timestamp":  "2026-08-22T06:15:00.000Z"
+                         },
+                         {
+                             "status":  "ACKNOWLEDGED",
+                             "title":  "Status updated to ACKNOWLEDGED",
+                             "description":  "rrgegevgv",
+                             "timestamp":  "2026-08-22T15:18:12.719Z",
+                             "officer":  "rajesh"
+                         }
+                     ],
+        "upvotes":  19,
+        "upvoters":  [
+
+                     ],
+        "feedback":  null
+    }
+]
